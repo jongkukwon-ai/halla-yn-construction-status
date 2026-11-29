@@ -104,9 +104,15 @@ def access_token():
     r = call('https://kauth.kakao.com/oauth/token', data)
     if r.get('refresh_token'):                    # 만료 1개월 전부터 새 리프레시 토큰이 함께 옴
         days = int(r.get('refresh_token_expires_in', 0)) // 86400
-        if not update_secret(r['refresh_token']):
-            print(f'::warning::카카오 리프레시 토큰이 새로 발급됨(유효 {days}일). GH_PAT가 없어 자동 교체하지 못함 — '
-                  '기존 토큰이 만료되기 전에 kakao_login.py로 다시 발급해 KAKAO_REFRESH_TOKEN에 넣으세요.')
+        try:
+            ok = update_secret(r['refresh_token'])
+            why = 'GH_PAT가 없음'
+        except Exception as e:                    # noqa: BLE001 — 토큰 교체 실패가 오늘 발송을 막지 않게(2026-11-28~30 발송 실패 원인)
+            ok = False
+            why = f'자동 교체 실패: HTTP {e.code}' if isinstance(e, urllib.error.HTTPError) else f'자동 교체 실패: {type(e).__name__}'
+        if not ok:
+            print(f'::warning::카카오 리프레시 토큰이 새로 발급됨(유효 {days}일). {why} — GH_PAT에 이 저장소 Secrets 쓰기 권한이 있는지·만료되지 않았는지 확인하거나, '
+                  '기존 토큰이 만료되기 전에 kakao_login.py로 다시 발급해 KAKAO_REFRESH_TOKEN에 넣으세요. 이번 발송은 계속합니다.')
     return r['access_token']
 
 
@@ -183,4 +189,10 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except SystemExit:
+        raise
+    except Exception as e:                        # noqa: BLE001 — 실패 원인을 Actions 주석(로그인 없이 보임)으로 남김. 키·토큰 값은 메시지에 없음
+        print(f'::error::카카오 발송 실패 — {type(e).__name__}: {str(e)[:300]}')
+        sys.exit(1)
