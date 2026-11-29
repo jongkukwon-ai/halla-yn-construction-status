@@ -19,6 +19,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -89,11 +90,18 @@ def call(url, data=None, token=None, method='POST'):
         headers['Authorization'] = 'Bearer ' + token
     body = urllib.parse.urlencode(data).encode() if data is not None else None
     req = urllib.request.Request(url, data=body, headers=headers, method=method if body or method == 'GET' else 'POST')
-    try:
-        return json.loads(urllib.request.urlopen(req, timeout=30).read())
-    except urllib.error.HTTPError as e:
-        detail = e.read().decode('utf-8', 'replace')
-        raise RuntimeError(f'카카오 API 오류 {e.code} {url.split("?")[0]}: {detail[:300]}') from None
+    for k in range(4):
+        try:
+            return json.loads(urllib.request.urlopen(req, timeout=30).read())
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode('utf-8', 'replace')
+            raise RuntimeError(f'카카오 API 오류 {e.code} {url.split("?")[0]}: {detail[:300]}') from None
+        except urllib.error.URLError as e:
+            # 접속 단계 실패(요청이 카카오에 닿기 전)만 다시 시도 → 같은 메시지가 두 번 가지 않음. GitHub(해외) ↔ 카카오 접속이 가끔 끊김(2026-11-30)
+            if k == 3:
+                raise
+            print(f'카카오 접속 실패({e.reason}) — {5 * 2 ** k}초 뒤 다시 시도')
+            time.sleep(5 * 2 ** k)
 
 
 def access_token():
