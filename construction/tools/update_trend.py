@@ -103,16 +103,33 @@ def find_hub_file(opener, code):
 
 def download_hub(dest):
     """'기본개요' 최신 파일 두 개(건축 약 440MB, 주택 약 7.5MB)를 받는다."""
-    opener = hub_opener()
+    import time
     paths = {}
     for code, label in (('01', 'permit'), ('02', 'housing')):
-        fid, ref, csrf = find_hub_file(opener, code)
-        out = Path(dest) / f'{label}_basis_{ref}.zip'
-        print(f'  다운로드: {label} 기본개요 ({ref}분) → {out}')
-        body = urllib.parse.urlencode({'srvrFileNm': fid, '_csrf': csrf}).encode()
-        with opener.open(HUB_DOWN, body, timeout=3600) as resp, open(out, 'wb') as f:
-            while chunk := resp.read(1 << 20):
-                f.write(chunk)
+        # 2026-11-30 GitHub 서버에서 받는 도중 끊겨 실패 → 끊기거나 덜 받으면 새로 접속해 최대 4번까지 다시 받는다
+        for k in range(4):
+            try:
+                opener = hub_opener()                       # 매번 새 접속(CSRF 토큰도 새로)
+                fid, ref, csrf = find_hub_file(opener, code)
+                out = Path(dest) / f'{label}_basis_{ref}.zip'
+                print(f'  다운로드: {label} 기본개요 ({ref}분) → {out}' + (f' — {k + 1}번째 시도' if k else ''), flush=True)
+                body = urllib.parse.urlencode({'srvrFileNm': fid, '_csrf': csrf}).encode()
+                with opener.open(HUB_DOWN, body, timeout=600) as resp, open(out, 'wb') as f:
+                    size = int(resp.headers.get('Content-Length') or 0)
+                    while chunk := resp.read(1 << 20):
+                        f.write(chunk)
+                got = out.stat().st_size
+                if size and got != size:
+                    raise OSError(f'덜 받음 {got:,}/{size:,} 바이트')
+                if not zipfile.is_zipfile(out):
+                    raise OSError(f'받은 파일이 zip이 아님({got:,} 바이트)')
+                print(f'    완료 {got / 1e6:,.1f}MB', flush=True)
+                break
+            except Exception as e:
+                if k == 3:
+                    raise RuntimeError(f'건축HUB {label} 기본개요 내려받기 4번 모두 실패 — {type(e).__name__}: {e}') from e
+                print(f'    내려받기 실패({type(e).__name__}: {str(e)[:200]}) — {30 * (k + 1)}초 뒤 다시 시도', flush=True)
+                time.sleep(30 * (k + 1))
         paths[label] = out
     return paths['permit'], paths['housing']
 

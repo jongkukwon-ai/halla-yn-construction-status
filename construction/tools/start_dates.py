@@ -337,7 +337,16 @@ if __name__ == '__main__':
     ap.add_argument('--force', action='store_true', help='--auto 에서 새 자료가 없어도 실행')
     a = ap.parse_args()
     if a.auto:
-        auto(a.force)
+        try:
+            auto(a.force)
+        except SystemExit:
+            raise
+        except Exception as e:                # 공개 실행 기록 요약(annotation)에 실패 원인이 보이도록
+            import traceback
+            traceback.print_exc()
+            where = traceback.extract_tb(e.__traceback__)[-1]
+            print(f'::error::착공 월 갱신 실패 — {type(e).__name__}: {str(e)[:300]} ({Path(where.filename).name}:{where.lineno})')
+            sys.exit(1)
     elif a.housing_zip and a.permit_zip:
         run(a.housing_zip, a.permit_zip, a.dry_run, a.report, {'주택인허가': a.ref, '건축인허가': a.ref} if a.ref else None)
     else:
