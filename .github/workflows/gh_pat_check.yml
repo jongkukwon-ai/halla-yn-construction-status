@@ -1,0 +1,22 @@
+name: GH_PAT 점검(카카오 토큰 자동 교체 권한)
+
+on:
+  workflow_dispatch:      # 필요할 때 Run workflow로만 실행
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pynacl
+      - name: GH_PAT 읽기·쓰기 점검(실제 카카오 토큰은 건드리지 않음)
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: python .github/scripts/check_gh_pat.py
