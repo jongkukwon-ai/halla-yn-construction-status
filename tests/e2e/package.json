@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "type": "commonjs",
+  "description": "브라우저 테스트(Playwright) — npx playwright test -c tests/e2e"
+}

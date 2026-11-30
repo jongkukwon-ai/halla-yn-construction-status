@@ -29,6 +29,7 @@ ROOT = HERE.parents[1]
 PAGE = ROOT / 'construction' / 'index.html'
 TREND = ROOT / 'construction' / 'trend.html'
 KEYS = HERE / 'start_keys.json'
+EVIDENCE = ROOT / 'data' / 'evidence' / 'hub.json'
 REGIONS = ROOT / 'weather' / 'data' / 'regions.json'
 KST = timezone(timedelta(hours=9))
 SIDO = {'부산': '부산광역시', '울산': '울산광역시', '대구': '대구광역시', '경남': '경상남도', '경북': '경상북도'}
@@ -184,6 +185,19 @@ def by_key(key, code, housing, permit):
 
 
 # ── 세움터(2순위) ──────────────────────────────────────────────
+def hub_evidence(kind, rec):
+    """짝지은 건축HUB 원본 줄 → 보존용 dict(원본 그대로 + 주요 항목 이름 붙임)"""
+    ym = lambda s: f'{s[:4]}-{s[4:6]}' if len(s.strip()) >= 6 and s[:2] in ('19', '20') else None
+    if kind == '주택인허가':
+        f = rec
+        return {'kind': kind, 'addr': f[1], 'biz': f[2], 'units': int(float(f[17] or 0)) or None, 'area': round(float(f[16] or 0)) or None,
+                'approved': ym(f[23]), 'start_planned': ym(f[24]), 'start_actual': ym(f[25]), 'done_planned': ym(f[26]),
+                'processed': ym(f[28]), 'raw': '|'.join(f[:29])}
+    p = rec
+    return {'kind': kind, 'addr': p[1], 'biz': p[2], 'units': int(p[-1]), 'area': round(float(p[24] or 0)) or None,
+            'approved': ym(p[38]), 'start_actual': ym(p[37]), 'raw': '|'.join(p[:41])}
+
+
 def load_sub():
     html = TREND.read_text(encoding='utf-8')
     data = json.loads(re.search(r'const DATA =(\{.*?\});\n', html).group(1))
@@ -229,7 +243,7 @@ def run(housing_zip, permit_zip, dry=False, report=None, refs=None):
     months, sub = load_sub()
     keys = json.loads(KEYS.read_text(encoding='utf-8')) if KEYS.exists() else {}
     now = today()
-    src, changes, newkeys = {}, [], {}
+    src, changes, newkeys, evidence = {}, [], {}, {}
     lines_out = html.split('\n')
     index = {int(ROW.match(l).group(2)): i for i, l in enumerate(lines_out) if ROW.match(l)}
     for no, m in sorted(rows.items()):
@@ -250,6 +264,7 @@ def run(housing_zip, permit_zip, dry=False, report=None, refs=None):
                                     'biz': rec[2][:30] if rec[2] else '', 'hh': int(float(rec[17] if kind == '주택인허가' else rec[-1])), 'auto': score}
         old = (g[6], g[7], g[9], g[11])
         if rec is not None:
+            evidence[str(no)] = hub_evidence(kind, rec)
             if kind == '주택인허가':
                 dt, label = (rec[25], '실제착공일') if rec[25].strip() else (rec[24], '착공(예정)일')
                 area, done = round(float(rec[16] or 0)), rec[26]
@@ -261,8 +276,8 @@ def run(housing_zip, permit_zip, dry=False, report=None, refs=None):
                 g[6] = f'{dt[:4]}.{dt[4:6]}' + ('(예정)' if future else '')
                 if area:
                     g[9] = str(area)
-                if not future and g[11] == '착공임박':
-                    g[11] = '공사중'
+                if not future and g[11] == '착공임박' and label == '실제착공일':
+                    g[11] = '공사중'             # 2026-12-01: 착공「예정」일이 지난 것만으로는 바꾸지 않음(실제 착공 증명 아님)
                 if future and g[11] == '공사중':
                     g[11] = '착공임박'
                 if '미확인' in g[7] and len(done) >= 6 and done[:8] > now:
@@ -301,6 +316,10 @@ def run(housing_zip, permit_zip, dry=False, report=None, refs=None):
         Path(report).write_text('\n'.join(msg) + '\n', encoding='utf-8')
     if not dry:
         PAGE.write_text(out, encoding='utf-8', newline='')
+        EVIDENCE.parent.mkdir(parents=True, exist_ok=True)     # 원자료 보존: 짝지은 건축HUB 원본 줄(데이터 품질 점검 근거)
+        EVIDENCE.write_text(json.dumps({'_설명': '착공 월 자동 갱신(start_dates.py)이 현장과 짝지은 건축HUB 기본개요 원본 줄 — 고치지 말 것',
+                                        '기준': meta, 'r': dict(sorted(evidence.items(), key=lambda kv: int(kv[0])))},
+                                       ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
         if newkeys:
             keys.update(newkeys)
             KEYS.write_text(json.dumps(dict(sorted(keys.items(), key=lambda kv: int(kv[0]))), ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
