@@ -1,7 +1,7 @@
 // 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보)
 const WEATHER = {
- "updated": "2026-12-01 14:20",
- "base": "12/01 14:00",
+ "updated": "2026-12-01 17:20",
+ "base": "12/01 17:00",
  "source": "기상청 단기예보",
  "regions": [
   {
@@ -24,27 +24,27 @@ const WEATHER = {
      "dow": "수",
      "tmin": 7,
      "tmax": 19,
-     "pop": 30,
-     "wx": "맑음",
-     "icon": "☀️"
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
     },
     {
      "date": "2026-12-03",
      "label": "모레",
      "dow": "목",
      "tmin": 13,
-     "tmax": 20,
-     "pop": 30,
-     "wx": "맑음",
-     "icon": "☀️"
+     "tmax": 21,
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
     },
     {
      "date": "2026-12-04",
      "label": "글피",
      "dow": "금",
-     "tmin": 9,
+     "tmin": 7,
      "tmax": 18,
-     "pop": 0,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     }
@@ -68,31 +68,31 @@ const WEATHER = {
      "date": "2026-12-02",
      "label": "내일",
      "dow": "수",
-     "tmin": 4,
-     "tmax": 18,
-     "pop": 30,
-     "wx": "맑음",
-     "icon": "☀️"
+     "tmin": 5,
+     "tmax": 19,
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
     },
     {
      "date": "2026-12-03",
      "label": "모레",
      "dow": "목",
-     "tmin": 11,
-     "tmax": 21,
-     "pop": 20,
-     "wx": "맑음",
-     "icon": "☀️"
+     "tmin": 12,
+     "tmax": 22,
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
     },
     {
      "date": "2026-12-04",
      "label": "글피",
      "dow": "금",
-     "tmin": 8,
-     "tmax": 18,
+     "tmin": 7,
+     "tmax": 19,
      "pop": 20,
-     "wx": "맑음",
-     "icon": "☀️"
+     "wx": "구름많음",
+     "icon": "⛅"
     }
    ]
   },
@@ -116,7 +116,7 @@ const WEATHER = {
      "dow": "수",
      "tmin": 4,
      "tmax": 18,
-     "pop": 30,
+     "pop": 0,
      "wx": "맑음",
      "icon": "☀️"
     },
@@ -124,19 +124,19 @@ const WEATHER = {
      "date": "2026-12-03",
      "label": "모레",
      "dow": "목",
-     "tmin": 11,
+     "tmin": 12,
      "tmax": 20,
-     "pop": 30,
-     "wx": "맑음",
-     "icon": "☀️"
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
     },
     {
      "date": "2026-12-04",
      "label": "글피",
      "dow": "금",
-     "tmin": 5,
+     "tmin": 4,
      "tmax": 18,
-     "pop": 0,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     }
@@ -160,8 +160,8 @@ const WEATHER = {
      "date": "2026-12-02",
      "label": "내일",
      "dow": "수",
-     "tmin": 2,
-     "tmax": 18,
+     "tmin": 3,
+     "tmax": 19,
      "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
@@ -170,19 +170,19 @@ const WEATHER = {
      "date": "2026-12-03",
      "label": "모레",
      "dow": "목",
-     "tmin": 8,
+     "tmin": 10,
      "tmax": 20,
      "pop": 30,
-     "wx": "흐림",
-     "icon": "☁️"
+     "wx": "맑음",
+     "icon": "☀️"
     },
     {
      "date": "2026-12-04",
      "label": "글피",
      "dow": "금",
-     "tmin": 4,
-     "tmax": 17,
-     "pop": 10,
+     "tmin": 2,
+     "tmax": 18,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     }
@@ -219,18 +219,18 @@ const WEATHER = {
      "tmin": 8,
      "tmax": 21,
      "pop": 20,
-     "wx": "맑음",
-     "icon": "☀️"
+     "wx": "구름많음",
+     "icon": "⛅"
     },
     {
      "date": "2026-12-04",
      "label": "글피",
      "dow": "금",
-     "tmin": 7,
+     "tmin": 6,
      "tmax": 19,
-     "pop": 30,
-     "wx": "맑음",
-     "icon": "☀️"
+     "pop": 20,
+     "wx": "구름많음",
+     "icon": "⛅"
     }
    ]
   },
@@ -253,8 +253,8 @@ const WEATHER = {
      "label": "내일",
      "dow": "수",
      "tmin": 2,
-     "tmax": 17,
-     "pop": 20,
+     "tmax": 18,
+     "pop": 0,
      "wx": "맑음",
      "icon": "☀️"
     },
@@ -262,11 +262,11 @@ const WEATHER = {
      "date": "2026-12-03",
      "label": "모레",
      "dow": "목",
-     "tmin": 8,
+     "tmin": 10,
      "tmax": 18,
      "pop": 30,
-     "wx": "흐림",
-     "icon": "☁️"
+     "wx": "구름많음",
+     "icon": "⛅"
     },
     {
      "date": "2026-12-04",
@@ -274,7 +274,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": 3,
      "tmax": 16,
-     "pop": 20,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     }
