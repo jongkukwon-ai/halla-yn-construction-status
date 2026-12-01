@@ -1,7 +1,7 @@
 // 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보)
 const WEATHER = {
- "updated": "2026-12-01 17:20",
- "base": "12/01 17:00",
+ "updated": "2026-12-01 20:20",
+ "base": "12/01 20:00",
  "source": "기상청 단기예보",
  "regions": [
   {
@@ -44,7 +44,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": 7,
      "tmax": 18,
-     "pop": 30,
+     "pop": 0,
      "wx": "맑음",
      "icon": "☀️"
     }
@@ -91,8 +91,8 @@ const WEATHER = {
      "tmin": 7,
      "tmax": 19,
      "pop": 20,
-     "wx": "구름많음",
-     "icon": "⛅"
+     "wx": "맑음",
+     "icon": "☀️"
     }
    ]
   },
@@ -116,7 +116,7 @@ const WEATHER = {
      "dow": "수",
      "tmin": 4,
      "tmax": 18,
-     "pop": 0,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     },
@@ -136,7 +136,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": 4,
      "tmax": 18,
-     "pop": 30,
+     "pop": 0,
      "wx": "맑음",
      "icon": "☀️"
     }
@@ -182,7 +182,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": 2,
      "tmax": 18,
-     "pop": 30,
+     "pop": 0,
      "wx": "맑음",
      "icon": "☀️"
     }
@@ -208,7 +208,7 @@ const WEATHER = {
      "dow": "수",
      "tmin": 1,
      "tmax": 19,
-     "pop": 0,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     },
@@ -218,9 +218,9 @@ const WEATHER = {
      "dow": "목",
      "tmin": 8,
      "tmax": 21,
-     "pop": 20,
-     "wx": "구름많음",
-     "icon": "⛅"
+     "pop": 30,
+     "wx": "맑음",
+     "icon": "☀️"
     },
     {
      "date": "2026-12-04",
@@ -229,8 +229,8 @@ const WEATHER = {
      "tmin": 6,
      "tmax": 19,
      "pop": 20,
-     "wx": "구름많음",
-     "icon": "⛅"
+     "wx": "맑음",
+     "icon": "☀️"
     }
    ]
   },
@@ -254,7 +254,7 @@ const WEATHER = {
      "dow": "수",
      "tmin": 2,
      "tmax": 18,
-     "pop": 0,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     },
@@ -265,8 +265,8 @@ const WEATHER = {
      "tmin": 10,
      "tmax": 18,
      "pop": 30,
-     "wx": "구름많음",
-     "icon": "⛅"
+     "wx": "맑음",
+     "icon": "☀️"
     },
     {
      "date": "2026-12-04",
@@ -274,7 +274,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": 3,
      "tmax": 16,
-     "pop": 30,
+     "pop": 0,
      "wx": "맑음",
      "icon": "☀️"
     }
