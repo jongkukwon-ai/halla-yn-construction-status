@@ -1,7 +1,7 @@
 // 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보)
 const WEATHER = {
- "updated": "2026-12-04 00:20",
- "base": "12/03 23:00",
+ "updated": "2026-12-04 02:20",
+ "base": "12/04 02:00",
  "source": "기상청 단기예보",
  "regions": [
   {
@@ -60,7 +60,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": 6,
      "tmax": 19,
-     "pop": 20,
+     "pop": 0,
      "wx": "맑음",
      "icon": "☀️"
     },
