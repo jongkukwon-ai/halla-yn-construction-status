@@ -1,7 +1,7 @@
 // 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보)
 const WEATHER = {
- "updated": "2026-12-03 14:20",
- "base": "12/03 14:00",
+ "updated": "2026-12-03 17:20",
+ "base": "12/03 17:00",
  "source": "기상청 단기예보",
  "regions": [
   {
@@ -34,7 +34,7 @@ const WEATHER = {
      "dow": "토",
      "tmin": 7,
      "tmax": 17,
-     "pop": 60,
+     "pop": 80,
      "wx": "비",
      "icon": "🌧️"
     },
@@ -42,7 +42,7 @@ const WEATHER = {
      "date": "2026-12-06",
      "label": "글피",
      "dow": "일",
-     "tmin": 16,
+     "tmin": 17,
      "tmax": 19,
      "pop": 80,
      "wx": "비",
@@ -114,7 +114,7 @@ const WEATHER = {
      "date": "2026-12-04",
      "label": "내일",
      "dow": "금",
-     "tmin": 3,
+     "tmin": 4,
      "tmax": 18,
      "pop": 0,
      "wx": "맑음",
@@ -125,7 +125,7 @@ const WEATHER = {
      "label": "모레",
      "dow": "토",
      "tmin": 5,
-     "tmax": 14,
+     "tmax": 15,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -136,7 +136,7 @@ const WEATHER = {
      "dow": "일",
      "tmin": 16,
      "tmax": 20,
-     "pop": 80,
+     "pop": 70,
      "wx": "비",
      "icon": "🌧️"
     }
@@ -160,7 +160,7 @@ const WEATHER = {
      "date": "2026-12-04",
      "label": "내일",
      "dow": "금",
-     "tmin": 1,
+     "tmin": 2,
      "tmax": 17,
      "pop": 0,
      "wx": "맑음",
@@ -171,7 +171,7 @@ const WEATHER = {
      "label": "모레",
      "dow": "토",
      "tmin": 4,
-     "tmax": 12,
+     "tmax": 13,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -182,7 +182,7 @@ const WEATHER = {
      "dow": "일",
      "tmin": 16,
      "tmax": 21,
-     "pop": 80,
+     "pop": 70,
      "wx": "비",
      "icon": "🌧️"
     }
@@ -226,8 +226,8 @@ const WEATHER = {
      "date": "2026-12-06",
      "label": "글피",
      "dow": "일",
-     "tmin": 11,
-     "tmax": 16,
+     "tmin": 12,
+     "tmax": 15,
      "pop": 70,
      "wx": "비",
      "icon": "🌧️"
@@ -273,8 +273,8 @@ const WEATHER = {
      "label": "글피",
      "dow": "일",
      "tmin": 14,
-     "tmax": 17,
-     "pop": 70,
+     "tmax": 16,
+     "pop": 60,
      "wx": "비",
      "icon": "🌧️"
     }
