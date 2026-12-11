@@ -370,7 +370,8 @@ write(f, rep(s, '`YN-APT-0001`·`YN-SOC-0001`', '`(지사 약칭)-APT-0001`·`(�
 (T / 'CHANGELOG.md').write_text('# CHANGELOG\n\n## {{TODAY}} — 초기 구축 ({{BRANCH}})\n- 한라시멘트 지사 정보 조회 시스템 키트로 생성. 권역: {{REGION}} ({{SIDO_DOTS}})\n', encoding='utf-8')
 # ── 키트 최상위: 설정 스크립트·설명서 ──
 SRC = Path(__file__).resolve().parent / 'src'
-for name in ['setup_branch.py', 'README.md']:
+for name in ['setup_branch.py', 'README.md', 'CLAUDE.md']:
     shutil.copy(SRC / name, KIT / name)
+shutil.copy(SRC / 'site_CLAUDE.md', T / 'CLAUDE.md')   # 만든 사이트용 운영 안내
 shutil.copy(SRC / 'tools_README.md', T / 'construction/tools/README.md')
 print('키트 완료:', KIT)
