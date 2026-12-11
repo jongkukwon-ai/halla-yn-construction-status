@@ -516,9 +516,9 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "2029~2030",
-   "ym": "2029-12",
-   "precision": "range"
+   "text": "2029.08",
+   "ym": "2029-08",
+   "precision": "month"
   },
   "project_scale": {
    "units": 443,
@@ -4940,6 +4940,106 @@
   },
   "project_status": "착공임박"
  },
+ "YN-APT-0199": {
+  "project_name": "호반써밋 더센트럴 (봉산동)",
+  "province": "대구",
+  "city": "중구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "호반건설"
+  ],
+  "construction_start_date": {
+   "text": "미확인",
+   "ym": null,
+   "precision": null
+  },
+  "expected_completion_date": {
+   "text": "미확인",
+   "ym": null,
+   "precision": null
+  },
+  "project_scale": {
+   "units": 457,
+   "area_m2": null
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0200": {
+  "project_name": "해링턴플레이스 감삼 4차",
+  "province": "대구",
+  "city": "달서구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "진흥기업"
+  ],
+  "construction_start_date": {
+   "text": "미확인",
+   "ym": null,
+   "precision": null
+  },
+  "expected_completion_date": {
+   "text": "미확인",
+   "ym": null,
+   "precision": null
+  },
+  "project_scale": {
+   "units": 299,
+   "area_m2": null
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0201": {
+  "project_name": "동원로얄듀크 (해운대 중동)",
+  "province": "부산",
+  "city": "해운대구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "동원개발"
+  ],
+  "construction_start_date": {
+   "text": "미확인",
+   "ym": null,
+   "precision": null
+  },
+  "expected_completion_date": {
+   "text": "미확인",
+   "ym": null,
+   "precision": null
+  },
+  "project_scale": {
+   "units": 618,
+   "area_m2": null
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0202": {
+  "project_name": "경산대임 B-1BL 공공분양주택 (LH)",
+  "province": "경북",
+  "city": "경산시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "LH"
+  ],
+  "construction_start_date": {
+   "text": "미확인",
+   "ym": null,
+   "precision": null
+  },
+  "expected_completion_date": {
+   "text": "2029",
+   "ym": "2029-12",
+   "precision": "year"
+  },
+  "project_scale": {
+   "units": 275,
+   "area_m2": null
+  },
+  "project_status": "착공임박"
+ },
  "YN-SOC-0001": {
   "project_name": "대저대교",
   "province": "부산",
@@ -5803,6 +5903,87 @@
    "value": null,
    "unit": null,
    "text": "북항 1단계 재개발 부지(약 72,000㎡) 내 신축"
+  },
+  "project_status": "인허가진행"
+ },
+ "YN-SOC-0033": {
+  "project_name": "울산외곽순환고속도로",
+  "province": "울산",
+  "city": "울주군~북구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인(구간별 공구 분할",
+   "업체명 확인 안 됨)"
+  ],
+  "construction_start_date": {
+   "text": "2026.11.13",
+   "ym": "2026-11",
+   "precision": "day"
+  },
+  "expected_completion_date": {
+   "text": "2032 하반기",
+   "ym": "2032-12",
+   "precision": "half"
+  },
+  "project_scale": {
+   "value": 15.1,
+   "unit": "km",
+   "text": "왕복 4차로, 경부고속도로 북울주IC~북구 가대IC, 교량 12개(1.84km)·터널 5개(5.49km) 포함"
+  },
+  "project_status": "공사중"
+ },
+ "YN-SOC-0034": {
+  "project_name": "울산 도시철도 1호선(수소전기트램)",
+  "province": "울산",
+  "city": "중구~남구(신복교차로~태화강역)",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "한신공영 컨소시엄(설계",
+   "일괄입찰",
+   "2026.4 계약)"
+  ],
+  "construction_start_date": {
+   "text": "미확인(우선시공분만 착수)",
+   "ym": null,
+   "precision": null
+  },
+  "expected_completion_date": {
+   "text": "2029(목표)",
+   "ym": "2029-12",
+   "precision": "year"
+  },
+  "project_scale": {
+   "value": 10.85,
+   "unit": "km",
+   "text": "무가선 수소전기트램, 15개 정거장, 신복교차로~공업탑~태화강역"
+  },
+  "project_status": "인허가진행"
+ },
+ "YN-SOC-0035": {
+  "project_name": "서부산의료원",
+  "province": "부산",
+  "city": "사하구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "미확인(2026년 내 목표였으나 지연)",
+   "ym": null,
+   "precision": null
+  },
+  "expected_completion_date": {
+   "text": "2028(목표)",
+   "ym": "2028-12",
+   "precision": "year"
+  },
+  "project_scale": {
+   "value": null,
+   "unit": null,
+   "text": "신평동 소재, 300병상 종합병원(임대형 민간투자사업 BTL)"
   },
   "project_status": "인허가진행"
  }
