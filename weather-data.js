@@ -1,7 +1,7 @@
 // 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보)
 const WEATHER = {
- "updated": "2026-12-11 14:20",
- "base": "12/11 14:00",
+ "updated": "2026-12-11 17:20",
+ "base": "12/11 17:00",
  "source": "기상청 단기예보",
  "regions": [
   {
@@ -23,7 +23,7 @@ const WEATHER = {
      "label": "내일",
      "dow": "토",
      "tmin": 3,
-     "tmax": 12,
+     "tmax": 13,
      "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
@@ -43,7 +43,7 @@ const WEATHER = {
      "label": "글피",
      "dow": "월",
      "tmin": 8,
-     "tmax": 11,
+     "tmax": 12,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -68,8 +68,8 @@ const WEATHER = {
      "date": "2026-12-12",
      "label": "내일",
      "dow": "토",
-     "tmin": 3,
-     "tmax": 12,
+     "tmin": 2,
+     "tmax": 13,
      "pop": 0,
      "wx": "맑음",
      "icon": "☀️"
@@ -78,7 +78,7 @@ const WEATHER = {
      "date": "2026-12-13",
      "label": "모레",
      "dow": "일",
-     "tmin": 6,
+     "tmin": 5,
      "tmax": 13,
      "pop": 60,
      "wx": "비",
@@ -89,7 +89,7 @@ const WEATHER = {
      "label": "글피",
      "dow": "월",
      "tmin": 7,
-     "tmax": 10,
+     "tmax": 11,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -114,7 +114,7 @@ const WEATHER = {
      "date": "2026-12-12",
      "label": "내일",
      "dow": "토",
-     "tmin": 2,
+     "tmin": 1,
      "tmax": 11,
      "pop": 30,
      "wx": "맑음",
@@ -124,7 +124,7 @@ const WEATHER = {
      "date": "2026-12-13",
      "label": "모레",
      "dow": "일",
-     "tmin": 3,
+     "tmin": 2,
      "tmax": 11,
      "pop": 60,
      "wx": "비",
@@ -160,7 +160,7 @@ const WEATHER = {
      "date": "2026-12-12",
      "label": "내일",
      "dow": "토",
-     "tmin": 0,
+     "tmin": -1,
      "tmax": 11,
      "pop": 30,
      "wx": "맑음",
@@ -170,8 +170,8 @@ const WEATHER = {
      "date": "2026-12-13",
      "label": "모레",
      "dow": "일",
-     "tmin": 2,
-     "tmax": 10,
+     "tmin": 3,
+     "tmax": 11,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -253,7 +253,7 @@ const WEATHER = {
      "label": "내일",
      "dow": "토",
      "tmin": 1,
-     "tmax": 9,
+     "tmax": 10,
      "pop": 0,
      "wx": "맑음",
      "icon": "☀️"
