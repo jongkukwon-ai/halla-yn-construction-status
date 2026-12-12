@@ -1,6 +1,6 @@
 // 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보)
 const WEATHER = {
- "updated": "2026-12-12 23:20",
+ "updated": "2026-12-13 00:20",
  "base": "12/12 23:00",
  "source": "기상청 단기예보",
  "regions": [
@@ -9,18 +9,8 @@ const WEATHER = {
    "city": "부산",
    "days": [
     {
-     "date": "2026-12-12",
-     "label": "오늘",
-     "dow": "토",
-     "tmin": 3,
-     "tmax": 13,
-     "pop": 0,
-     "wx": "맑음",
-     "icon": "☀️"
-    },
-    {
      "date": "2026-12-13",
-     "label": "내일",
+     "label": "오늘",
      "dow": "일",
      "tmin": 7,
      "tmax": 13,
@@ -30,7 +20,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-14",
-     "label": "모레",
+     "label": "내일",
      "dow": "월",
      "tmin": 8,
      "tmax": 12,
@@ -40,10 +30,20 @@ const WEATHER = {
     },
     {
      "date": "2026-12-15",
-     "label": "글피",
+     "label": "모레",
      "dow": "화",
      "tmin": 6,
      "tmax": 10,
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "글피",
+     "dow": "수",
+     "tmin": 7,
+     "tmax": 12,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -55,18 +55,8 @@ const WEATHER = {
    "city": "울산",
    "days": [
     {
-     "date": "2026-12-12",
-     "label": "오늘",
-     "dow": "토",
-     "tmin": 2,
-     "tmax": 13,
-     "pop": 0,
-     "wx": "맑음",
-     "icon": "☀️"
-    },
-    {
      "date": "2026-12-13",
-     "label": "내일",
+     "label": "오늘",
      "dow": "일",
      "tmin": 7,
      "tmax": 14,
@@ -76,7 +66,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-14",
-     "label": "모레",
+     "label": "내일",
      "dow": "월",
      "tmin": 8,
      "tmax": 11,
@@ -86,10 +76,20 @@ const WEATHER = {
     },
     {
      "date": "2026-12-15",
-     "label": "글피",
+     "label": "모레",
      "dow": "화",
      "tmin": 6,
      "tmax": 9,
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "글피",
+     "dow": "수",
+     "tmin": 6,
+     "tmax": 11,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -101,18 +101,8 @@ const WEATHER = {
    "city": "창원",
    "days": [
     {
-     "date": "2026-12-12",
-     "label": "오늘",
-     "dow": "토",
-     "tmin": 1,
-     "tmax": 11,
-     "pop": 0,
-     "wx": "맑음",
-     "icon": "☀️"
-    },
-    {
      "date": "2026-12-13",
-     "label": "내일",
+     "label": "오늘",
      "dow": "일",
      "tmin": 4,
      "tmax": 12,
@@ -122,7 +112,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-14",
-     "label": "모레",
+     "label": "내일",
      "dow": "월",
      "tmin": 7,
      "tmax": 11,
@@ -132,13 +122,23 @@ const WEATHER = {
     },
     {
      "date": "2026-12-15",
-     "label": "글피",
+     "label": "모레",
      "dow": "화",
      "tmin": 4,
      "tmax": 10,
      "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "글피",
+     "dow": "수",
+     "tmin": 4,
+     "tmax": 11,
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
     }
    ]
   },
@@ -147,18 +147,8 @@ const WEATHER = {
    "city": "진주",
    "days": [
     {
-     "date": "2026-12-12",
-     "label": "오늘",
-     "dow": "토",
-     "tmin": -1,
-     "tmax": 11,
-     "pop": 0,
-     "wx": "맑음",
-     "icon": "☀️"
-    },
-    {
      "date": "2026-12-13",
-     "label": "내일",
+     "label": "오늘",
      "dow": "일",
      "tmin": 4,
      "tmax": 11,
@@ -168,7 +158,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-14",
-     "label": "모레",
+     "label": "내일",
      "dow": "월",
      "tmin": 6,
      "tmax": 11,
@@ -178,13 +168,23 @@ const WEATHER = {
     },
     {
      "date": "2026-12-15",
-     "label": "글피",
+     "label": "모레",
      "dow": "화",
      "tmin": 4,
      "tmax": 10,
      "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "글피",
+     "dow": "수",
+     "tmin": 4,
+     "tmax": 10,
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
     }
    ]
   },
@@ -193,18 +193,8 @@ const WEATHER = {
    "city": "포항",
    "days": [
     {
-     "date": "2026-12-12",
-     "label": "오늘",
-     "dow": "토",
-     "tmin": 2,
-     "tmax": 12,
-     "pop": 0,
-     "wx": "맑음",
-     "icon": "☀️"
-    },
-    {
      "date": "2026-12-13",
-     "label": "내일",
+     "label": "오늘",
      "dow": "일",
      "tmin": 4,
      "tmax": 12,
@@ -214,7 +204,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-14",
-     "label": "모레",
+     "label": "내일",
      "dow": "월",
      "tmin": 8,
      "tmax": 9,
@@ -224,10 +214,20 @@ const WEATHER = {
     },
     {
      "date": "2026-12-15",
-     "label": "글피",
+     "label": "모레",
      "dow": "화",
      "tmin": 5,
      "tmax": 8,
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "글피",
+     "dow": "수",
+     "tmin": 5,
+     "tmax": 11,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -239,18 +239,8 @@ const WEATHER = {
    "city": "대구",
    "days": [
     {
-     "date": "2026-12-12",
-     "label": "오늘",
-     "dow": "토",
-     "tmin": 1,
-     "tmax": 10,
-     "pop": 0,
-     "wx": "맑음",
-     "icon": "☀️"
-    },
-    {
      "date": "2026-12-13",
-     "label": "내일",
+     "label": "오늘",
      "dow": "일",
      "tmin": 2,
      "tmax": 10,
@@ -260,7 +250,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-14",
-     "label": "모레",
+     "label": "내일",
      "dow": "월",
      "tmin": 5,
      "tmax": 9,
@@ -270,13 +260,23 @@ const WEATHER = {
     },
     {
      "date": "2026-12-15",
-     "label": "글피",
+     "label": "모레",
      "dow": "화",
      "tmin": 3,
      "tmax": 8,
      "pop": 30,
      "wx": "구름많음",
      "icon": "⛅"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "글피",
+     "dow": "수",
+     "tmin": 3,
+     "tmax": 9,
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
     }
    ]
   }
