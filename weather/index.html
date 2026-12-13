@@ -50,12 +50,13 @@
               font-size:13px; color:var(--ink-muted); }
   .now-meta b { color:var(--ink); font-weight:600; }
   .now-time { margin-top:8px; font-size:11px; color:var(--ink-faint); }
-  .days { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
-  .day { border:1px solid var(--border); border-radius:10px; padding:10px 8px; text-align:center; }
+  .days { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:6px; }
+  .day { border:1px solid var(--border); border-radius:10px; padding:10px 4px; text-align:center; min-width:0; }
+  .day.mid { background:var(--surface); }   /* 중기예보 날짜(5일째부터) */
   .day-l { font-size:12px; color:var(--ink-muted); }
   .day-i { font-size:26px; line-height:1.3; }
-  .day-wx { font-size:12px; color:var(--ink-muted); }
-  .day-t { font-size:14px; font-weight:600; margin-top:2px; }
+  .day-wx { font-size:12px; color:var(--ink-muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .day-t { font-size:14px; font-weight:600; margin-top:2px; white-space:nowrap; }
   .day-t .mn { color:var(--cold); } .day-t .mx { color:#C4320A; }
   .day-p { font-size:12px; color:var(--ink-faint); }
 
@@ -253,10 +254,16 @@ function pick(code) {
 window.addEventListener('hashchange', () => { const c = location.hash.slice(1); if (c && c !== office) pick(c); });
 function fcOf(r) { return getJSON(`./data/fc/${r.sd}.json`).then(d => d && d.grids ? d.grids[r.g] || null : null); }
 function obsMonth(r, ym) { return getJSON(`./data/obs/${ym}/${r.sd}.json`).then(d => d && d.grids ? d.grids[r.g] || {} : {}); }
+const SHOW_DAYS = 7;                     // 지금 날씨 옆 일별 예보 일수(오늘 포함) — 중기예보는 발표일 +10일까지 있음
+let midData = null;
+function midDays(r) {                    // 중기예보(mid.json, 하루 2번 갱신)에서 이 지역 중기 지점의 일별 예보
+  return (midData ? Promise.resolve(midData) : getJSON('./data/mid.json').then(d => (midData = d || {})))
+    .then(d => ({ tm: d.tmFc || '', rows: (d.days || {})[(d.map || {})[r.code]] || [] }));
+}
 function dailyStn(r) { return getJSON(`./data/daily/${r.stn}.json`).then(d => d && d.days ? d.days : {}); }
 const baseText = b => b ? `${+b.slice(4, 6)}/${+b.slice(6, 8)} ${b.slice(8, 10)}:${b.slice(10, 12)} 발표` : '';
 
-/* ═══ 지금 날씨 + 4일 요약 ═══════════════════════════════════════════════ */
+/* ═══ 지금 날씨 + 1주일 요약 ═══════════════════════════════════════════════ */
 async function latestObs() {
   const now = new Date(), months = [ymd(now).slice(0, 7)];
   const prev = new Date(now.getFullYear(), now.getMonth() - 1, 1); months.push(ymd(prev).slice(0, 7));
@@ -269,7 +276,7 @@ async function latestObs() {
 async function renderNow() {
   const o = office;
   document.getElementById('now-title').textContent = `지금 날씨 · ${shortName()}`;
-  const [obs, fc] = await Promise.all([latestObs(), fcOf(R())]);
+  const [obs, fc, mid] = await Promise.all([latestObs(), fcOf(R()), midDays(R())]);
   if (o !== office) return;
   const box = document.getElementById('now');
   if (obs) {
@@ -288,15 +295,25 @@ async function renderNow() {
   // 오늘~글피 요약(예보) — 오늘 최저는 이미 지난 새벽 관측과 비교해 낮은 값
   const todayKey = ymd(new Date()).replace(/-/g, ''), obsToday = obs ? Object.entries(await obsMonth(R(), ymd(new Date()).slice(0, 7))).filter(([k]) => k.startsWith(todayKey)).map(([, v]) => v[0]).filter(v => v != null) : [];
   if (o !== office) return;
-  const days = (fc && fc.d || []).slice(0, 4);
-  daysBox.innerHTML = days.length ? days.map(([date, tmin, tmax, pop, wx, icon], i) => {
-      const dt = new Date(date), lab = ['오늘', '내일', '모레', '글피'][Math.round((dt - new Date(ymd(new Date()))) / 864e5)] || `${dt.getMonth() + 1}/${dt.getDate()}`;
+  const todayStr = ymd(new Date());
+  const days = (fc && fc.d || []).filter(d => d[0] >= todayStr).slice(0, 4).map(d => [...d, false]);
+  const nShort = days.length;
+  // 단기예보 뒤 날짜는 중기예보로 이어 붙임(날짜가 이어질 때만)
+  for (const d of mid.rows) {
+    if (days.length >= SHOW_DAYS) break;
+    const last = days.length ? days[days.length - 1][0] : todayStr;
+    const next = ymd(new Date(new Date(last).getTime() + 864e5));
+    if (days.length && d[0] === next) days.push([...d, true]);
+  }
+  daysBox.innerHTML = days.length ? days.map(([date, tmin, tmax, pop, wx, icon, isMid], i) => {
+      const dt = new Date(date), lab = ['오늘', '내일', '모레', '글피'][Math.round((dt - new Date(todayStr)) / 864e5)] || `${dt.getMonth() + 1}/${dt.getDate()}`;
       if (i === 0 && obsToday.length) { tmin = tmin == null ? Math.min(...obsToday) : Math.min(tmin, ...obsToday); tmax = tmax == null ? Math.max(...obsToday) : Math.max(tmax, ...obsToday); }
-      return `<div class="day" title="${date}"><div class="day-l">${lab} (${DOW[dt.getDay()]})</div><div class="day-i">${icon}</div><div class="day-wx">${wx}</div>
+      return `<div class="day${isMid ? ' mid' : ''}" title="${date}${isMid ? ' · 기상청 중기예보' : ''}"><div class="day-l">${lab} (${DOW[dt.getDay()]})</div><div class="day-i">${icon}</div><div class="day-wx">${wx}</div>
       <div class="day-t"><span class="mx">${fmt(tmax, '°', 0)}</span> / <span class="mn">${fmt(tmin, '°', 0)}</span></div>
       <div class="day-p">☂ ${pop == null ? '–' : pop + '%'}</div></div>`; }).join('')
     : '<div class="empty">예보 요약 없음(자동 갱신 후 표시)</div>';
-  document.getElementById('now-desc').textContent = days.length ? `오늘~글피 최고/최저기온·강수확률: 기상청 단기예보 ${baseText(fc.b)} (오늘은 지난 관측 포함)` : '기상청 초단기실황(정시 관측)과 단기예보';
+  const midUsed = days.length > nShort;
+  document.getElementById('now-desc').textContent = days.length ? `${days.length}일 최고/최저기온·강수확률: 오늘~글피 기상청 단기예보 ${fc ? baseText(fc.b) : ''}${midUsed ? `, 그 뒤 중기예보 ${baseText(mid.tm)}` : ''} (오늘은 지난 관측 포함)` : '기상청 초단기실황(정시 관측)과 단기·중기예보';
 }
 
 /* ═══ 시간대별 예보 ═════════════════════════════════════════════════════ */

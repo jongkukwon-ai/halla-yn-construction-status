@@ -137,7 +137,7 @@ def weather_points(offices, regions, given):
 
 
 def wx_place(count, cols):
-    """좁은 화면: 영업소 칸 줄과 그 아래 날씨 줄을 번갈아(cols칸씩) — 칸마다 자리를 직접 지정"""
+    """좁은 화면(1500px 이하 OFFICE_COLS_MID칸, 휴대폰 1칸): 영업소 칸 줄과 그 아래 날씨 줄을 번갈아(cols칸씩) — 칸마다 자리를 직접 지정"""
     out = []
     for i in range(count):
         r, c = 2 * (i // cols) + 1, i % cols + 1
@@ -204,7 +204,7 @@ def main():
         'OFFICE_CHIPS': '\n'.join(f'      <span class="office-chip">{chip(o)}</span>' for o in offices),
         'OFFICE_COLS_MID': str(mid_cols),
         'OFFICE_WX_MID': wx_place(len(offices), mid_cols),
-        'OFFICE_WX_SMALL': wx_place(len(offices), 2),
+        'OFFICE_WX_SMALL': wx_place(len(offices), 1),   # 휴대폰: 한 줄에 영업소 하나(1주일 날씨가 들어가게)
         'KPI_COLS': str(min(n + 1, 6)),
         'KPI_CARDS': '\n'.join(
             [f'    <div class="kpi r{i}">\n      <div class="kpi-label">{sd}</div>\n      <div class="kpi-val" id="kpi-r{i}">—</div>\n      <div class="kpi-sub">개 현장</div>\n    </div>'

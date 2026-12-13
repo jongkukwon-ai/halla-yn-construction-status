@@ -1,11 +1,15 @@
 """영업소 권역 날씨(weather-data.js) 갱신 — GitHub Actions(weather.yml)에서 매시간 실행(예보 내용이 바뀔 때만 커밋).
 
 기상청 단기예보(공공데이터포털 「기상청_단기예보 ((구)_동네예보) 조회서비스」 getVilageFcst)에서
-영업소별 대표 도시의 오늘~글피(최대 4일) 최저·최고기온, 하늘상태, 비·눈(강수형태), 강수확률을 하루 단위로 요약한다.
+영업소별 대표 도시의 오늘~글피(최대 4일) 최저·최고기온, 하늘상태, 비·눈(강수형태), 강수확률을 하루 단위로 요약하고,
+그 뒤 날짜는 기상청 중기예보(「기상청_중기예보 조회서비스」 getMidTa 기온·getMidLandFcst 육상예보, 하루 2번 발표,
+발표일 +3~+10일)로 채워 FORECAST_DAYS일(오늘 포함)을 만든다. 중기예보를 못 받으면 단기예보 4일만 둔다.
 
 전국 날씨 화면(weather/index.html)용 자료도 함께 만든다(weather/data/, 지역 목록 regions.json 기준 — 격자 약 230곳):
   fc/{시도코드}.json             시간대별 예보(단기예보 새 발표가 나올 때만, 하루 8번 × 격자 수)
   obs/{YYYY-MM}/{시도코드}.json  매시간 관측(초단기실황 getUltraSrtNcst) — 3시간마다 지난 22시간 빈 칸 채움(하루 약 24 × 격자 수)
+  mid.json                      중기예보 일별 요약(중기 지점별) + 지역 → 중기 지점 연결(map). 새 발표 때만(하루 2번, 약 180건)
+                                 지점 목록은 mid_points.json(기상청 중기기온 예보구역 176곳)
   daily/{지점번호}.json          지난 날씨 일자료(「기상청_지상(종관, ASOS) 일자료 조회서비스」, 2021-01-01부터 어제까지,
                                  2026-11-17 사용자 활용신청 완료). 실패해도 경고만 남기고 화면 예보 갱신은 계속.
   공공데이터포털 하루 호출 한도(기능별 1만 건) 안: 예보 약 1,840 · 관측 약 5,520 · ASOS 약 90건/일.
@@ -29,6 +33,9 @@ KST = timezone(timedelta(hours=9))
 API = 'https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst'
 NCST_API = 'https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getUltraSrtNcst'
 ASOS_API = 'https://apis.data.go.kr/1360000/AsosDalyInfoService/getWthrDataList'
+MID_TA_API = 'https://apis.data.go.kr/1360000/MidFcstInfoService/getMidTa'
+MID_LAND_API = 'https://apis.data.go.kr/1360000/MidFcstInfoService/getMidLandFcst'
+FORECAST_DAYS = 7       # 첫 화면 영업소 날씨 일수(오늘 포함). 중기예보는 발표일 +10일까지라 최대 10일 안팎까지 늘릴 수 있음
 DATA_DIR = ROOT / 'weather' / 'data'
 # 영업소 → 대표 도시의 기상청 종관기상관측(ASOS) 지점 번호
 ASOS_START = '2021-01-01'
@@ -74,7 +81,7 @@ def call(api, params, tries=4):
             d = json.loads(raw)
             hdr = d['response']['header']
             if hdr.get('resultCode') == '03':
-                raise NoData(f'{base_date} {base_time} 발표 자료 없음')
+                raise NoData('해당 발표 자료 없음')
             if hdr.get('resultCode') != '00':
                 raise RuntimeError(f"기상청 응답 {hdr.get('resultCode')} {hdr.get('resultMsg')}")
             items = d['response']['body'].get('items') or {}
@@ -118,6 +125,29 @@ def previous_regions(today):
         return {}
 
 
+def day_label(i, dt):
+    return ['오늘', '내일'][i] if i < 2 else DAYS[dt.weekday()]
+
+
+def add_mid_days(days, region, today):
+    """단기예보 요약 뒤에 중기예보 날짜를 이어 붙여 FORECAST_DAYS일로(중기 자료가 없으면 그대로)"""
+    mid = load_json(DATA_DIR / 'mid.json')
+    code = mid_code_for(*region)
+    have = {d['date'] for d in days}
+    for date, tmin, tmax, pop, wx, icon in (mid.get('days', {}).get(code) or []):
+        if len(days) >= FORECAST_DAYS:
+            break
+        dt = datetime.strptime(date, '%Y-%m-%d').date()
+        i = (dt - today).days
+        if date in have or i < len(days) or i >= FORECAST_DAYS:
+            continue
+        if i != len(days):                      # 날짜가 비면(단기·중기 사이 공백) 거기서 멈춤
+            break
+        days.append({'date': date, 'label': day_label(i, dt), 'dow': DAYS[dt.weekday()], 'tmin': tmin, 'tmax': tmax,
+                     'pop': pop, 'wx': wx, 'icon': icon, 'mid': True})
+    return days
+
+
 def summarize(items, today):
     """시간별 예보 → 날짜별 {tmin, tmax, pop, sky, pty, icon}"""
     by = defaultdict(dict)                      # (날짜, 시각) → {분류: 값}
@@ -152,7 +182,7 @@ def summarize(items, today):
             s = Counter(day_sky).most_common(1)[0][0] if day_sky else '1'
             pty, icon = {'1': ('맑음', '☀️'), '3': ('구름많음', '⛅'), '4': ('흐림', '☁️')}.get(s, ('맑음', '☀️'))
         dt = today + timedelta(days=i)
-        days.append({'date': dt.isoformat(), 'label': ['오늘', '내일', '모레', '글피'][i],
+        days.append({'date': dt.isoformat(), 'label': day_label(i, dt),
                      'dow': DAYS[dt.weekday()], 'tmin': None if tmin is None else round(tmin),
                      'tmax': None if tmax is None else round(tmax), 'pop': max(pops) if pops else None,
                      'wx': pty, 'icon': icon})
@@ -187,13 +217,14 @@ def main():
             days = summarize(items, today)
             if not days:
                 raise RuntimeError('예보 자료가 비어 있음')
+            days = add_mid_days(days, (city, nx, ny), today)
             out.append({'office': name, 'city': city, 'days': days})
             streak = 0
         except RuntimeError as e:
             print(f'::warning::{name}: {e}')       # GitHub 주석(로그인 없이 확인 가능)으로 원인 남김
             if name not in prev:
                 raise SystemExit(f'{name}: 예보를 받지 못했고 오늘 자 직전 자료도 없어 갱신하지 않음')
-            out.append(prev[name])              # 이 권역만 직전 예보 유지
+            out.append({**prev[name], 'days': add_mid_days([d for d in prev[name]['days'] if not d.get('mid')], (city, nx, ny), today)})   # 이 권역만 직전 단기예보 유지
             failed.append(name)
             streak += 1
             if streak >= 2 and len(failed) == len(out):
@@ -201,10 +232,13 @@ def main():
         time.sleep(0.5)
     if len(failed) == len(REGIONS):
         raise SystemExit('모든 권역 실패 — 갱신하지 않음')
+    mid_tm = load_json(DATA_DIR / 'mid.json').get('tmFc', '')
     data = {'updated': now.strftime('%Y-%m-%d %H:%M'),
             'base': f'{base_date[4:6]}/{base_date[6:]} {base_time[:2]}:{base_time[2:]}',
             'source': '기상청 단기예보', 'regions': out}
-    OUT.write_text('// 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보)\n'
+    if any(d.get('mid') for r in out for d in r['days']):
+        data['mid_base'] = f'{mid_tm[4:6]}/{mid_tm[6:8]} {mid_tm[8:10]}:{mid_tm[10:12]}'
+    OUT.write_text('// 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보·중기예보)\n'
                    'const WEATHER = ' + json.dumps(data, ensure_ascii=False, indent=1) + ';\n', encoding='utf-8', newline='\n')
     print(f'날씨 갱신: {data["base"]} 발표, {len(out)}개 권역 × {len(out[0]["days"])}일'
           + (f' (직전 예보 유지: {", ".join(failed)})' if failed else ''))
@@ -514,6 +548,144 @@ def update_daily(key, now):
     print(f'지난 날씨(ASOS): {len(todo)}개 지점 중 {added}일 추가' + (f', 실패 {fails}' if fails else ''))
 
 
+# ── 중기예보(발표일 +3~+10일) ─────────────────────────────────────────────────────
+# 지점: mid_points.json(중기기온 예보구역 regId). 육상예보(강수확률·날씨)는 regId 앞자리로 정한 10개 구역 단위.
+MID_LAND = {'11A0': '11B00000', '11B1': '11B00000', '11B2': '11B00000', '11C1': '11C10000', '11C2': '11C20000',
+            '11D1': '11D10000', '11D2': '11D20000', '11E0': '11H10000', '11F1': '11F10000', '21F1': '11F10000',
+            '11F2': '11F20000', '21F2': '11F20000', '11G0': '11G00000', '11H1': '11H10000', '11H2': '11H20000'}
+# 시·도 → 고를 수 있는 중기 지점(regId 앞자리) — 이웃 시·도 지점으로 잘못 연결되지 않게
+MID_SIDO = {'서울': ('11B',), '인천': ('11B', '11A'), '경기': ('11B',), '강원': ('11D',), '충청북': ('11C1',),
+            '대전': ('11C2',), '세종': ('11C2',), '충청남': ('11C2',), '전라북': ('11F1', '21F1'), '전북': ('11F1', '21F1'),
+            '광주': ('11F2', '21F2'), '전라남': ('11F2', '21F2'), '대구': ('11H1',), '경상북': ('11H1', '11E'),
+            '부산': ('11H2',), '울산': ('11H2',), '경상남': ('11H2',), '제주': ('11G',)}
+MID_SKIP = {'성판악', '산천단', '한남', '이어도', '독도', '대관령', '추풍령', '흑산도', '순천시'}   # 산·섬 관측 지점, 중복 이름
+
+
+def mid_points():
+    return [p for p in load_json(DATA_DIR / 'mid_points.json').get('points', []) if p[1] not in MID_SKIP]
+
+
+def mid_code_for(city, nx, ny):
+    """영업소 대표 도시 → 중기 지점 regId. 예보 격자가 같은 지역(regions.json)의 연결을 쓰고(경기 광주·광주광역시처럼
+    이름이 같은 곳을 구분), 없으면 이름이 같은 지점"""
+    stem = city[:-1] if len(city) > 2 and city[-1] in '시군구' else city
+    rows = [r for r in load_json(DATA_DIR / 'regions.json').get('regions', []) if (r[4], r[5]) == (nx, ny)]
+    rows.sort(key=lambda r: not (r[2].split()[0].startswith(stem) if r[2] else r[1].startswith(stem)))
+    m = mid_map()
+    if rows and rows[0][0] in m:
+        return m[rows[0][0]]
+    return next((p[0] for p in mid_points() if p[1] in (city, stem)), None)
+
+
+_MID_MAP = None
+
+
+def mid_map():
+    """전국 지역(regions.json 행정구역코드) → 중기 지점 regId: 같은 시·도 안에서 이름이 같은 지점, 없으면 가장 가까운 지점"""
+    global _MID_MAP
+    if _MID_MAP is not None:
+        return _MID_MAP
+    pts, out = mid_points(), {}
+    for code, sido, si, gu, nx, ny, lon, lat, *_ in load_json(DATA_DIR / 'regions.json').get('regions', []):
+        pre = next((v for k, v in MID_SIDO.items() if sido.startswith(k)), None)
+        cand = [p for p in pts if pre is None or p[0].startswith(pre)] or pts
+        name = si.split()[0] if si else ''
+        stem = name[:-1] if len(name) > 2 and name[-1] in '시군구' else name
+        same = [p for p in cand if stem and p[1] == stem]
+        best = same[0] if same else min(cand, key=lambda p: (p[2] - lat) ** 2 + ((p[3] - lon) * 0.82) ** 2)
+        out[code] = best[0]
+    _MID_MAP = out
+    return out
+
+
+def mid_issues(now):
+    """받을 수 있는 중기예보 발표 시각(최근 것부터) — 06·18시 발표, 약 30분 뒤부터"""
+    t, out = now - timedelta(minutes=30), []
+    for back in range(0, 2):
+        d = (t - timedelta(days=back)).strftime('%Y%m%d')
+        for hh in ('1800', '0600'):
+            tm = d + hh
+            if datetime.strptime(tm, '%Y%m%d%H%M').replace(tzinfo=KST) <= t:
+                out.append(tm)
+    return out
+
+
+def mid_wx(text):
+    """중기 날씨 문구 → (짧은 날씨, 아이콘)"""
+    text = text or ''
+    if '비' in text and '눈' in text:
+        return '비/눈', '🌨️'
+    if '눈' in text:
+        return '눈', '❄️'
+    if '소나기' in text:
+        return '소나기', '🌦️'
+    if '비' in text:
+        return '비', '🌧️'
+    if '흐림' in text or '흐리' in text:
+        return '흐림', '☁️'
+    if '구름' in text:
+        return '구름많음', '⛅'
+    return ('맑음', '☀️') if text else ('', '')
+
+
+def mid_call(key, api, reg, tm):
+    items = call(api, {'serviceKey': key, 'pageNo': 1, 'numOfRows': 10, 'dataType': 'JSON', 'regId': reg, 'tmFc': tm})
+    if not items:
+        raise NoData('중기예보 자료 없음')
+    return items[0]
+
+
+def update_mid(key, now):
+    """중기예보(새 발표가 나왔을 때만) → weather/data/mid.json"""
+    path = DATA_DIR / 'mid.json'
+    old = load_json(path)
+    tm = None
+    for cand in mid_issues(now):
+        if cand == old.get('tmFc'):
+            print(f'중기예보: {cand} 발표 이미 반영')
+            return
+        try:
+            mid_call(key, MID_LAND_API, '11B00000', cand)
+            tm = cand
+            break
+        except NoData:
+            continue
+    if not tm:
+        raise RuntimeError('받을 수 있는 중기예보 발표가 없음')
+    m = mid_map()
+    codes = sorted(set(m.values()) | {c for c in (mid_code_for(r[1], r[2], r[3]) for r in REGIONS) if c})
+    lands = sorted({MID_LAND[c[:4]] for c in codes if c[:4] in MID_LAND})
+    land = dict((z, r) for z, r in parallel(lambda z: mid_call(key, MID_LAND_API, z, tm), lands) if not isinstance(r, Exception))
+    ta = dict((c, r) for c, r in parallel(lambda c: mid_call(key, MID_TA_API, c, tm), codes) if not isinstance(r, Exception))
+    if not ta or not land:
+        raise RuntimeError(f'중기예보를 받지 못함(기온 {len(ta)}/{len(codes)}, 육상 {len(land)}/{len(lands)})')
+    base = datetime.strptime(tm[:8], '%Y%m%d').date()
+    days = {}
+    for c in codes:
+        t, l = ta.get(c), land.get(MID_LAND.get(c[:4], ''))
+        if not t:
+            continue
+        rows = []
+        for n in range(3, 11):
+            tmin, tmax = num(t.get(f'taMin{n}')), num(t.get(f'taMax{n}'))
+            if tmin is None and tmax is None:
+                continue
+            pops = [num((l or {}).get(k)) for k in (f'rnSt{n}Am', f'rnSt{n}Pm', f'rnSt{n}')]
+            pops = [int(v) for v in pops if v is not None]
+            texts = [(l or {}).get(k) for k in (f'wf{n}Am', f'wf{n}Pm', f'wf{n}')]
+            texts = [v for v in texts if v]
+            wet = [v for v in texts if any(w in v for w in ('비', '눈', '소나기'))]
+            wx, icon = mid_wx((wet or texts[-1:] or [''])[0])
+            rows.append([(base + timedelta(days=n)).isoformat(), None if tmin is None else round(tmin),
+                         None if tmax is None else round(tmax), max(pops) if pops else None, wx, icon])
+        if rows:
+            days[c] = rows
+    if not days:
+        raise RuntimeError('중기예보 내용이 비어 있음')
+    write_json(path, {'source': '기상청 중기예보', 'tmFc': tm, 'fields': DAY_FIELDS, 'map': m}, 'days', days)
+    print(f'중기예보: {tm} 발표, 지점 {len(days)}/{len(codes)}곳, 육상 {len(land)}/{len(lands)}구역')
+
+
 def data_age_hours(now):
     """화면에 걸린 weather-data.js 예보가 발표된 지 몇 시간 지났는지(읽을 수 없으면 None)"""
     try:
@@ -540,6 +712,11 @@ def soft_fail(msg):
 
 if __name__ == '__main__':
     err = None
+    if service_key():                           # 중기예보 먼저(화면 날씨가 그 뒤 날짜를 이어 붙임) — 실패해도 경고만
+        try:
+            update_mid(service_key(), datetime.now(KST))
+        except Exception as e:                  # noqa: BLE001
+            print(f'::warning::중기예보: {type(e).__name__}: {e}')
     try:
         main()
     except SystemExit as e:

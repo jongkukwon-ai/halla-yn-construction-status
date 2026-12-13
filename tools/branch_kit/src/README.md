@@ -95,8 +95,9 @@ python -m quality.build --no-github
 3. 저장소 **Settings → Pages** → Source: Deploy from a branch, Branch: `main` / `(root)` → Save
 4. 저장소 **Settings → Actions → General → Workflow permissions** → **Read and write permissions** 선택 → Save (자동 갱신이 결과를 저장하려면 필요)
 5. 몇 분 뒤 `https://<계정>.github.io/halla-honam-status/` 로 접속. 휴대폰에서 「앱 설치」/「홈 화면에 추가」 가능
-6. **날씨 켜기(선택)**: https://www.data.go.kr 회원가입 → 아래 두 서비스 「활용신청」(무료, 보통 바로 승인)
-   - 기상청_단기예보 ((구)_동네예보) 조회서비스
+6. **날씨 켜기(선택)**: https://www.data.go.kr 회원가입 → 아래 세 서비스 「활용신청」(무료, 보통 바로 승인)
+   - 기상청_단기예보 ((구)_동네예보) 조회서비스 — 오늘~글피 예보
+   - 기상청_중기예보 조회서비스 — 5일째부터 1주일까지(없으면 4일만 나옴)
    - 기상청_지상(종관, ASOS) 일자료 조회서비스
    
    마이페이지의 「일반 인증키(Decoding)」를 복사 → 저장소 **Settings → Secrets and variables → Actions → New repository secret**, 이름 `DATA_GO_KR_KEY`, 값 붙여넣기 → Save.

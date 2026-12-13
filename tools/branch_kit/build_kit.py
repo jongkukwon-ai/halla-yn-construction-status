@@ -68,7 +68,7 @@ s = rep(s, """      .office-chips{grid-template-columns:repeat(3,1fr)}
       .weather-row{grid-template-columns:repeat({{OFFICE_COLS_MID}},1fr)}""", path=f)
 s = rep(s, ".office-wx{display:grid;grid-template-columns:repeat(3,1fr);", ".office-wx{display:grid;grid-template-columns:repeat({{OFFICE_COLS_MID}},1fr);", path=f)
 s = sub1(s, r"      \.office-wx \.office-chip:nth-child\(-n\+3\)\{order:1\}\n.*?\.weather-row>:nth-child\(n\+4\)\{order:4\}\n", "{{OFFICE_WX_MID}}\n", f)
-s = sub1(s, r"      \.office-wx \.office-chip:nth-child\(n\)\{order:1;margin-top:0\}\n.*?\.weather-row>:nth-child\(n\+5\)\{order:6\}\n", "{{OFFICE_WX_SMALL}}\n", f)
+s = sub1(s, r"      \.office-wx \.office-chip:nth-child\(1\)\{grid-area:1/1;margin-top:0px\}\n.*?\.weather-row>:nth-child\(6\)\{grid-area:12/1\}\n", "{{OFFICE_WX_SMALL}}\n", f)
 s = rep(s, '.weather-row{display:grid;grid-template-columns:repeat(6,1fr);', '.weather-row{display:grid;grid-template-columns:repeat({{OFFICE_COUNT}},1fr);', path=f)
 s = rep(s, '<div class="nav-card-title">영남지역 착공현황</div>', '<div class="nav-card-title">{{REGION}} 착공현황</div>', path=f)
 s = rep(s, '<div class="nav-card-desc">영남 5개 시도 아파트·SOC 착공 현장', '<div class="nav-card-desc">{{REGION}} 아파트·SOC 착공 현장', path=f)
@@ -335,7 +335,8 @@ s = sub1(s, r"REGIONS = \[\('부산'.*?\n.*?\n", "BRANCH = json.loads((ROOT / 'b
          "REGIONS = [tuple(x[:4]) for x in BRANCH['weather']]\n", f)
 s = rep(s, "    stn_of = {'부산': 159, '울산': 152, '경남동부': 155, '경남서부': 192, '경북동부': 138, '경북서부': 143}\n",
         "    stn_of = {x[0]: x[4] for x in BRANCH['weather']}\n", path=f)
-assert '부산' not in s, [l for l in s.splitlines() if '부산' in l]
+_mid = re.search(r"MID_SIDO = \{.*?\}\n", s, re.S).group(0)      # 전국 시·도 → 중기예보 지점 표(모든 지사 공통)
+assert '부산' not in s.replace(_mid, ''), [l for l in s.splitlines() if '부산' in l]
 write(f, s)
 f = '.github/workflows/weather.yml'; s = read(f)
 s = sub1(s, r"\n  # 아침 카카오 뉴스 발송 시작.*\Z", "\n", f)
@@ -352,7 +353,7 @@ s = rep(s, "(부산·울산·창원·진주·포항·대구는 11-16부터)", ''
 s = rep(s, "r.sido.startsWith('부산') && !r.si", "r.sido === '{{FIRST_SIDO_FULL}}' && !r.si", path=f)
 assert '영남' not in s and '부산' not in s
 write(f, s)
-(T / 'weather-data.js').write_text('// 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보)\nconst WEATHER = null;\n', encoding='utf-8')
+(T / 'weather-data.js').write_text('// 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보·중기예보)\nconst WEATHER = null;\n', encoding='utf-8')
 
 # ── 세움터 도구 주석 ──
 f = 'construction/tools/import_seumter.py'; s = read(f)
