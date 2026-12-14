@@ -162,5 +162,61 @@ class HubRow(unittest.TestCase):
         site_sync.guard(30, 30)
 
 
+class Seumter(unittest.TestCase):
+    def fake_sheets(self, name, data):
+        return {
+            '목차': [['기간 2026.10.01 ~ 2026.10.31']],
+            '착공_01': [['시도', '시군구', '총계', '주거용', None],
+                        [None, None, None, '단독주택', '공동주택'],
+                        ['부산광역시', '소계', 90000, 10000, 70000],
+                        ['부산광역시', '해운대구', 60000, 5000, 52000],
+                        ['경상남도', '창원시 성산구', 30000, 5000, 18000],
+                        ['서울특별시', '종로구', 9999, 0, 9999]],
+            '허가_01': [['시도', '시군구', '총계', '주거용', None], ['부산광역시', '해운대구', 1, 1, 1]],
+        }
+
+    def test_read_apt_starts(self):
+        import import_seumter
+        orig = import_seumter.sheets
+        import_seumter.sheets = self.fake_sheets
+        try:
+            got = site_sync.read_apt_starts('시군구별_용도별_건축허가_착공_준공_현황(2026년10월).xlsx', b'')
+        finally:
+            import_seumter.sheets = orig
+        self.assertEqual(got, {('부산', '해운대구', '2026-10'): 52000.0, ('경남', '창원시', '2026-10'): 18000.0})
+
+    def test_read_apt_starts_no_column(self):
+        import import_seumter
+        orig = import_seumter.sheets
+        import_seumter.sheets = lambda n, d: {'목차': [['2026.10.01 ~']], '착공_01': [['시도', '시군구', '총계'], ['부산광역시', '해운대구', 1]]}
+        try:
+            with self.assertRaises(RuntimeError):
+                site_sync.read_apt_starts('x(2026년10월).xlsx', b'')
+        finally:
+            import_seumter.sheets = orig
+
+    def row(self, sgg, start, area):
+        return [1, 'X', '부산' if '구' in sgg and '창원' not in sgg else '경남', sgg, 'A', start, '2029.01', 300, area,
+                '아파트', '공사중', '미확인', '', False]
+
+    def test_gap_reported(self):
+        g = site_sync.seumter_gaps({('부산', '해운대구', '2026-10'): 52000.0}, [self.row('해운대구', '2026.10', 40000)], ['2026-10'])
+        self.assertEqual(len(g), 1)
+        self.assertEqual((g[0]['province'], g[0]['city'], g[0]['month'], g[0]['gap']), ('부산', '해운대구', '2026-10', 12000))
+
+    def test_gap_small_ignored(self):
+        g = site_sync.seumter_gaps({('부산', '해운대구', '2026-10'): 49999.0}, [self.row('해운대구', '2026.10(예정)', 40000)], ['2026-10'])
+        self.assertEqual(g, [])
+
+    def test_changwon_merged(self):
+        rows = [self.row('창원 성산구', '2026.10', 10000), self.row('창원 의창구', '2026.10', 5000)]
+        g = site_sync.seumter_gaps({('경남', '창원시', '2026-10'): 18000.0}, rows, ['2026-10'])
+        self.assertEqual(g, [])
+
+    def test_other_month_ignored(self):
+        g = site_sync.seumter_gaps({('부산', '해운대구', '2026-09'): 52000.0}, [], ['2026-10'])
+        self.assertEqual(g, [])
+
+
 if __name__ == '__main__':
     unittest.main()

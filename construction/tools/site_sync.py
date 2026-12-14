@@ -146,6 +146,76 @@ def add_keys(keys, no, p):
                      'biz': p['biz'][:30], 'hh': p['units'], 'auto': 'site_sync'}
 
 
+# ── 2순위 세움터: 시·군·구 공동주택 착공 연면적 대비 빠진 현장 의심 ──────────────
+GAP_MIN = 10000
+
+
+def read_apt_starts(name, data):
+    """세움터 「시군구별_용도별_건축허가_착공_준공_현황」 → {(광역, 시군구(창원시·포항시는 시), 'YYYY-MM'): 공동주택 착공 ㎡}"""
+    import import_seumter as seum
+    sh = seum.sheets(name, data)
+    text = ' '.join(str(c) for r in sh.get('목차', []) for c in r if c)
+    m = re.search(r'(\d{4})\.(\d{2})\.01\s*~', text) or re.search(r'(\d{4})년\s*(\d{2})월', Path(name).name)
+    if not m:
+        raise RuntimeError(f'{name}: 세움터 기준 월을 찾지 못함')
+    month = f'{m.group(1)}-{m.group(2)}'
+    out = {}
+    for title, rows in sh.items():
+        if '착공' not in title or not title.endswith('_01'):
+            continue
+        col = next((i for r in rows[:8] for i, c in enumerate(r or []) if isinstance(c, str) and '공동주택' in c), None)
+        if col is None:
+            raise RuntimeError(f'{name}: 세움터 공동주택 열 없음(화면 구조 변경?)')
+        for r in rows:
+            if not r or len(r) <= col or not isinstance(r[0], str) or r[0] not in seum.SIDO or r[1] == '소계':
+                continue
+            v = r[col]
+            if not isinstance(v, (int, float)):
+                continue
+            sido, d = seum.SIDO[r[0]], seum.district(r[1] if r[1] not in ('', None) else None)
+            if sido == '경북' and d == '군위군':
+                sido = '대구'
+            out[(sido, d, month)] = out.get((sido, d, month), 0.0) + float(v)
+    if not out:
+        raise RuntimeError(f'{name}: 세움터 착공 시트를 읽지 못함')
+    return out
+
+
+def _sgg_unit(city):
+    return re.sub(r'^(창원|포항)\s.*$', r'\1시', city or '')
+
+
+def seumter_gaps(apt, rows, months):
+    """세움터 공동주택 착공(㎡) − 같은 달 착공으로 목록에 있는 현장 착공면적 합 ≥ 1만㎡ 인 시·군·구·달 → 큰 순"""
+    listed = {}
+    for r in rows:
+        m = re.match(r'(\d{4})\.(\d{2})', str(r[5] or ''))
+        if m:
+            k = (r[2], _sgg_unit(r[3]), f'{m.group(1)}-{m.group(2)}')
+            listed[k] = listed.get(k, 0) + (r[8] or 0)
+    out = []
+    for (sido, sgg, month), v in apt.items():
+        if month not in months:
+            continue
+        gap = round(v - listed.get((sido, sgg, month), 0))
+        if gap >= GAP_MIN:
+            out.append({'province': sido, 'city': sgg, 'month': month, 'seumter': round(v),
+                        'listed': round(listed.get((sido, sgg, month), 0)), 'gap': gap})
+    return sorted(out, key=lambda g: -g['gap'])
+
+
+def fetch_seumter(n=3):
+    """세움터 인허가정보집계 월별 파일 최근 n개월 → (apt, months) — 네트워크(auto_update.py 함수 재사용)"""
+    import auto_update as au
+    monthly, _ = au.eais_list()
+    months = sorted(monthly)[-n:]
+    apt = {}
+    for mo in months:
+        f = au.eais_files(monthly[mo])[0]
+        apt.update(read_apt_starts(f['orignlFileNm'], au.eais_download(f['fileId'])))
+    return apt, months
+
+
 def _rec_id(f):
     return (f[1].strip(), int(float(f[17])))
 
