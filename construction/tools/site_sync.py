@@ -78,6 +78,22 @@ def group_projects(housing, today):
     return out
 
 
+RECENT_BACK, RECENT_AHEAD = 12, 6        # 2026-12-14 사용자 결정: 착공(실제·예정)이 최근 12개월 ~ 앞으로 6개월인 사업만 추가
+
+
+def _shift(ymd, months):
+    y, m = divmod(int(ymd[:4]) * 12 + int(ymd[4:6]) - 1 + months, 12)
+    return f'{y:04d}{m + 1:02d}{ymd[6:8]}'
+
+
+def split_recent(projects, today):
+    """착공일이 [오늘−12개월, 오늘+6개월] 안 → (추가 대상, 참고 목록) — 예정일이 오래 지났거나 먼 미래인 사업은 추가하지 않음"""
+    t = today.replace('-', '')
+    lo, hi = _shift(t, -RECENT_BACK), _shift(t, RECENT_AHEAD)
+    recent = [p for p in projects if lo <= p['start'][:8] <= hi]
+    return recent, [p for p in projects if not lo <= p['start'][:8] <= hi]
+
+
 def split_maybe(projects, rows, ycodes):
     """짝은 못 지었지만 같은 현장일 수 있는 사업(같은 시군구에 같은 동 이름이 단지명·비고에 있거나, 세대수 ±10%·착공 ±1년인 현장)은
     추가하지 않고 「같은 현장인지 확인」 목록으로 → (추가할 것, [(사업, 비슷한 현장 No)])"""
@@ -134,13 +150,14 @@ def _dong(addr):
 def hub_row(no, p, place, today):
     """건축HUB 사업 → RAW 14칸(No, 단지명, 광역, 시군구, 건설사, 착공, 준공, 세대수, 착공면적, 유형, 상태, 분양여부, 비고, 신규)"""
     biz = _clean(p['biz']) or f'{_dong(p["addr"])} 공동주택'.strip()
+    bad_done = bool(p['done']) and p['done'][:6] <= p['start'][:6]       # 원자료 모순(준공예정 ≤ 착공) → 준공 미확인
     note = (f'[자동 추가 {today} · 건축HUB 주택인허가] 대지위치 {_clean(p["addr"])}, 사업승인 {_d(p["approved"])}, '
             f'착공 {"실제" if p["start_actual"] else "예정"} {_d(p["start"])}'
-            + (f', 준공예정 {_d(p["done"])}' if p['done'] else '')
+            + (f', 준공예정 {_d(p["done"])}' + ('(착공보다 빠름)' if bad_done else '') if p['done'] else '')
             + (f', 연면적 {p["area"]:,}㎡' if p['area'] else '')
             + '. 건설사·분양여부는 건축HUB에 없음(청약홈·포털 확인 전)')
     return [no, f'{biz} (자동·건축HUB)', place[0], place[1], '미확인', _ym(p['start']),
-            _ym(p['done']) if p['done'] else '미확인', p['units'], p['area'],
+            _ym(p['done']) if p['done'] and not bad_done else '미확인', p['units'], p['area'],
             '주상복합' if '주상복합' in biz else '아파트', '공사중' if p['start_actual'] else '착공임박', '미확인', note, True]
 
 
@@ -365,6 +382,7 @@ def hub_step(housing_zip, dry=False, limit=MAX_ADD, today=None, seumter=None):
     ycodes = yn_codes()
     housing = sd.read_housing(str(housing_zip), set(ycodes))
     projects = new_hub_projects(group_projects(housing, today.replace('-', '')), rows, keys, sd.code_map(), housing)
+    projects, reference = split_recent(projects, today)
     projects, maybe = split_maybe(projects, raw_lists(html), ycodes)
     guard(len(projects), limit)
     no, added = next_no(rows), []
@@ -379,7 +397,10 @@ def hub_step(housing_zip, dry=False, limit=MAX_ADD, today=None, seumter=None):
     res = {'run': today, 'source': '건축HUB 주택인허가', 'added': [_brief(r) for r in added], 'fills': [],
            'gaps': gaps, 'seumter_months': months,
            'maybe': [{'addr': p['addr'], 'biz': p['biz'], 'units': p['units'], 'start': _ym(p['start']), 'similar_no': no}
-                     for p, no in maybe]}
+                     for p, no in maybe],
+           'reference': [{'addr': p['addr'], 'biz': p['biz'], 'units': p['units'], 'start': _ym(p['start']),
+                          'actual': p['start_actual'], 'province': ycodes[p['code']][0], 'city': ycodes[p['code']][1]}
+                         for p in reference]}
     if not dry:
         if added:
             PAGE.write_text(insert_rows(html, added), encoding='utf-8', newline='')
@@ -435,6 +456,13 @@ def report_md(res, label):
               '다른 현장이면 목록에 직접 넣어 주세요.']
         L += [f"- {m['addr']} · {m['biz'] or '사업명 없음'} · {m['units']:,}세대 · 착공 {m['start']} ↔ 목록 No.{m['similar_no']}"
               for m in res['maybe']]
+    if res.get('reference'):
+        L += ['', f'### 참고 — 착공일이 최근 {RECENT_BACK}개월~앞으로 {RECENT_AHEAD}개월 밖이라 추가하지 않은 사업 ({len(res["reference"])}건)',
+              '예정일이 오래 지났거나(사업 지연·기록 미갱신 가능) 먼 미래인 사업입니다. 확인 후 필요하면 목록에 직접 넣어 주세요.',
+              '<details><summary>목록 펼치기</summary>', '']
+        L += [f"- {m['province']} {m['city']} · {m['biz'] or m['addr']} · {m['units']:,}세대 · 착공 {'실제' if m['actual'] else '예정'} {m['start']}"
+              for m in sorted(res['reference'], key=lambda m: (m['province'], m['city'], m['start']))]
+        L += ['', '</details>']
     if res.get('fills'):
         L += ['', f'### 「미확인」 칸 채움 ({len(res["fills"])}건)']
         L += [f'- No.{no} {FILL_LABEL.get(col, col)} → {val}' for no, col, val in res['fills']]

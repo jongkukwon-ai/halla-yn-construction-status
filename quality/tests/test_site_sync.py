@@ -120,6 +120,17 @@ class NewProjects(unittest.TestCase):
         self.assertNotIn('11110', cm)
 
 
+class Recent(unittest.TestCase):
+    """2026-12-14 사용자 결정: 착공일(실제·예정)이 최근 12개월 ~ 앞으로 6개월인 사업만 추가, 나머지는 참고 목록"""
+
+    def test_split_recent(self):
+        ps = [dict(P_ACTUAL, addr=a, start=s) for a, s in
+              (('a', '20251214'), ('b', '20251213'), ('c', '20270614'), ('d', '20270615'), ('e', '20200101'), ('f', '20261201'))]
+        recent, ref = site_sync.split_recent(ps, '2026-12-14')
+        self.assertEqual([p['addr'] for p in recent], ['a', 'c', 'f'])
+        self.assertEqual([p['addr'] for p in ref], ['b', 'd', 'e'])
+
+
 class HubRow(unittest.TestCase):
     def test_hub_row_values(self):
         r = site_sync.hub_row(190, P_ACTUAL, ('부산', '해운대구'), '2026-12-14')
@@ -148,6 +159,12 @@ class HubRow(unittest.TestCase):
         r = site_sync.hub_row(1, dict(P_ACTUAL, biz='', done=''), ('부산', '해운대구'), '2026-12-14')
         self.assertEqual(r[1], '우동 공동주택 (자동·건축HUB)')
         self.assertEqual(r[6], '미확인')
+
+    def test_done_before_start_is_unknown(self):
+        """건축HUB 원자료에서 준공예정이 착공(예정)보다 빠르면 준공은 「미확인」, 비고에 원래 값"""
+        r = site_sync.hub_row(1, dict(P_ACTUAL, start='20270101', start_actual=False, done='20261231'), ('경남', '밀양시'), '2026-12-14')
+        self.assertEqual(r[6], '미확인')
+        self.assertIn('준공예정 2026-12-31(착공보다 빠름)', r[12])
 
     def test_quotes_escaped(self):
         line = site_sync.row_line(site_sync.hub_row(1, dict(P_ACTUAL, biz='A"B\\C'), ('부산', '해운대구'), '2026-12-14'))
@@ -333,6 +350,13 @@ class Steps(unittest.TestCase):
         self.assertEqual(saved['run'], '2026-12-14')
         self.assertEqual(saved['added'][0]['no'], 2)
         self.assertEqual(res['gaps'][0]['gap'], 20000)         # 세움터 80,000 − 새 현장 60,000
+
+    def test_hub_step_old_start_is_reference(self):
+        res = site_sync.hub_step(self.zip, today='2028-12-14')
+        self.assertEqual(res['added'], [])
+        self.assertEqual(res['reference'][0]['addr'], '부산광역시 해운대구 중동 777번지')
+        self.assertEqual(sorted(rows_of(self.page.read_text(encoding='utf-8'))), [1])
+        self.assertIn('참고', site_sync.report_md(res, '건축HUB'))
 
     def test_hub_step_maybe_not_added(self):
         self.page.write_text(page(raw_line(1, '해운대 테스트', '부산', '해운대구', 300, 40000, '해운대구 우동 100번지 일원'),
