@@ -218,5 +218,62 @@ class Seumter(unittest.TestCase):
         self.assertEqual(g, [])
 
 
+def item(**kw):
+    base = dict(area='부산', name='해운대 테스트', notice='2026-11-20', addr='부산광역시 해운대구 중동 500번지 일원', units=150,
+                movein='2029.05', builder='가나건설(주)', union=False, site_no=None, note=None)
+    base.update(kw)
+    return base
+
+
+def row(no, name='기존 단지', builder='다라건설', sale='분양완료(2025.01)', note='', sgg='해운대구'):
+    return [no, name, '부산', sgg, builder, '2025.01', '2028.01', 300, 40000, '아파트', '공사중', sale, note, False]
+
+
+class Applyhome(unittest.TestCase):
+    def test_applyhome_new_row(self):
+        new, fills = site_sync.applyhome_plan([item()], [row(1)], '2026-12-14')
+        self.assertEqual(fills, [])
+        r = new[0]
+        self.assertEqual(r[1], '해운대 테스트 (자동·청약홈)')
+        self.assertEqual((r[2], r[3], r[4]), ('부산', '해운대구', '가나건설(주)'))
+        self.assertEqual((r[5], r[6], r[7], r[8]), ('미확인', '2029.05', 150, None))
+        self.assertEqual((r[10], r[11]), ('공사중', '분양완료(공고 2026.11)'))
+        self.assertTrue(r[12].startswith('[자동 추가 2026-12-14 · 청약홈] '))
+        self.assertIn('일반분양분', r[12])
+        self.assertIn('추정', r[12])
+
+    def test_changwon_city(self):
+        new, _ = site_sync.applyhome_plan([item(area='경남', addr='경상남도 창원시 성산구 중앙동 99-4번지 일원')], [], '2026-12-14')
+        self.assertEqual((new[0][2], new[0][3]), ('경남', '창원 성산구'))
+
+    def test_future_notice_is_planned(self):
+        new, _ = site_sync.applyhome_plan([item(notice='2027-01-05')], [], '2026-12-14')
+        self.assertEqual(new[0][11], '분양예정(2027.01)')
+
+    def test_skip_small_or_moved_in(self):
+        new, _ = site_sync.applyhome_plan([item(units=99), item(name='b', movein='2026.11'), item(name='c', note='제외')], [], '2026-12-14')
+        self.assertEqual(new, [])
+
+    def test_fill_unknown_only(self):
+        _, fills = site_sync.applyhome_plan([item(site_no=1)], [row(1, builder='미확인', sale='미확인')], '2026-12-14')
+        self.assertEqual(sorted(fills), [(1, 4, '가나건설(주)'), (1, 11, '분양완료(공고 2026.11)')])
+        _, fills = site_sync.applyhome_plan([item(site_no=1)], [row(1)], '2026-12-14')
+        self.assertEqual(fills, [])
+
+    def test_applyhome_fills_hub_row(self):
+        hub = row(7, name='중동 공동주택 (자동·건축HUB)', builder='미확인', sale='미확인',
+                  note='[자동 추가 2026-11-20 · 건축HUB 주택인허가] 대지위치 부산광역시 해운대구 중동 500번지, 사업승인 2024-01-01')
+        new, fills = site_sync.applyhome_plan([item()], [hub], '2026-12-14')
+        self.assertEqual(new, [])
+        self.assertIn((7, 1, '해운대 테스트 (자동·건축HUB)'), fills)
+        self.assertIn((7, 4, '가나건설(주)'), fills)
+
+    def test_apply_fills(self):
+        html = page(raw_line(3, '중동 공동주택 (자동·건축HUB)', '부산', '해운대구', 300, 40000, '비고', builder='미확인'))
+        out = site_sync.apply_fills(html, [(3, 1, '해운대 테스트 (자동·건축HUB)'), (3, 4, '가나건설')])
+        m = rows_of(out)[3]
+        self.assertEqual((m.group(3), m.group(6)), ('해운대 테스트 (자동·건축HUB)', '가나건설'))
+
+
 if __name__ == '__main__':
     unittest.main()

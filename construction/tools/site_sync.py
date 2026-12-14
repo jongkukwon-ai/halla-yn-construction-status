@@ -216,6 +216,84 @@ def fetch_seumter(n=3):
     return apt, months
 
 
+# ── 3순위 청약홈 ───────────────────────────────────────────────
+HUB_TAG, APPLY_TAG = ' (자동·건축HUB)', ' (자동·청약홈)'
+
+
+def _city_of(addr):
+    t = (addr or '').split()
+    if len(t) >= 3 and t[1] in ('창원시', '포항시') and t[2].endswith('구'):
+        return f'{t[1][:-1]} {t[2]}'
+    return t[1] if len(t) >= 2 else ''
+
+
+def _notice_ym(s):
+    m = re.search(r'(\d{4})\D?(\d{2})', s or '')
+    return f'{m.group(1)}.{m.group(2)}' if m else ''
+
+
+def _sale_text(notice, today):
+    ym = _notice_ym(notice)
+    return f'분양예정({ym})' if ym > today[:7].replace('-', '.') else f'분양완료(공고 {ym})'
+
+
+def _addr_row(it, rows):
+    """청약홈 공급위치의 동·번지가 비고에 그대로 있는 같은 광역 현장(건축HUB 자동분 등) → No"""
+    pairs = sd.ADDR.findall(it['addr'] or '')
+    for r in rows:
+        if r[2] == it['area'] and any(sd.bunji_hit(r[12] or '', d, b) for d, b in pairs):
+            return r[0]
+    return None
+
+
+def applyhome_plan(items, rows, today):
+    """applyhome_check.compare 결과 → (새 RAW 줄들(No는 0, 쓸 때 매김), 채우기 [(No, 칸, 값)])"""
+    this_month = today[:7].replace('-', '.')
+    by_no = {r[0]: r for r in rows}
+    new, fills = [], []
+    for it in items:
+        if it.get('note') or it['movein'] <= this_month:
+            continue
+        no = it['site_no'] or _addr_row(it, rows)
+        if no in by_no:
+            r = by_no[no]
+            if r[1].endswith(HUB_TAG) and not r[1].startswith(it['name'] + ' '):
+                fills.append((no, 1, it['name'] + HUB_TAG))
+            if '미확인' in (r[4] or '') and it['builder']:
+                fills.append((no, 4, _clean(it['builder'])))
+            if (r[11] or '미확인') == '미확인' and _notice_ym(it['notice']):
+                fills.append((no, 11, _sale_text(it['notice'], today)))
+            continue
+        if it['units'] < MIN_UNITS:
+            continue
+        note = (f'[자동 추가 {today} · 청약홈] 공급위치 {_clean(it["addr"])}, 입주자모집공고 {it["notice"]}, 입주예정 {it["movein"]}'
+                + (', 주택조합' if it.get('union') else '')
+                + '. 세대수는 청약홈 공급세대(일반분양분)라 실제보다 적을 수 있음. '
+                  '상태 공사중은 선분양 공고가 착공 신고 뒤에 나온다는 제도에 따른 추정(착공 월 미확인)')
+        name = _clean(it['name'])
+        new.append([0, name + APPLY_TAG, it['area'], _city_of(it['addr']), _clean(it['builder']) or '미확인', '미확인',
+                    it['movein'], it['units'], None, '주상복합' if '주상복합' in name else '아파트', '공사중',
+                    _sale_text(it['notice'], today), note, True])
+    return new, fills
+
+
+def apply_fills(html, fills):
+    """채우기 목록대로 해당 No 줄의 칸만 바꿈"""
+    want = {}
+    for no, col, val in fills:
+        want.setdefault(no, []).append((col, val))
+    out = []
+    for line in html.split('\n'):
+        m = sd.ROW.match(line)
+        if m and int(m.group(2)) in want:
+            r = json.loads(line.strip().rstrip(','))
+            for col, val in want[int(m.group(2))]:
+                r[col] = val
+            line = m.group(1) + json.dumps(r, ensure_ascii=False, separators=(',', ':')) + m.group(16)
+        out.append(line)
+    return '\n'.join(out)
+
+
 def _rec_id(f):
     return (f[1].strip(), int(float(f[17])))
 
