@@ -125,6 +125,22 @@ class Conflicts(unittest.TestCase):
         self.assertEqual(conflicts.check(apt(units=500), ev), [])
 
 
+class PortalVerify(unittest.TestCase):
+    """착공현장 자동 추가분 — 호갱노노·네이버부동산 확인 기록(review.json verify) 전까지 확인 필요"""
+
+    def test_auto_row_needs_verify(self):
+        r = apt(note='[자동 추가 2026-12-14 · 건축HUB 주택인허가] 대지위치 ...')
+        self.assertEqual(codes(rules.check_auto(r, None)), {'V1_portal_unverified'})
+        self.assertEqual(rules.verdict(rules.check_auto(r, None)), '확인 필요')
+
+    def test_verified_row_clear(self):
+        r = apt(note='[자동 추가 2026-12-14 · 청약홈] 공급위치 ...')
+        self.assertEqual(rules.check_auto(r, '네이버부동산 2026-12-15'), [])
+
+    def test_manual_row_no_verify_issue(self):
+        self.assertEqual(rules.check_auto(apt(), None), [])
+
+
 class History(unittest.TestCase):
     def test_changes_recorded(self):
         old = {'YN-APT-0001': {'project_status': '착공임박'}, 'YN-APT-0002': {'project_status': '공사중'}}

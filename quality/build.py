@@ -126,6 +126,8 @@ def build(today=None, github=True, html=None):
             s = src['r'].get(str(no)) if kind == 'A' else None
             if kind == 'A':
                 iss = rules.check_apt(r, tym, s, sgg_ok)
+                vf = review.get('verify', {}).get(f'A{no}')
+                iss += rules.check_auto(r, vf)
                 ev = conflicts.evidence_for(no, s, keys.get(str(no)), hub_ev.get(str(no)))
                 cf = conflicts.check(r, ev)
                 for x in cf:
@@ -138,7 +140,7 @@ def build(today=None, github=True, html=None):
                     code = 'H2_dup_confirmed' if d['class'] == '동일 현장 확정' else 'H1_dup_suspect'
                     iss.append(rules.issue(code, 'name', f'No.{other} (점수 {d["score"]}: {", ".join(d["why"])})'))
             else:
-                iss, ev, cf = rules.check_soc(r, tym), {}, []
+                iss, ev, cf, vf = rules.check_soc(r, tym), {}, [], None
             last = blame.get(lines.get((kind, no)))
             limit = REFRESH_DAYS.get(r.get('status'))
             if last and limit and (today - datetime.strptime(last, '%Y-%m-%d').date()).days > limit:
@@ -169,13 +171,17 @@ def build(today=None, github=True, html=None):
                 'first_collected_at': None,                                    # 이력 기록(2026-12-01) 이전은 알 수 없음
                 'last_collected_at': src.get('기준', {}).get('갱신') if kind == 'A' and s and s[0] != '수동' else None,
                 'last_changed_at': last,
-                'verified_at': None,
+                'verified_at': vf,                                             # 호갱노노·네이버부동산 확인 기록(review.json verify)
                 'verification_status': st,
                 'issues': iss,
             }
             sites.append(site)
             qsites[f'{kind}{no}'] = {'id': site['project_id'], 'st': st, 'last': last,
                                      'iss': [[i['code'], i['level'], i['field'], i['msg'], i.get('ack', '')] for i in iss]}
+            if vf or (kind == 'A' and (r.get('note') or '').startswith(rules.AUTO_MARK)):
+                qsites[f'{kind}{no}']['auto'] = 1 if (r.get('note') or '').startswith(rules.AUTO_MARK) else 0
+                if vf:
+                    qsites[f'{kind}{no}']['vf'] = vf
     asof = max([x for x in [src.get('기준', {}).get('갱신')] + [s['last_changed_at'] for s in sites] if x], default=None)
     fails = collect_failures() if github else None
     cnt = lambda v: sum(1 for s in sites if s['verification_status'] == v)
@@ -260,8 +266,9 @@ def write(sites, quality):
     snap_p.write_text(json.dumps(new, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
     if not c.REVIEW.exists():
         c.REVIEW.write_text(json.dumps({'_설명': '관리자 확인 기록 — dup: {"작은No-큰No": "different"|"same"}, '
-                                        'ack: {"A123:규칙코드": "YYYY-MM-DD 확인 내용"} (A=아파트, S=SOC)',
-                                        'dup': {}, 'ack': {}}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+                                        'ack: {"A123:규칙코드": "YYYY-MM-DD 확인 내용"} (A=아파트, S=SOC), '
+                                        'verify: {"A190": "네이버부동산 YYYY-MM-DD"} (자동 추가 현장 포털 확인)',
+                                        'dup': {}, 'ack': {}, 'verify': {}}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     return len(lines)
 
 

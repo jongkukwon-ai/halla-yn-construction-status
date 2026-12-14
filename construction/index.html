@@ -1050,7 +1050,16 @@ function startKind(r) {
 function srcTag(no) {
   const r = RAW.find(x => x[0] === no); if (!r) return '';
   const [cls, lab, t] = startKind(r);
-  return `<span class="src-tag ${cls}" title="${esc(t)}">${lab}</span>`;
+  const auto = isAuto(r) ? `<span class="src-tag plan" title="${esc(String(r[12]).slice(0, 60))}…">자동</span>` : '';
+  return `<span class="src-tag ${cls}" title="${esc(t)}">${lab}</span>${auto}`;
+}
+// 착공현장 자동 추가(construction/tools/site_sync.py, 2026-12-14~) — 비고가 「[자동 추가 」로 시작
+function isAuto(r) { return String(r[12] || '').startsWith('[자동 추가 '); }
+function portalQuery(name) { return String(name || '').replace(/\s*\(자동·[^)]*\)\s*$/, '').replace(/\s*\([^)]*\)/g, '').trim(); }
+function portalLinks(name) {
+  const q = encodeURIComponent(portalQuery(name)), st = 'display:inline-block;margin:2px 6px 2px 0;padding:3px 9px;border:1px solid var(--line);border-radius:7px;font-size:12px;text-decoration:none;color:var(--teal);';
+  return `<a style="${st}" href="https://hogangnono.com/search?q=${q}" target="_blank" rel="noopener">호갱노노에서 보기</a>`
+    + `<a style="${st}" href="https://m.land.naver.com/search/result/${q}" target="_blank" rel="noopener">네이버부동산에서 보기</a>`;
 }
 function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch])); }
 const HAS_Q = typeof QUALITY !== 'undefined' && QUALITY && QUALITY.sites;
@@ -1319,6 +1328,7 @@ function openDetail(r) {
     ['신규 추가',   r[13]?'🆕 신규 추가 현장':'기존 현장'],
   ];
   const q = qOf(r);
+  rows.push(['포털 확인', (q && q.vf ? `검증: ${esc(q.vf)}<br>` : isAuto(r) ? '자동 추가 현장 — 호갱노노·네이버부동산 확인 전<br>' : '') + portalLinks(r[1])]);
   if (q) {
     const items = q.iss.filter(i => i[1] !== 'info' || i[0] === 'B8_planned_start_passed');
     rows.unshift(['검증 상태', qChip(r) + ' ' + esc(q.st)]);
