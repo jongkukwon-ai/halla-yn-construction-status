@@ -1,6 +1,6 @@
 // 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보·중기예보)
 const WEATHER = {
- "updated": "2026-12-14 08:31",
+ "updated": "2026-12-14 09:01",
  "base": "12/14 08:00",
  "source": "기상청 단기예보",
  "regions": [
@@ -30,7 +30,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-16",
-     "label": "수",
+     "label": "16(수)",
      "dow": "수",
      "tmin": 6,
      "tmax": 11,
@@ -40,7 +40,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-17",
-     "label": "목",
+     "label": "17(목)",
      "dow": "목",
      "tmin": 8,
      "tmax": 12,
@@ -76,7 +76,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-16",
-     "label": "수",
+     "label": "16(수)",
      "dow": "수",
      "tmin": 5,
      "tmax": 11,
@@ -86,7 +86,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-17",
-     "label": "목",
+     "label": "17(목)",
      "dow": "목",
      "tmin": 8,
      "tmax": 12,
@@ -122,7 +122,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-16",
-     "label": "수",
+     "label": "16(수)",
      "dow": "수",
      "tmin": 4,
      "tmax": 10,
@@ -132,7 +132,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-17",
-     "label": "목",
+     "label": "17(목)",
      "dow": "목",
      "tmin": 6,
      "tmax": 11,
@@ -168,7 +168,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-16",
-     "label": "수",
+     "label": "16(수)",
      "dow": "수",
      "tmin": 3,
      "tmax": 9,
@@ -178,7 +178,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-17",
-     "label": "목",
+     "label": "17(목)",
      "dow": "목",
      "tmin": 5,
      "tmax": 10,
@@ -214,7 +214,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-16",
-     "label": "수",
+     "label": "16(수)",
      "dow": "수",
      "tmin": 5,
      "tmax": 10,
@@ -224,7 +224,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-17",
-     "label": "목",
+     "label": "17(목)",
      "dow": "목",
      "tmin": 7,
      "tmax": 11,
@@ -260,7 +260,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-16",
-     "label": "수",
+     "label": "16(수)",
      "dow": "수",
      "tmin": 3,
      "tmax": 9,
@@ -270,7 +270,7 @@ const WEATHER = {
     },
     {
      "date": "2026-12-17",
-     "label": "목",
+     "label": "17(목)",
      "dow": "목",
      "tmin": 5,
      "tmax": 9,
