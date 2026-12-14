@@ -71,9 +71,9 @@
       background:transparent;border:1px solid var(--border);color:var(--accent);
     }
 
-    /* 영업소 칸 아래 권역 날씨(기상청 단기·중기예보, weather-data.js) — 영업소 칸과 같은 열에 1주일(일수는 자료대로) */
+    /* 영업소 칸 아래 권역 날씨(기상청 단기·중기예보, weather-data.js) — 영업소 칸과 같은 열에 10일(5일씩 두 줄, 일수는 자료대로) */
     .weather-row{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(10px,1.4vw,20px);margin-top:10px}
-    .wx{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:1px;padding:8px 3px 7px;border-radius:10px;
+    .wx{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px 1px;padding:8px 3px 7px;border-radius:10px;
       background:var(--bg2);border:1px solid var(--border)}
     .wx-d{display:flex;flex-direction:column;align-items:center;gap:1px;min-width:0;text-align:center}
     .wx-l{font-size:11.5px;color:var(--text2);white-space:nowrap}
@@ -85,7 +85,7 @@
     .wx-d.mid .wx-l{color:var(--text3)}   /* 중기예보 날짜(5일째부터)는 요일 글자를 흐리게 */
     .weather-note{margin-top:6px;font-size:11.5px;color:var(--text3);text-align:right}
 
-    /* 1500px 이하: 영업소 칸 3개씩, 바로 아래 그 영업소 날씨(1주일이 들어가게) */
+    /* 1500px 이하: 영업소 칸 3개씩, 바로 아래 그 영업소 날씨(10일이 넉넉히 들어가게) */
     @media(max-width:1500px){
       .office-chips{grid-template-columns:repeat(3,1fr)}
       .weather-row{grid-template-columns:repeat(3,1fr)}
@@ -107,7 +107,7 @@
     @media(max-width:560px){
       .office-chips{grid-template-columns:1fr}
       .weather-row{grid-template-columns:1fr}
-      .office-wx{grid-template-columns:1fr}   /* 한 줄에 하나: 영업소 → 그 영업소 1주일 날씨 → … */
+      .office-wx{grid-template-columns:1fr}   /* 한 줄에 하나: 영업소 → 그 영업소 10일 날씨 → … */
       .office-wx .office-chip:nth-child(1){grid-area:1/1;margin-top:0px}
       .office-wx .weather-row>:nth-child(1){grid-area:2/1}
       .office-wx .office-chip:nth-child(2){grid-area:3/1;margin-top:8px}
@@ -156,7 +156,7 @@
     <a class="nav-card" id="weather-card" href="./weather/index.html" hidden>
       <div class="nav-card-icon">🌤️</div>
       <div class="nav-card-title">날씨 조회</div>
-      <div class="nav-card-desc">전국 시·군·구 현재 날씨, 1주일 예보(3일은 시간대별), 2021년 이후 일별 기록</div>
+      <div class="nav-card-desc">전국 시·군·구 현재 날씨, 10일 예보(3일은 시간대별), 2021년 이후 일별 기록</div>
       <span class="nav-card-badge">매시간 갱신</span>
     </a>
     <a class="nav-card" href="./construction/index.html">

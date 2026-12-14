@@ -35,7 +35,7 @@ NCST_API = 'https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getUltraSr
 ASOS_API = 'https://apis.data.go.kr/1360000/AsosDalyInfoService/getWthrDataList'
 MID_TA_API = 'https://apis.data.go.kr/1360000/MidFcstInfoService/getMidTa'
 MID_LAND_API = 'https://apis.data.go.kr/1360000/MidFcstInfoService/getMidLandFcst'
-FORECAST_DAYS = 7       # 첫 화면 영업소 날씨 일수(오늘 포함). 중기예보는 발표일 +10일까지라 최대 10일 안팎까지 늘릴 수 있음
+FORECAST_DAYS = 10      # 첫 화면 영업소 날씨 일수(오늘 포함). 중기예보가 발표일 +10일까지라 10일이 최대(8~10일째는 하루 단위 예보)
 DATA_DIR = ROOT / 'weather' / 'data'
 # 영업소 → 대표 도시의 기상청 종관기상관측(ASOS) 지점 번호
 ASOS_START = '2021-01-01'
@@ -126,7 +126,7 @@ def previous_regions(today):
 
 
 def day_label(i, dt):
-    return ['오늘', '내일'][i] if i < 2 else DAYS[dt.weekday()]
+    return ['오늘', '내일'][i] if i < 2 else f'{dt.day}({DAYS[dt.weekday()]})'   # 10일 안에 같은 요일이 두 번 나와 날짜를 붙임
 
 
 def add_mid_days(days, region, today):
