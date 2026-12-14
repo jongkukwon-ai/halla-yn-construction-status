@@ -78,6 +78,30 @@ def group_projects(housing, today):
     return out
 
 
+def split_maybe(projects, rows, ycodes):
+    """짝은 못 지었지만 같은 현장일 수 있는 사업(같은 시군구에 같은 동 이름이 단지명·비고에 있거나, 세대수 ±10%·착공 ±1년인 현장)은
+    추가하지 않고 「같은 현장인지 확인」 목록으로 → (추가할 것, [(사업, 비슷한 현장 No)])"""
+    new, maybe = [], []
+    for p in projects:
+        sido, city = ycodes.get(p['code'], ('', ''))
+        dong, py = _dong(p['addr']), int(p['start'][:4])
+        hit = None
+        for r in rows:
+            if r[2] != sido or r[3] != city or str(r[1]).endswith(HUB_TAG):
+                continue
+            text = f'{r[1]} {r[12]}'
+            m = re.match(r'(\d{4})', str(r[5] or ''))
+            near_year = not m or abs(int(m.group(1)) - py) <= 1
+            if (dong and dong in text) or (r[7] and 0.9 <= p['units'] / r[7] <= 1.1 and near_year):
+                hit = r[0]
+                break
+        if hit is None:
+            new.append(p)
+        else:
+            maybe.append((p, hit))
+    return new, maybe
+
+
 class TooMany(Exception):
     pass
 
@@ -341,6 +365,7 @@ def hub_step(housing_zip, dry=False, limit=MAX_ADD, today=None, seumter=None):
     ycodes = yn_codes()
     housing = sd.read_housing(str(housing_zip), set(ycodes))
     projects = new_hub_projects(group_projects(housing, today.replace('-', '')), rows, keys, sd.code_map(), housing)
+    projects, maybe = split_maybe(projects, raw_lists(html), ycodes)
     guard(len(projects), limit)
     no, added = next_no(rows), []
     for p in projects:
@@ -352,7 +377,9 @@ def hub_step(housing_zip, dry=False, limit=MAX_ADD, today=None, seumter=None):
         apt, months = fetch_seumter() if seumter == 'fetch' else seumter
         gaps = seumter_gaps(apt, raw_lists(html) + added, months)
     res = {'run': today, 'source': '건축HUB 주택인허가', 'added': [_brief(r) for r in added], 'fills': [],
-           'gaps': gaps, 'seumter_months': months}
+           'gaps': gaps, 'seumter_months': months,
+           'maybe': [{'addr': p['addr'], 'biz': p['biz'], 'units': p['units'], 'start': _ym(p['start']), 'similar_no': no}
+                     for p, no in maybe]}
     if not dry:
         if added:
             PAGE.write_text(insert_rows(html, added), encoding='utf-8', newline='')
@@ -402,6 +429,12 @@ def report_md(res, label):
                   '(기록 전까지 「확인 필요」).']
     else:
         L.append('없음')
+    if res.get('maybe'):
+        L += ['', f'### 추가하지 않음 — 목록의 비슷한 현장과 같은 현장인지 확인 필요 ({len(res["maybe"])}건)',
+              '같은 현장이면 construction/tools/start_keys.json 에 그 현장 No의 짝(주소·세대수)을 적어 두면 다음부터 빠지고 착공 근거도 붙습니다. '
+              '다른 현장이면 목록에 직접 넣어 주세요.']
+        L += [f"- {m['addr']} · {m['biz'] or '사업명 없음'} · {m['units']:,}세대 · 착공 {m['start']} ↔ 목록 No.{m['similar_no']}"
+              for m in res['maybe']]
     if res.get('fills'):
         L += ['', f'### 「미확인」 칸 채움 ({len(res["fills"])}건)']
         L += [f'- No.{no} {FILL_LABEL.get(col, col)} → {val}' for no, col, val in res['fills']]
@@ -452,7 +485,7 @@ def main():
     if a.json:
         Path(a.json).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding='utf-8')
     print(text.split('\n')[0] + f' — 추가 {len(res["added"])}곳, 채움 {len(res.get("fills", []))}건, 누락 의심 {len(res.get("gaps", []))}건')
-    sys.exit(10 if res['added'] or res.get('fills') or res.get('gaps') else 0)
+    sys.exit(10 if res["added"] or res.get("fills") or res.get("gaps") or res.get("maybe") else 0)
 
 
 def _rec_id(f):

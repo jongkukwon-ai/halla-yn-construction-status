@@ -94,6 +94,24 @@ class NewProjects(unittest.TestCase):
         new = site_sync.new_hub_projects(ps, rows_of(html), keys, CMAP, self.H)
         self.assertEqual([p['addr'] for p in new], ['부산광역시 해운대구 우동 100번지'])
 
+    def test_maybe_same_by_dong_skipped(self):
+        """번지 없이 동 이름만 있는 기존 현장(짝 못 지음) — 같은 시군구·같은 동 사업은 추가하지 않고 확인 대상으로"""
+        html = page(raw_line(1, '중동 재개발 (중동5구역)', '부산', '해운대구', 800, None, '해운대구 중동 재개발'))
+        ps = site_sync.group_projects(self.H, TODAY)
+        new, maybe = site_sync.split_maybe(site_sync.new_hub_projects(ps, rows_of(html), {}, CMAP, self.H),
+                                           site_sync.raw_lists(html), {'26350': ('부산', '해운대구')})
+        self.assertEqual([p['addr'] for p in new], ['부산광역시 해운대구 우동 100번지'])
+        self.assertEqual([(p['addr'], no) for p, no in maybe], [('부산광역시 해운대구 중동 777번지', 1)])
+
+    def test_maybe_same_by_units_skipped(self):
+        """동 이름이 없어도 같은 시군구에 세대수 ±20% 현장이 있으면 추가하지 않음"""
+        html = page(raw_line(1, '센텀 대단지', '부산', '해운대구', 330, None, ''))
+        ps = site_sync.group_projects(self.H, TODAY)
+        new, maybe = site_sync.split_maybe(site_sync.new_hub_projects(ps, rows_of(html), {}, CMAP, self.H),
+                                           site_sync.raw_lists(html), {'26350': ('부산', '해운대구')})
+        self.assertEqual([p['addr'] for p in new], ['부산광역시 해운대구 중동 777번지'])
+        self.assertEqual([no for _, no in maybe], [1])
+
     def test_yn_codes(self):
         cm = site_sync.yn_codes()
         self.assertEqual(cm['48123'], ('경남', '창원 성산구'))
@@ -315,6 +333,15 @@ class Steps(unittest.TestCase):
         self.assertEqual(saved['run'], '2026-12-14')
         self.assertEqual(saved['added'][0]['no'], 2)
         self.assertEqual(res['gaps'][0]['gap'], 20000)         # 세움터 80,000 − 새 현장 60,000
+
+    def test_hub_step_maybe_not_added(self):
+        self.page.write_text(page(raw_line(1, '해운대 테스트', '부산', '해운대구', 300, 40000, '해운대구 우동 100번지 일원'),
+                                  raw_line(2, '중동 재개발', '부산', '해운대구', 900, None, '')), encoding='utf-8')
+        res = site_sync.hub_step(self.zip, today='2026-12-14')
+        self.assertEqual(res['added'], [])
+        self.assertEqual(res['maybe'][0]['similar_no'], 2)
+        self.assertEqual(sorted(rows_of(self.page.read_text(encoding='utf-8'))), [1, 2])
+        self.assertIn('같은 현장인지 확인', site_sync.report_md(res, '건축HUB'))
 
     def test_too_many_writes_nothing(self):
         before = self.page.read_text(encoding='utf-8')
