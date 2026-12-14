@@ -1,26 +1,31 @@
-name: 착공현황 누락 점검 (청약홈 분양공고)
+name: 착공현장 자동 추가 (청약홈 분양공고)
+
+# 2026-12-14~: 알림만 하던 누락 점검을 「착공현장 자동 추가」 3순위(청약홈)로 바꿈 — construction/tools/site_sync.py
+#   목록에 없는 공급 100세대 이상·입주 전 단지는 목록에 바로 추가, 짝 있는 현장은 「미확인」 건설사·분양여부만 채움.
+#   (1순위 건축HUB·2순위 세움터는 startdates.yml 에서 매월 새 자료가 나올 때 실행)
 
 on:
   schedule:
     - cron: '30 23 * * 0'    # 매주 월요일 08:30 KST (UTC 일요일 23:30)
   workflow_dispatch: {}       # Actions 탭에서 수동 실행
-  push:                       # 이 설정이나 점검 스크립트를 고치면 접속·대조만 한 번 돌림(이슈는 안 건드림)
+  push:                       # 이 설정이나 스크립트를 고치면 미리보기(파일 안 고침)만 한 번 돌림(이슈·커밋 없음)
     branches: [main]
     paths:
       - '.github/workflows/applyhome.yml'
       - 'construction/tools/applyhome_check.py'
       - 'construction/tools/applyhome_alias.json'
+      - 'construction/tools/site_sync.py'
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 concurrency:
-  group: applyhome-check
+  group: construction-start-dates     # 착공 월 자동 갱신과 같은 그룹 — 같은 목록 파일을 동시에 고치지 않게
   cancel-in-progress: false
 
 jobs:
-  check:
+  sync:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -30,48 +35,54 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: 청약홈 공고 ↔ 사이트 목록 대조
-        id: check
+      - name: 청약홈 공고 → 목록 추가·채우기
+        id: sync
+        env:
+          DRY: ${{ github.event_name == 'push' && '--dry-run' || '' }}
         run: |
           set +e
-          python construction/tools/applyhome_check.py --out report.md --json candidates.json
+          python construction/tools/site_sync.py --applyhome $DRY --out report.md --json result.json
           code=$?
           set -e
           echo "code=$code" >> "$GITHUB_OUTPUT"
           [ -f report.md ] && cat report.md >> "$GITHUB_STEP_SUMMARY"
-          if [ "$code" = "1" ]; then exit 1; fi   # 청약홈 접속·화면 구조 문제 → 실패로 알림
+          if [ "$code" = "1" ] || [ "$code" = "2" ]; then exit 1; fi   # 조회 실패·추가 상한 초과 → 실패로 알림
 
-      - name: 결과를 이슈로 알림 (누락 있으면 열기·갱신, 없으면 닫기)
-        if: github.event_name != 'push'
+      - name: 변경 시 커밋·푸시
+        if: github.event_name != 'push' && steps.sync.outputs.code == '10'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add construction/index.html data/site_sync.json
+          git commit -m "착공현장 자동 추가(청약홈) $(TZ=Asia/Seoul date '+%F')"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+
+      - name: 결과를 이슈로 알림(추가·채움이 있을 때)
+        if: github.event_name != 'push' && steps.sync.outputs.code == '10'
         env:
           GH_TOKEN: ${{ github.token }}
-          CODE: ${{ steps.check.outputs.code }}
           OWNER: ${{ github.repository_owner }}
         run: |
-          TITLE="[주간 점검] 청약홈 분양공고 중 착공현황에 없는 단지"
+          TITLE="[주간] 청약홈 자동 추가·채움 결과"
+          { echo "@$OWNER"; echo; cat report.md; } > body.md
           num=$(gh issue list --state open --limit 50 --json number,title \
                 -q ".[] | select(.title == \"$TITLE\") | .number" | head -n1)
-          if [ "$CODE" = "10" ]; then
-            { echo "@$OWNER"; echo; cat report.md; } > body.md
-            if [ -n "$num" ]; then
-              gh issue edit "$num" --body-file body.md
-              gh issue comment "$num" --body "$(TZ=Asia/Seoul date +%F) 점검: 누락 후보가 아직 남아 있습니다(본문 갱신)."
-            else
-              gh issue create --title "$TITLE" --body-file body.md
-            fi
-          elif [ -n "$num" ]; then
-            gh issue comment "$num" --body "$(TZ=Asia/Seoul date +%F) 점검: 누락 후보가 없어 닫습니다."
-            gh issue close "$num"
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file body.md
           else
-            echo "누락 없음"
+            gh issue create --title "$TITLE" --body-file body.md
           fi
 
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: applyhome-check
+          name: applyhome-sync
           path: |
             report.md
-            candidates.json
+            result.json
           if-no-files-found: ignore
           retention-days: 30

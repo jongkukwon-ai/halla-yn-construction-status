@@ -294,6 +294,167 @@ def apply_fills(html, fills):
     return '\n'.join(out)
 
 
+# ── 실행 ──────────────────────────────────────────────────────
+PAGE = sd.PAGE
+KEYS = sd.KEYS
+RESULT = sd.ROOT / 'data' / 'site_sync.json'
+
+
+def _today(today):
+    if today:
+        return today
+    from datetime import datetime
+    return datetime.now(sd.KST).strftime('%Y-%m-%d')
+
+
+def raw_lists(html):
+    """RAW 줄 → 14칸 리스트들"""
+    out = []
+    for line in html.split('\n'):
+        if sd.ROW.match(line):
+            out.append(json.loads(line.strip().rstrip(',')))
+    return out
+
+
+def _rows_by_no(html):
+    return {int(m.group(2)): m for m in (sd.ROW.match(l) for l in html.split('\n')) if m}
+
+
+def _brief(r):
+    return {'no': r[0], 'name': r[1], 'province': r[2], 'city': r[3], 'units': r[7], 'start': r[5]}
+
+
+def _save(section, res):
+    data = json.loads(RESULT.read_text(encoding='utf-8')) if RESULT.exists() else {}
+    data['_설명'] = '착공현장 자동 추가(construction/tools/site_sync.py) 마지막 실행 결과 — 자동으로 씀'
+    data[section] = res
+    RESULT.parent.mkdir(parents=True, exist_ok=True)
+    RESULT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+
+
+def hub_step(housing_zip, dry=False, limit=MAX_ADD, today=None, seumter=None):
+    """1·2순위: 건축HUB 새 현장 추가 + (seumter=(apt, months) 또는 'fetch'면) 세움터 누락 의심 → 결과 dict"""
+    today = _today(today)
+    html = PAGE.read_text(encoding='utf-8')
+    rows = _rows_by_no(html)
+    keys = json.loads(KEYS.read_text(encoding='utf-8')) if KEYS.exists() else {}
+    ycodes = yn_codes()
+    housing = sd.read_housing(str(housing_zip), set(ycodes))
+    projects = new_hub_projects(group_projects(housing, today.replace('-', '')), rows, keys, sd.code_map(), housing)
+    guard(len(projects), limit)
+    no, added = next_no(rows), []
+    for p in projects:
+        added.append(hub_row(no, p, ycodes[p['code']], today))
+        add_keys(keys, no, p)
+        no += 1
+    gaps, months = [], []
+    if seumter is not None:
+        apt, months = fetch_seumter() if seumter == 'fetch' else seumter
+        gaps = seumter_gaps(apt, raw_lists(html) + added, months)
+    res = {'run': today, 'source': '건축HUB 주택인허가', 'added': [_brief(r) for r in added], 'fills': [],
+           'gaps': gaps, 'seumter_months': months}
+    if not dry:
+        if added:
+            PAGE.write_text(insert_rows(html, added), encoding='utf-8', newline='')
+            KEYS.write_text(json.dumps(dict(sorted(keys.items(), key=lambda kv: int(kv[0]))), ensure_ascii=False, indent=1) + '\n',
+                            encoding='utf-8')
+        _save('hub', res)
+    res['added'] = added if dry else res['added']
+    return res
+
+
+def applyhome_step(dry=False, limit=MAX_ADD, today=None, min_rows=50):
+    """3순위: 청약홈 공고 조회 → 새 현장 추가·「미확인」 칸 채우기 → 결과 dict"""
+    import applyhome_check as ah
+    today = _today(today)
+    notices, first, last = ah.fetch()
+    html = PAGE.read_text(encoding='utf-8')
+    rows = raw_lists(html)
+    if len(rows) < min_rows:
+        raise RuntimeError(f'사이트 RAW를 {len(rows)}건만 읽음')
+    alias = json.loads(ah.ALIAS.read_text(encoding='utf-8')) if ah.ALIAS.exists() else {}
+    alias = {k: v for k, v in alias.items() if not k.startswith('_')}
+    new, fills = applyhome_plan(ah.compare(notices, rows, alias), rows, today)
+    guard(len(new), limit)
+    no = next_no({r[0]: r for r in rows})
+    for r in new:
+        r[0] = no
+        no += 1
+    res = {'run': today, 'source': f'청약홈 입주자모집공고 {first[:4]}.{first[4:]}~{last[:4]}.{last[4:]}',
+           'added': [_brief(r) for r in new], 'fills': [list(f) for f in fills], 'gaps': []}
+    if not dry:
+        if new or fills:
+            PAGE.write_text(apply_fills(insert_rows(html, new), fills), encoding='utf-8', newline='')
+        _save('applyhome', res)
+    return res
+
+
+FILL_LABEL = {1: '단지명', 4: '건설사', 11: '분양여부'}
+
+
+def report_md(res, label):
+    L = [f'착공현장 자동 추가({label}) — {res["run"]} 실행 결과', '']
+    L.append(f'### 목록에 추가한 현장 ({len(res["added"])}곳)')
+    if res['added']:
+        L += ['| No | 단지명 | 지역 | 세대수 | 착공 |', '|---|---|---|---|---|']
+        L += [f"| No.{a['no']} | {a['name']} | {a['province']} {a['city']} | {a['units'] or '미확인'} | {a['start']} |" for a in res['added']]
+        L += ['', '추가한 현장은 품질 관리 화면에서 「호갱노노에서 보기」「네이버부동산에서 보기」로 확인한 뒤 「확인 완료」를 기록해 주세요'
+                  '(기록 전까지 「확인 필요」).']
+    else:
+        L.append('없음')
+    if res.get('fills'):
+        L += ['', f'### 「미확인」 칸 채움 ({len(res["fills"])}건)']
+        L += [f'- No.{no} {FILL_LABEL.get(col, col)} → {val}' for no, col, val in res['fills']]
+    if res.get('seumter_months') or res.get('gaps'):
+        L += ['', f'### 세움터 공동주택 착공 대비 빠진 현장 의심 ({", ".join(res.get("seumter_months") or [])}, 차이 {GAP_MIN:,}㎡ 이상) — {len(res["gaps"])}건']
+        L += [f"- {g['province']} {g['city']} {g['month']}: 세움터 {g['seumter']:,}㎡ / 목록 {g['listed']:,}㎡ → 차이 {g['gap']:,}㎡"
+              for g in res['gaps']] or ['없음']
+    return '\n'.join(L) + '\n'
+
+
+def main():
+    import argparse
+    ap = argparse.ArgumentParser(description='아파트 착공현장 자동 추가(건축HUB → 세움터 → 청약홈)')
+    ap.add_argument('--hub', help='건축HUB 주택인허가 기본개요 zip')
+    ap.add_argument('--seumter', action='store_true', help='--hub 와 함께: 세움터 최근 3개월 누락 의심 점검')
+    ap.add_argument('--applyhome', action='store_true', help='청약홈 단계 실행')
+    ap.add_argument('--summary', choices=['hub', 'applyhome'], help='data/site_sync.json 의 마지막 결과로 보고서만 만듦')
+    ap.add_argument('--dry-run', action='store_true')
+    ap.add_argument('--max', type=int, default=MAX_ADD)
+    ap.add_argument('--out')
+    ap.add_argument('--json')
+    a = ap.parse_args()
+    try:
+        if a.summary:
+            data = json.loads(RESULT.read_text(encoding='utf-8')) if RESULT.exists() else {}
+            res = data.get(a.summary)
+            if not res or res.get('run') != _today(None):
+                print('오늘 실행 결과 없음')
+                sys.exit(0)
+            label = '건축HUB·세움터' if a.summary == 'hub' else '청약홈'
+        elif a.hub:
+            res, label = hub_step(a.hub, a.dry_run, a.max, seumter='fetch' if a.seumter else None), '건축HUB·세움터'
+            if a.dry_run:
+                res['added'] = [_brief(r) for r in res['added']]
+        elif a.applyhome:
+            res, label = applyhome_step(a.dry_run, a.max), '청약홈'
+        else:
+            sys.exit(__doc__)
+    except TooMany as e:
+        print(f'::error::{e}')
+        sys.exit(2)
+    except Exception as e:
+        print(f'::error::착공현장 자동 추가 실패 — {type(e).__name__}: {str(e)[:300]}')
+        sys.exit(1)
+    text = report_md(res, label + (' · 미리보기(파일 안 고침)' if a.dry_run else ''))
+    if a.out:
+        Path(a.out).write_text(text, encoding='utf-8')
+    if a.json:
+        Path(a.json).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding='utf-8')
+    print(text.split('\n')[0] + f' — 추가 {len(res["added"])}곳, 채움 {len(res.get("fills", []))}건, 누락 의심 {len(res.get("gaps", []))}건')
+    sys.exit(10 if res['added'] or res.get('fills') or res.get('gaps') else 0)
+
+
 def _rec_id(f):
     return (f[1].strip(), int(float(f[17])))
 
@@ -318,3 +479,7 @@ def new_hub_projects(projects, rows, keys, cmap, housing):
         if hit:
             taken.add(_rec_id(hit[1]))
     return [p for p in projects if (p['addr'], p['units']) not in taken]
+
+
+if __name__ == "__main__":
+    main()

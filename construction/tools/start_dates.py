@@ -342,6 +342,12 @@ def auto(force=False):
         return
     tmp = Path(tempfile.mkdtemp(prefix='hub_'))
     permit_zip, housing_zip = ut.download_hub(tmp)
+    try:                                     # 2026-12-14: 착공현장 자동 추가(건축HUB 1순위 → 세움터 누락 의심) 먼저 — 실패해도 착공 월 갱신은 계속
+        import site_sync
+        res = site_sync.hub_step(housing_zip, seumter='fetch')
+        print(f'착공현장 자동 추가: {len(res["added"])}곳, 세움터 누락 의심 {len(res["gaps"])}건')
+    except Exception as e:
+        print(f'::warning::착공현장 자동 추가 건너뜀 — {type(e).__name__}: {str(e)[:300]}')
     run(housing_zip, permit_zip, refs={'주택인허가': ref_h, '건축인허가': ref_p})
 
 

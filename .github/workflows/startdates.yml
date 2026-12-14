@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: construction-start-dates
@@ -28,20 +29,49 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: 착공 월 갱신(건축HUB 약 450MB를 새 달일 때만 받음 — 저장소에는 넣지 않음)
+      - name: 세움터 엑셀 읽기 부품 설치(착공현장 자동 추가의 세움터 누락 의심 점검용)
+        run: pip install -q openpyxl xlrd
+
+      - name: 착공현장 자동 추가 + 착공 월 갱신(건축HUB 약 450MB를 새 달일 때만 받음 — 저장소에는 넣지 않음)
         run: python construction/tools/start_dates.py --auto ${{ inputs.force && '--force' || '' }}
+
+      - name: 자동 추가 결과 보고서
+        id: sync
+        run: |
+          set +e
+          TZ=Asia/Seoul python construction/tools/site_sync.py --summary hub --out report.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          [ -f report.md ] && cat report.md >> "$GITHUB_STEP_SUMMARY"
+          exit 0
 
       - name: 변경 시 커밋·푸시
         run: |
-          if git diff --quiet -- construction/index.html construction/tools/start_keys.json && [ -z "$(git status --porcelain -- data/evidence)" ]; then
+          if git diff --quiet -- construction/index.html construction/tools/start_keys.json && [ -z "$(git status --porcelain -- data/evidence data/site_sync.json)" ]; then
             echo "변경 없음"; exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add construction/index.html construction/tools/start_keys.json data/evidence
-          git commit -m "아파트 착공 월 자동 갱신(건축HUB·세움터) $(TZ=Asia/Seoul date '+%F')"
+          [ -f data/site_sync.json ] && git add data/site_sync.json
+          git commit -m "아파트 착공현장 자동 추가·착공 월 갱신(건축HUB·세움터) $(TZ=Asia/Seoul date '+%F')"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep 5
           done
           exit 1
+
+      - name: 추가·누락 의심이 있으면 이슈로 알림
+        if: steps.sync.outputs.code == '10'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          TITLE="[자동] 착공현장 자동 추가·세움터 누락 의심"
+          { echo "@$OWNER"; echo; cat report.md; } > body.md
+          num=$(gh issue list --state open --limit 50 --json number,title \
+                -q ".[] | select(.title == \"$TITLE\") | .number" | head -n1)
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file body.md
+          else
+            gh issue create --title "$TITLE" --body-file body.md
+          fi

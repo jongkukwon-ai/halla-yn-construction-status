@@ -275,5 +275,77 @@ class Applyhome(unittest.TestCase):
         self.assertEqual((m.group(3), m.group(6)), ('해운대 테스트 (자동·건축HUB)', '가나건설'))
 
 
+class Steps(unittest.TestCase):
+    """hub_step·applyhome_step — 임시 폴더의 가짜 페이지·zip으로 실행"""
+
+    def setUp(self):
+        import tempfile, zipfile
+        self.tmp = Path(tempfile.mkdtemp())
+        self.page = self.tmp / 'index.html'
+        self.page.write_text(page(raw_line(1, '해운대 테스트', '부산', '해운대구', 300, 40000, '해운대구 우동 100번지 일원')),
+                             encoding='utf-8')
+        self.keys = self.tmp / 'keys.json'
+        self.result = self.tmp / 'site_sync.json'
+        self.zip = self.tmp / 'h.zip'
+        recs = [hrec('부산광역시 해운대구 우동 100번지', '우동 공동주택', '26350', 300, 40000, '20230101', '20260301', '', '20290101', '20260401'),
+                hrec('부산광역시 해운대구 중동 777번지', '중동 공동주택', '26350', 450, 60000, '20240101', '20260601', '20260610', '20300101', '20260401')]
+        with zipfile.ZipFile(self.zip, 'w') as z:
+            z.writestr('h.txt', '\n'.join('|'.join(f) for f in recs) + '\n')
+        self.saved = (site_sync.PAGE, site_sync.KEYS, site_sync.RESULT)
+        site_sync.PAGE, site_sync.KEYS, site_sync.RESULT = self.page, self.keys, self.result
+
+    def tearDown(self):
+        site_sync.PAGE, site_sync.KEYS, site_sync.RESULT = self.saved
+
+    def test_dry_run_writes_nothing(self):
+        before = self.page.read_text(encoding='utf-8')
+        res = site_sync.hub_step(self.zip, dry=True, today='2026-12-14')
+        self.assertEqual([r[1] for r in res['added']], ['중동 공동주택 (자동·건축HUB)'])
+        self.assertEqual(self.page.read_text(encoding='utf-8'), before)
+        self.assertFalse(self.keys.exists())
+        self.assertFalse(self.result.exists())
+
+    def test_hub_step_writes(self):
+        res = site_sync.hub_step(self.zip, today='2026-12-14', seumter=({('부산', '해운대구', '2026-06'): 80000.0}, ['2026-06']))
+        rows = rows_of(self.page.read_text(encoding='utf-8'))
+        self.assertEqual(sorted(rows), [1, 2])
+        self.assertEqual(rows[2].group(3), '중동 공동주택 (자동·건축HUB)')
+        self.assertEqual(json.loads(self.keys.read_text(encoding='utf-8'))['2']['addr'], '중동 777번지')
+        saved = json.loads(self.result.read_text(encoding='utf-8'))['hub']
+        self.assertEqual(saved['run'], '2026-12-14')
+        self.assertEqual(saved['added'][0]['no'], 2)
+        self.assertEqual(res['gaps'][0]['gap'], 20000)         # 세움터 80,000 − 새 현장 60,000
+
+    def test_too_many_writes_nothing(self):
+        before = self.page.read_text(encoding='utf-8')
+        with self.assertRaises(site_sync.TooMany):
+            site_sync.hub_step(self.zip, limit=0, today='2026-12-14')
+        self.assertEqual(self.page.read_text(encoding='utf-8'), before)
+
+    def test_applyhome_step(self):
+        import applyhome_check as ah
+        saved = (ah.fetch, ah.SITE)
+        ah.fetch = lambda: ([dict(pbno='1', hmno='1', name='센텀 테스트', area='부산', kind='', builder='가나건설', notice='2026-11-20',
+                                  addr='부산광역시 해운대구 재송동 10번지', units=200, movein='2029.01', union=False)], '202112', '202612')
+        ah.SITE = self.page
+        try:
+            res = site_sync.applyhome_step(today='2026-12-14', min_rows=1)
+        finally:
+            ah.fetch, ah.SITE = saved
+        rows = rows_of(self.page.read_text(encoding='utf-8'))
+        self.assertEqual(rows[2].group(3), '센텀 테스트 (자동·청약홈)')
+        self.assertEqual(len(res['added']), 1)
+        self.assertEqual(json.loads(self.result.read_text(encoding='utf-8'))['applyhome']['added'][0]['no'], 2)
+
+    def test_report_md(self):
+        md = site_sync.report_md({'run': '2026-12-14', 'added': [{'no': 2, 'name': 'X (자동·건축HUB)', 'province': '부산', 'city': '해운대구',
+                                                                 'units': 450, 'start': '2026.06'}],
+                                  'fills': [], 'gaps': [{'province': '부산', 'city': '해운대구', 'month': '2026-06', 'seumter': 80000,
+                                                         'listed': 60000, 'gap': 20000}]}, '건축HUB')
+        self.assertIn('No.2', md)
+        self.assertIn('20,000', md)
+        self.assertIn('호갱노노', md)
+
+
 if __name__ == '__main__':
     unittest.main()
