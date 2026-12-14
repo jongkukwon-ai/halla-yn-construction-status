@@ -1,0 +1,104 @@
+"""아파트 착공현장 자동 추가 — 2026-12-14 사용자 지시(설계: docs/superpowers/specs/2026-12-14-site-sync-design.md).
+
+  1순위 건축HUB 주택인허가 : 영남 5개 시도 100세대 이상·2019년 이후 사업승인·착공일(실제/예정) 있음·준공 전 사업 중
+                            목록(construction/index.html RAW)과 짝이 없는 것을 새 줄로 바로 추가
+  2순위 세움터            : 시·군·구 공동주택 착공 연면적이 목록보다 1만㎡ 이상 많은 달 → 「빠진 현장 의심」 알림만(현장 이름이 없어 추가 불가)
+  3순위 청약홈            : 목록에 없는 100세대 이상·입주 전 분양 단지 추가, 짝 있는 현장의 「미확인」 건설사·분양여부 채움
+
+  사람이 넣은 값은 덮어쓰지 않는다(「미확인」 칸 채우기만). 한 번에 30곳 넘게 추가하려 하면 아무것도 쓰지 않는다.
+  자동 추가분은 호갱노노·네이버부동산 확인 기록(data/review.json verify) 전까지 품질 점검에서 「확인 필요」.
+
+  python construction/tools/site_sync.py --hub 주택인허가.zip [--seumter] [--dry-run] [--max 30] [--out report.md] [--json out.json]
+  python construction/tools/site_sync.py --applyhome [--dry-run] [--max 30] [--out report.md] [--json out.json]
+  종료 코드: 0 변화 없음 · 10 추가/채움/누락 의심 있음 · 2 추가 상한 초과(아무것도 안 씀) · 1 조회 실패
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import start_dates as sd   # noqa: E402
+
+MIN_UNITS = 100
+MIN_APPROVED = '2019'
+MAX_ADD = 30
+
+
+def yn_codes():
+    """건축HUB 시군구코드(5자리) → (광역 약칭, 사이트식 시군구 이름) — 창원·포항 일반구는 「창원 성산구」처럼"""
+    d = json.loads(sd.REGIONS.read_text(encoding='utf-8'))
+    short = {v: k for k, v in sd.SIDO.items()}
+    out = {}
+    for code, sido, si, gu, *_ in d['regions']:
+        if sido not in short or not si:
+            continue
+        if gu:
+            name = f'{si[:-1]} {gu}' if si in ('창원시', '포항시') else f'{si} {gu}'
+        else:
+            name = si
+        out[code[:5]] = (short[sido], name)
+    return out
+
+
+def _ok_date(s):
+    s = (s or '').strip()
+    return s if len(s) >= 8 and s[:2] in ('19', '20') else ''
+
+
+def group_projects(housing, today):
+    """주택인허가 줄을 사업 단위로 묶고(같은 대지위치·세대수 = 변경 기록) 추가 대상 조건으로 거름 → list[dict]"""
+    groups = {}
+    for code, recs in housing.items():
+        for f in recs:
+            try:
+                units = int(float(f[17]))
+            except ValueError:
+                continue
+            groups.setdefault((code, f[1].strip(), units), []).append(f)
+    out = []
+    for (code, addr, units), recs in groups.items():
+        recs.sort(key=lambda f: f[28])
+        last = recs[-1]
+        approved = next((_ok_date(f[23]) for f in recs if _ok_date(f[23])), '')
+        actual = next((_ok_date(f[25]) for f in reversed(recs) if _ok_date(f[25])), '')
+        planned = next((_ok_date(f[24]) for f in reversed(recs) if _ok_date(f[24])), '')
+        start = actual or planned
+        done = _ok_date(last[26])
+        if units < MIN_UNITS or approved[:4] < MIN_APPROVED or not start or (done and done[:8] <= today):
+            continue
+        try:
+            area = round(float(last[16] or 0)) or None
+        except ValueError:
+            area = None
+        out.append({'code': code, 'addr': addr, 'biz': last[2].strip(), 'units': units, 'area': area,
+                    'approved': approved, 'start': start, 'start_actual': bool(actual), 'done': done, 'rec': last})
+    out.sort(key=lambda p: (p['code'], p['addr']))
+    return out
+
+
+def _rec_id(f):
+    return (f[1].strip(), int(float(f[17])))
+
+
+def new_hub_projects(projects, rows, keys, cmap, housing):
+    """목록 어느 줄과도 짝이 안 되는 사업만 — 짝: start_keys.json(by_key) 또는 주소·세대수 자동 짝(auto_match, 주택인허가만)"""
+    taken = set()
+    for no, m in rows.items():
+        code = sd.sgg_code(cmap, m.group(4), m.group(5))
+        key = keys.get(str(no))
+        if key and key.get('hub') is False:
+            continue
+        if key and key.get('hub') == '주택인허가':
+            rec = sd.by_key(key, code, housing, {})
+            if rec is not None:
+                taken.add(_rec_id(rec))
+        elif key and key.get('addr') and key.get('hh'):
+            for f in housing.get(code, []):          # 건축인허가로 짝지은 현장도 같은 번지·세대수 주택인허가 사업은 이미 있는 것으로 봄
+                if key['addr'] in f[1] and f[17].split('.')[0] == str(key['hh']):
+                    taken.add(_rec_id(f))
+        hit = sd.auto_match(m, code, housing, {})
+        if hit:
+            taken.add(_rec_id(hit[1]))
+    return [p for p in projects if (p['addr'], p['units']) not in taken]
