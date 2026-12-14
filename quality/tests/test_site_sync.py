@@ -102,5 +102,65 @@ class NewProjects(unittest.TestCase):
         self.assertNotIn('11110', cm)
 
 
+class HubRow(unittest.TestCase):
+    def test_hub_row_values(self):
+        r = site_sync.hub_row(190, P_ACTUAL, ('부산', '해운대구'), '2026-12-14')
+        self.assertEqual(r[0], 190)
+        self.assertEqual(r[1], '우동 공동주택 (자동·건축HUB)')
+        self.assertEqual((r[2], r[3], r[4]), ('부산', '해운대구', '미확인'))
+        self.assertEqual((r[5], r[6]), ('2026.03', '2029.01'))
+        self.assertEqual((r[7], r[8], r[9], r[10], r[11]), (300, 40000, '아파트', '공사중', '미확인'))
+        self.assertTrue(r[12].startswith('[자동 추가 2026-12-14 · 건축HUB 주택인허가] '))
+        self.assertIn('우동 100번지', r[12])
+        self.assertIs(r[13], True)
+
+    def test_planned_is_imminent(self):
+        r = site_sync.hub_row(1, dict(P_ACTUAL, start='20270301', start_actual=False), ('부산', '해운대구'), '2026-12-14')
+        self.assertEqual((r[5], r[10]), ('2027.03', '착공임박'))
+
+    def test_planned_passed_stays_imminent(self):
+        r = site_sync.hub_row(1, dict(P_ACTUAL, start='20260301', start_actual=False), ('부산', '해운대구'), '2026-12-14')
+        self.assertEqual(r[10], '착공임박')
+
+    def test_type_mixed_use(self):
+        r = site_sync.hub_row(1, dict(P_ACTUAL, biz='우동 주상복합 신축'), ('부산', '해운대구'), '2026-12-14')
+        self.assertEqual(r[9], '주상복합')
+
+    def test_blank_biz_and_done(self):
+        r = site_sync.hub_row(1, dict(P_ACTUAL, biz='', done=''), ('부산', '해운대구'), '2026-12-14')
+        self.assertEqual(r[1], '우동 공동주택 (자동·건축HUB)')
+        self.assertEqual(r[6], '미확인')
+
+    def test_quotes_escaped(self):
+        line = site_sync.row_line(site_sync.hub_row(1, dict(P_ACTUAL, biz='A"B\\C'), ('부산', '해운대구'), '2026-12-14'))
+        self.assertIsNotNone(start_dates.ROW.match(line))
+
+    def test_insert_rows(self):
+        html = page(raw_line(1, '기존', '부산', '해운대구', 300, 40000, ''))
+        out = site_sync.insert_rows(html, [site_sync.hub_row(2, P_ACTUAL, ('부산', '해운대구'), '2026-12-14')])
+        self.assertEqual(sorted(rows_of(out)), [1, 2])
+        self.assertIn('const RAW_SOC = [\n  [1,"소"]\n];', out)
+        self.assertLess(out.index('(자동·건축HUB)'), out.index('const START_SRC'))
+
+    def test_insert_after_row_without_comma(self):
+        html = page(raw_line(1, '기존', '부산', '해운대구', 300, 40000, '').rstrip(','))
+        out = site_sync.insert_rows(html, [site_sync.hub_row(2, P_ACTUAL, ('부산', '해운대구'), '2026-12-14')])
+        self.assertEqual(sorted(rows_of(out)), [1, 2])
+
+    def test_next_no(self):
+        html = page(raw_line(5, 'a', '부산', '해운대구', 300, 1, ''), raw_line(9, 'b', '부산', '해운대구', 300, 1, ''))
+        self.assertEqual(site_sync.next_no(rows_of(html)), 10)
+
+    def test_add_keys(self):
+        keys = {}
+        site_sync.add_keys(keys, 190, P_ACTUAL)
+        self.assertEqual(keys['190'], {'hub': '주택인허가', 'addr': '우동 100번지', 'biz': '우동 공동주택', 'hh': 300, 'auto': 'site_sync'})
+
+    def test_max_guard(self):
+        with self.assertRaises(site_sync.TooMany):
+            site_sync.guard(31, 30)
+        site_sync.guard(30, 30)
+
+
 if __name__ == '__main__':
     unittest.main()

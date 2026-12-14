@@ -78,6 +78,74 @@ def group_projects(housing, today):
     return out
 
 
+class TooMany(Exception):
+    pass
+
+
+def guard(n, limit):
+    if n > limit:
+        raise TooMany(f'한 번에 {n}곳을 추가하려 함(상한 {limit}) — 자료 형식이 바뀌었을 수 있어 아무것도 쓰지 않음. 확인 후 --max 로 상한 조정')
+
+
+def _ym(s):
+    return f'{s[:4]}.{s[4:6]}'
+
+
+def _d(s):
+    return f'{s[:4]}-{s[4:6]}-{s[6:8]}'
+
+
+def _clean(s):
+    return (s or '').replace('"', "'").replace('\n', ' ').strip()
+
+
+ADDR_KEY = re.compile(r'([가-힣]+(?:동|리|가|읍|면)(?:\d+가)?\s*(?:산)?[\d-]*번지|[가-힣]+(?:동|리|가|읍|면)\s+블록)')
+
+
+def _dong(addr):
+    m = re.search(r'([가-힣]+(?:동|리|가|읍|면)(?:\d+가)?)(?=\s|$)', addr.split(' ', 2)[-1] if addr.count(' ') >= 2 else addr)
+    return m.group(1) if m else ''
+
+
+def hub_row(no, p, place, today):
+    """건축HUB 사업 → RAW 14칸(No, 단지명, 광역, 시군구, 건설사, 착공, 준공, 세대수, 착공면적, 유형, 상태, 분양여부, 비고, 신규)"""
+    biz = _clean(p['biz']) or f'{_dong(p["addr"])} 공동주택'.strip()
+    note = (f'[자동 추가 {today} · 건축HUB 주택인허가] 대지위치 {_clean(p["addr"])}, 사업승인 {_d(p["approved"])}, '
+            f'착공 {"실제" if p["start_actual"] else "예정"} {_d(p["start"])}'
+            + (f', 준공예정 {_d(p["done"])}' if p['done'] else '')
+            + (f', 연면적 {p["area"]:,}㎡' if p['area'] else '')
+            + '. 건설사·분양여부는 건축HUB에 없음(청약홈·포털 확인 전)')
+    return [no, f'{biz} (자동·건축HUB)', place[0], place[1], '미확인', _ym(p['start']),
+            _ym(p['done']) if p['done'] else '미확인', p['units'], p['area'],
+            '주상복합' if '주상복합' in biz else '아파트', '공사중' if p['start_actual'] else '착공임박', '미확인', note, True]
+
+
+def row_line(r):
+    return '  ' + json.dumps(r, ensure_ascii=False, separators=(',', ':')) + ','
+
+
+def insert_rows(html, rows):
+    """RAW 배열 끝(첫 `\\n];`) 바로 앞에 새 줄을 넣음"""
+    if not rows:
+        return html
+    start = html.index('const RAW = [')
+    end = html.index('\n];', start)
+    head = html[:end]
+    if head.rstrip().endswith(']'):
+        head = head.rstrip() + ','
+    return head + '\n' + '\n'.join(row_line(r) for r in rows) + html[end:]
+
+
+def next_no(rows):
+    return max(rows, default=0) + 1
+
+
+def add_keys(keys, no, p):
+    m = ADDR_KEY.search(p['addr'])
+    keys[str(no)] = {'hub': '주택인허가', 'addr': m.group(1) if m else p['addr'].split(' ', 2)[-1],
+                     'biz': p['biz'][:30], 'hh': p['units'], 'auto': 'site_sync'}
+
+
 def _rec_id(f):
     return (f[1].strip(), int(float(f[17])))
 
