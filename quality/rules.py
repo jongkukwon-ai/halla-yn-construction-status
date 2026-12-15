@@ -40,7 +40,18 @@ RULES = {
     'H1_dup_suspect': ('warn', '중복 의심 현장'),
     'H2_dup_confirmed': ('error', '동일 현장이 두 번 등록됨'),
     'S1_no_official_source': ('warn', '착공월의 공식 근거 없음(직접 입력값)'),
+    # 착공현장 자동 추가(construction/tools/site_sync.py, 2026-12-14~)
+    'V1_portal_unverified': ('warn', '자동 추가 현장 — 호갱노노·네이버부동산 확인 전'),
 }
+
+AUTO_MARK = '[자동 추가 '
+
+
+def check_auto(r, verify_rec):
+    """자동 추가 현장(비고가 「[자동 추가 」로 시작)인데 호갱노노·네이버부동산 확인 기록(review.json verify)이 없으면 확인 필요"""
+    if (r.get('note') or '').startswith(AUTO_MARK) and not verify_rec:
+        return [issue('V1_portal_unverified', 'name')]
+    return []
 
 
 def issue(code, field, detail=''):
