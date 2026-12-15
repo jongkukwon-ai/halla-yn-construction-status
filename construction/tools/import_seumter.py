@@ -22,7 +22,10 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-import openpyxl
+try:
+    import openpyxl
+except ImportError:      # 2026-12-16: 엑셀을 읽지 않는 곳(데이터 품질 점검의 단위 테스트 등)에서는 없어도 불러올 수 있게
+    openpyxl = None
 
 TREND = Path(__file__).resolve().parent.parent / 'trend.html'
 SIDO = {'부산광역시': '부산', '울산광역시': '울산', '대구광역시': '대구', '경상남도': '경남', '경상북도': '경북'}
