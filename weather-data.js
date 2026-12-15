@@ -1,7 +1,7 @@
 // 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보·중기예보)
 const WEATHER = {
- "updated": "2026-12-15 14:21",
- "base": "12/15 14:00",
+ "updated": "2026-12-15 17:21",
+ "base": "12/15 17:00",
  "source": "기상청 단기예보",
  "regions": [
   {
@@ -44,7 +44,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": 3,
      "tmax": 10,
-     "pop": 20,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     }
@@ -90,7 +90,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": 3,
      "tmax": 10,
-     "pop": 20,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     }
@@ -107,15 +107,15 @@ const WEATHER = {
      "tmin": 5,
      "tmax": 10,
      "pop": 30,
-     "wx": "구름많음",
-     "icon": "⛅"
+     "wx": "흐림",
+     "icon": "☁️"
     },
     {
      "date": "2026-12-16",
      "label": "내일",
      "dow": "수",
      "tmin": 5,
-     "tmax": 11,
+     "tmax": 10,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -136,7 +136,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": 1,
      "tmax": 9,
-     "pop": 10,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     }
@@ -161,7 +161,7 @@ const WEATHER = {
      "label": "내일",
      "dow": "수",
      "tmin": 5,
-     "tmax": 10,
+     "tmax": 9,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -170,7 +170,7 @@ const WEATHER = {
      "date": "2026-12-17",
      "label": "17(목)",
      "dow": "목",
-     "tmin": 6,
+     "tmin": 5,
      "tmax": 10,
      "pop": 60,
      "wx": "비",
@@ -182,7 +182,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": -1,
      "tmax": 10,
-     "pop": 10,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     }
@@ -228,7 +228,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": 3,
      "tmax": 9,
-     "pop": 20,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     }
@@ -263,7 +263,7 @@ const WEATHER = {
      "label": "17(목)",
      "dow": "목",
      "tmin": 5,
-     "tmax": 9,
+     "tmax": 8,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -274,7 +274,7 @@ const WEATHER = {
      "dow": "금",
      "tmin": 2,
      "tmax": 6,
-     "pop": 20,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     }
