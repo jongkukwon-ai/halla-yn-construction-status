@@ -1,7 +1,8 @@
 name: 업종 뉴스 카카오톡 아침 발송
 
 # 정시 실행: 날씨 작업(weather.yml)의 07:20 외부 실행(cron-job.org 매시 20분)이 이 작업을 시작 → 뉴스 갱신(약 1분) → 07:30까지 기다렸다가 발송
-# GitHub 자체 예약(07:30)은 예비 — 실제로는 2시간가량 늦게 돌 때가 많아, 오늘 이미 보냈으면 건너뜀(중복 발송 방지)
+# GitHub 자체 예약(07:30)은 예비 — 실제로는 몇 시간~하루 가까이 늦게 돌 때가 많아, 오늘 이미 보냈으면 건너뜀(중복 발송 방지)
+# 발송은 07:00~09:59(KST)에 시작한 실행만(「다시 보내기」 force 제외) — 늦은 예비 실행이 새벽·저녁에 보내지 않게(2026-12-16)
 on:
   schedule:
     - cron: '30 22 * * *'    # 07:30 KST (UTC 22:30) — 예비
@@ -31,7 +32,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ "${{ inputs.force }}" = "true" ]; then echo "skip=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          since=$(date -u -d "$(TZ=Asia/Seoul date +%F) 00:00 +0900" +%FT%TZ)    # 오늘 0시(KST)
+          # 2026-12-16: 예비 예약(07:30)이 GitHub에서 10~17시간 늦게 돌아 자정을 넘기면 새벽에 발송됨(12/16 01:06) → 07:00~09:59 시작분만 발송
+          hm=$((10#$(TZ=Asia/Seoul date +%H%M)))
+          if [ "$hm" -lt 700 ] || [ "$hm" -ge 1000 ]; then
+            echo "발송 시간대(07:00~09:59 KST) 아님 — 건너뜀"; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          since=$(date -u -d "$(TZ=Asia/Seoul date +%F) 07:00 +0900" +%FT%TZ)    # 오늘 07시(KST) — 시간대 밖에서 건너뛴 실행은 세지 않음
           n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/kakao.yml/runs?status=success&created=%3E%3D$since&per_page=1" --jq .total_count)
           if [ "$n" -gt 0 ]; then
             echo "오늘 이미 발송함 — 건너뜀"; echo "skip=true" >> "$GITHUB_OUTPUT"
