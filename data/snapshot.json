@@ -5040,6 +5040,1606 @@
   },
   "project_status": "착공임박"
  },
+ "YN-APT-0203": {
+  "project_name": "부산광역시 중앙동 주거복합 (자동·건축HUB)",
+  "province": "부산",
+  "city": "중구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.04",
+   "ym": "2026-04",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.08",
+   "ym": "2030-08",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 400,
+   "area_m2": 74667
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0204": {
+  "project_name": "대평1 재개발 정비사업 (자동·건축HUB)",
+  "province": "부산",
+  "city": "영도구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.03",
+   "ym": "2026-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.04",
+   "ym": "2030-04",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 999,
+   "area_m2": 220373
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0205": {
+  "project_name": "개금2구역 재개발정비사업 1단지 (자동·건축HUB)",
+  "province": "부산",
+  "city": "부산진구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.11",
+   "ym": "2026-11",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.12",
+   "ym": "2029-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 201,
+   "area_m2": 34005
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0206": {
+  "project_name": "개금2구역 재개발정비사업-2단지 (자동·건축HUB)",
+  "province": "부산",
+  "city": "부산진구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.11",
+   "ym": "2026-11",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.12",
+   "ym": "2029-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 338,
+   "area_m2": 57863
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0207": {
+  "project_name": "부산광역시 부산진구 범천동 858-6번지 일원 희망더함아파트 (자동·건축HUB)",
+  "province": "부산",
+  "city": "부산진구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.01",
+   "ym": "2026-01",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.04",
+   "ym": "2029-04",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 614,
+   "area_m2": 115727
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0208": {
+  "project_name": "초읍1구역재개발공동주택 (자동·건축HUB)",
+  "province": "부산",
+  "city": "부산진구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.06",
+   "ym": "2026-06",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.12",
+   "ym": "2029-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1664,
+   "area_m2": 284945
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0209": {
+  "project_name": "용호2구역재개발정비사업 공동주택 (자동·건축HUB)",
+  "province": "부산",
+  "city": "남구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.03",
+   "ym": "2026-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.03",
+   "ym": "2029-03",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1041,
+   "area_m2": 180766
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0210": {
+  "project_name": "용호동 973일원 공동주택 (자동·건축HUB)",
+  "province": "부산",
+  "city": "남구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.10",
+   "ym": "2026-10",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.11",
+   "ym": "2029-11",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 288,
+   "area_m2": 99241
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0211": {
+  "project_name": "만덕3구역 재건축정비사업 (자동·건축HUB)",
+  "province": "부산",
+  "city": "북구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.03",
+   "ym": "2027-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.09",
+   "ym": "2029-09",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 525,
+   "area_m2": 90721
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0212": {
+  "project_name": "사하구 다대동 370-11번지 일원 공동주택 신축공사 (자동·건축HUB)",
+  "province": "부산",
+  "city": "사하구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.03",
+   "ym": "2026-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2031.03",
+   "ym": "2031-03",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 3002,
+   "area_m2": 553698
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0213": {
+  "project_name": "구서동(금화,산호,삼산)소규모재건축사업 (자동·건축HUB)",
+  "province": "부산",
+  "city": "금정구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.02",
+   "ym": "2027-02",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.02",
+   "ym": "2029-02",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 285,
+   "area_m2": 44154
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0214": {
+  "project_name": "부산 서금사 재정비촉진5구역 5-3BL 재개발사업 (자동·건축HUB)",
+  "province": "부산",
+  "city": "금정구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.06",
+   "ym": "2027-06",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.12",
+   "ym": "2030-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 948,
+   "area_m2": 194563
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0215": {
+  "project_name": "서금사 재정비촉진 5구역 5-2 BL 재개발사업 (자동·건축HUB)",
+  "province": "부산",
+  "city": "금정구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.06",
+   "ym": "2027-06",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.12",
+   "ym": "2030-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 878,
+   "area_m2": 194708
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0216": {
+  "project_name": "부산 서금사 재정비촉진5구역 5-1BL 재개발사업 (자동·건축HUB)",
+  "province": "부산",
+  "city": "금정구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.06",
+   "ym": "2027-06",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.12",
+   "ym": "2030-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1976,
+   "area_m2": 392317
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0217": {
+  "project_name": "청룡1 재건축 (자동·건축HUB)",
+  "province": "부산",
+  "city": "금정구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.01",
+   "ym": "2027-01",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.04",
+   "ym": "2030-04",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 278,
+   "area_m2": 42787
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0218": {
+  "project_name": "종합운동장역1 주거복합시설 신축공사 (자동·건축HUB)",
+  "province": "부산",
+  "city": "연제구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.01",
+   "ym": "2027-01",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2031.11",
+   "ym": "2031-11",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 999,
+   "area_m2": 188120
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0219": {
+  "project_name": "부산 연제구 거제동 129-5번지 주거복합 신축공사 (자동·건축HUB)",
+  "province": "부산",
+  "city": "연제구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.03",
+   "ym": "2026-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.03",
+   "ym": "2030-03",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 390,
+   "area_m2": 75975
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0220": {
+  "project_name": "사상구 모라동(270-3번지 일원) 공동주택 (자동·건축HUB)",
+  "province": "부산",
+  "city": "사상구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.08",
+   "ym": "2026-08",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.08",
+   "ym": "2029-08",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 783,
+   "area_m2": 127239
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0221": {
+  "project_name": "대구시 내당시영아파트 재건축정비사업 (자동·건축HUB)",
+  "province": "대구",
+  "city": "서구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.05",
+   "ym": "2027-05",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.11",
+   "ym": "2029-11",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 689,
+   "area_m2": 113387
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0222": {
+  "project_name": "평리4재정비촉진구역 주택재개발정비사업 (자동·건축HUB)",
+  "province": "대구",
+  "city": "서구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2025.12",
+   "ym": "2025-12",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2028.12",
+   "ym": "2028-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1151,
+   "area_m2": 167117
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0223": {
+  "project_name": "서봉덕주택재개발 (자동·건축HUB)",
+  "province": "대구",
+  "city": "남구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.10",
+   "ym": "2026-10",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.12",
+   "ym": "2030-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 538,
+   "area_m2": 92473
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0224": {
+  "project_name": "산격동 럭키아파트 가로주택정비사업 (자동·건축HUB)",
+  "province": "대구",
+  "city": "북구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.12",
+   "ym": "2026-12",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.07",
+   "ym": "2029-07",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 129,
+   "area_m2": 21686
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0225": {
+  "project_name": "대구 수성구 수성동2가 182-1번지 일원 공동주택 (자동·건축HUB)",
+  "province": "대구",
+  "city": "수성구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.03",
+   "ym": "2027-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.04",
+   "ym": "2030-04",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 562,
+   "area_m2": 101393
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0226": {
+  "project_name": "중동희망지구 재건축사업 (자동·건축HUB)",
+  "province": "대구",
+  "city": "수성구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.03",
+   "ym": "2026-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.03",
+   "ym": "2029-03",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 908,
+   "area_m2": 192784
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0227": {
+  "project_name": "서울중동가로주택정비사업 (자동·건축HUB)",
+  "province": "대구",
+  "city": "수성구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.12",
+   "ym": "2026-12",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.05",
+   "ym": "2029-05",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 198,
+   "area_m2": 31622
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0228": {
+  "project_name": "청원맨션 소규모재건축 정비사업 (자동·건축HUB)",
+  "province": "대구",
+  "city": "수성구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.02",
+   "ym": "2027-02",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.12",
+   "ym": "2029-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 140,
+   "area_m2": 24356
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0229": {
+  "project_name": "수성지구2차우방타운 재건축정비사업 (자동·건축HUB)",
+  "province": "대구",
+  "city": "수성구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.10",
+   "ym": "2026-10",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.10",
+   "ym": "2029-10",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 642,
+   "area_m2": 160250
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0230": {
+  "project_name": "울산 북구 중산동 공동주택 신축공사 (자동·건축HUB)",
+  "province": "울산",
+  "city": "북구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.12",
+   "ym": "2026-12",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.12",
+   "ym": "2029-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1091,
+   "area_m2": 172003
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0231": {
+  "project_name": "울산광역시 북구 천곡지구 23B 공동주택 신축공사 (자동·건축HUB)",
+  "province": "울산",
+  "city": "북구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.04",
+   "ym": "2027-04",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.10",
+   "ym": "2030-10",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1474,
+   "area_m2": 247640
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0232": {
+  "project_name": "명지파트 가로주택 정비사업 (자동·건축HUB)",
+  "province": "경북",
+  "city": "포항",
+  "district": "북구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.06",
+   "ym": "2026-06",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.06",
+   "ym": "2030-06",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 270,
+   "area_m2": 40350
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0233": {
+  "project_name": "포항시 두호동 주상복합 신축공사 (자동·건축HUB)",
+  "province": "경북",
+  "city": "포항",
+  "district": "북구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.03",
+   "ym": "2026-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.08",
+   "ym": "2030-08",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 671,
+   "area_m2": 162440
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0234": {
+  "project_name": "포항시 항구동 주상복합 신축공사 (자동·건축HUB)",
+  "province": "경북",
+  "city": "포항",
+  "district": "북구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.05",
+   "ym": "2026-05",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2031.03",
+   "ym": "2031-03",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 430,
+   "area_m2": 91875
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0235": {
+  "project_name": "포항 신도시지구 도시개발사업 1BL 공동주택 (자동·건축HUB)",
+  "province": "경북",
+  "city": "포항",
+  "district": "북구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2025.12",
+   "ym": "2025-12",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2028.04",
+   "ym": "2028-04",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1809,
+   "area_m2": 320203
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0236": {
+  "project_name": "포항 신도시지구 도시개발사업 2BL 공동주택 (자동·건축HUB)",
+  "province": "경북",
+  "city": "포항",
+  "district": "북구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2025.12",
+   "ym": "2025-12",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2028.04",
+   "ym": "2028-04",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1320,
+   "area_m2": 232358
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0237": {
+  "project_name": "구미시 괴평송림지구 공동주택 (자동·건축HUB)",
+  "province": "경북",
+  "city": "구미시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.02",
+   "ym": "2027-02",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.01",
+   "ym": "2030-01",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1171,
+   "area_m2": 205431
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0238": {
+  "project_name": "LH아파트 (자동·건축HUB)",
+  "province": "경북",
+  "city": "구미시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.09",
+   "ym": "2026-09",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.07",
+   "ym": "2029-07",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 192,
+   "area_m2": 18675
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0239": {
+  "project_name": "형곡3주공 주택재건축 정비사업 (자동·건축HUB)",
+  "province": "경북",
+  "city": "구미시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.02",
+   "ym": "2026-02",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2028.11",
+   "ym": "2028-11",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 770,
+   "area_m2": 130257
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0240": {
+  "project_name": "경산대임 공공주택지구 B2BL 공공지원 민간임대주택 (자동·건축HUB)",
+  "province": "경북",
+  "city": "경산시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.01",
+   "ym": "2026-01",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2028.08",
+   "ym": "2028-08",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 736,
+   "area_m2": 110637
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0241": {
+  "project_name": "경산대임 공공주택지구 A10BL 공공지원 민간임대주택 (자동·건축HUB)",
+  "province": "경북",
+  "city": "경산시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.06",
+   "ym": "2026-06",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2028.08",
+   "ym": "2028-08",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 246,
+   "area_m2": 28941
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0242": {
+  "project_name": "경산대임 A-3BL 공공주택 (자동·건축HUB)",
+  "province": "경북",
+  "city": "경산시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.04",
+   "ym": "2026-04",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.01",
+   "ym": "2029-01",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 874,
+   "area_m2": 72600
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0243": {
+  "project_name": "상방공원 호반써밋 2단지 (자동·건축HUB)",
+  "province": "경북",
+  "city": "경산시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.02",
+   "ym": "2026-02",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.04",
+   "ym": "2030-04",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1101,
+   "area_m2": 198022
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0244": {
+  "project_name": "진보면 공공임대주택 (자동·건축HUB)",
+  "province": "경북",
+  "city": "청송군",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.05",
+   "ym": "2026-05",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2027.12",
+   "ym": "2027-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 110,
+   "area_m2": 6108
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0245": {
+  "project_name": "A-2BL 공동주택 (자동·건축HUB)",
+  "province": "경북",
+  "city": "칠곡군",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.04",
+   "ym": "2026-04",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2028.12",
+   "ym": "2028-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1313,
+   "area_m2": 163357
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0246": {
+  "project_name": "B-10BL 공동주택 및 부대복리시설 (자동·건축HUB)",
+  "province": "경북",
+  "city": "예천군",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.11",
+   "ym": "2026-11",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.07",
+   "ym": "2029-07",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1165,
+   "area_m2": 196560
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0247": {
+  "project_name": "경북도청신도시 B-1BL 공동주택 (자동·건축HUB)",
+  "province": "경북",
+  "city": "예천군",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.08",
+   "ym": "2026-08",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.11",
+   "ym": "2029-11",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 726,
+   "area_m2": 120834
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0248": {
+  "project_name": "경북도청신도시 2단계 S-4BL 공동주택 (자동·건축HUB)",
+  "province": "경북",
+  "city": "예천군",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.02",
+   "ym": "2026-02",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.01",
+   "ym": "2030-01",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1150,
+   "area_m2": 186744
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0249": {
+  "project_name": "내2구역 재건축정비사업 (자동·건축HUB)",
+  "province": "경남",
+  "city": "창원",
+  "district": "성산구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.09",
+   "ym": "2026-09",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.08",
+   "ym": "2029-08",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1048,
+   "area_m2": 179650
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0250": {
+  "project_name": "상남1구역 재건축 (자동·건축HUB)",
+  "province": "경남",
+  "city": "창원",
+  "district": "성산구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.01",
+   "ym": "2027-01",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.09",
+   "ym": "2029-09",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 728,
+   "area_m2": 119570
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0251": {
+  "project_name": "문화구역 재개발정비사업 (자동·건축HUB)",
+  "province": "경남",
+  "city": "창원",
+  "district": "마산합포구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.03",
+   "ym": "2027-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.02",
+   "ym": "2030-02",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1650,
+   "area_m2": 301551
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0252": {
+  "project_name": "반월구역 재개발 공동주택 (자동·건축HUB)",
+  "province": "경남",
+  "city": "창원",
+  "district": "마산합포구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.02",
+   "ym": "2026-02",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.02",
+   "ym": "2029-02",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1702,
+   "area_m2": 303111
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0253": {
+  "project_name": "창원 상남산호지구 주택재개발 정비사업(3단지) (자동·건축HUB)",
+  "province": "경남",
+  "city": "창원",
+  "district": "마산합포구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.01",
+   "ym": "2027-01",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.03",
+   "ym": "2030-03",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 402,
+   "area_m2": 84315
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0254": {
+  "project_name": "창원 상남산호지구 주택재개발 정비사업(4단지) (자동·건축HUB)",
+  "province": "경남",
+  "city": "창원",
+  "district": "마산합포구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.01",
+   "ym": "2027-01",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.03",
+   "ym": "2030-03",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1066,
+   "area_m2": 244879
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0255": {
+  "project_name": "창원 상남산호지구 주택재개발 정비사업(1단지) (자동·건축HUB)",
+  "province": "경남",
+  "city": "창원",
+  "district": "마산합포구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.01",
+   "ym": "2027-01",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.03",
+   "ym": "2030-03",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 317,
+   "area_m2": 53036
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0256": {
+  "project_name": "상남산호지구 주택재개발 정비사업(2단지) (자동·건축HUB)",
+  "province": "경남",
+  "city": "창원",
+  "district": "마산합포구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.01",
+   "ym": "2027-01",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.03",
+   "ym": "2030-03",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1382,
+   "area_m2": 204832
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0257": {
+  "project_name": "진해 경화동 일동미라주 (자동·건축HUB)",
+  "province": "경남",
+  "city": "창원",
+  "district": "진해구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.07",
+   "ym": "2026-07",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2028.11",
+   "ym": "2028-11",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 159,
+   "area_m2": 28896
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0258": {
+  "project_name": "경화구역 주택재개발정비사업 (자동·건축HUB)",
+  "province": "경남",
+  "city": "창원",
+  "district": "진해구",
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.03",
+   "ym": "2027-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.10",
+   "ym": "2029-10",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 1415,
+   "area_m2": 226740
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0259": {
+  "project_name": "LH아파트 (자동·건축HUB)",
+  "province": "경남",
+  "city": "사천시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.12",
+   "ym": "2026-12",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.01",
+   "ym": "2029-01",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 661,
+   "area_m2": 57745
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0260": {
+  "project_name": "사천선인 공공주택지구 S-4BL 공동주택 신축공사 (자동·건축HUB)",
+  "province": "경남",
+  "city": "사천시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.11",
+   "ym": "2026-11",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.10",
+   "ym": "2029-10",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 562,
+   "area_m2": 107494
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0261": {
+  "project_name": "경남 사천대곡지구 A-1블럭 아파트 (자동·건축HUB)",
+  "province": "경남",
+  "city": "사천시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.12",
+   "ym": "2026-12",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2030.06",
+   "ym": "2030-06",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 535,
+   "area_m2": 71926
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0262": {
+  "project_name": "주촌면 선지리 공동주택 (자동·건축HUB)",
+  "province": "경남",
+  "city": "김해시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.06",
+   "ym": "2026-06",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.05",
+   "ym": "2029-05",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 878,
+   "area_m2": 156483
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0263": {
+  "project_name": "내이동 OO공동주택 (자동·건축HUB)",
+  "province": "경남",
+  "city": "밀양시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.01",
+   "ym": "2027-01",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "미확인",
+   "ym": null,
+   "precision": null
+  },
+  "project_scale": {
+   "units": 519,
+   "area_m2": 85286
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0264": {
+  "project_name": "양산시 덕계동 공동주택 (자동·건축HUB)",
+  "province": "경남",
+  "city": "양산시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.03",
+   "ym": "2026-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2029.12",
+   "ym": "2029-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 361,
+   "area_m2": 64098
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0265": {
+  "project_name": "창녕읍 교리 960 공동주택 (자동·건축HUB)",
+  "province": "경남",
+  "city": "창녕군",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.05",
+   "ym": "2026-05",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2028.10",
+   "ym": "2028-10",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 450,
+   "area_m2": 74613
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0266": {
+  "project_name": "합천군 공공주택 건립사업 (고령자복지주택) (자동·건축HUB)",
+  "province": "경남",
+  "city": "합천군",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2025.12",
+   "ym": "2025-12",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2027.12",
+   "ym": "2027-12",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 116,
+   "area_m2": 11199
+  },
+  "project_status": "착공임박"
+ },
  "YN-SOC-0001": {
   "project_name": "대저대교",
   "province": "부산",
