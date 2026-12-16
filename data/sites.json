@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 22:25",
+ "generated": "2026-12-17 08:41",
  "sites": [
   {
    "project_id": "YN-APT-0001",
@@ -11876,7 +11876,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 용호2구역주택재개발 1,041세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -11896,12 +11896,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -11947,7 +11941,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 용호동973번지공동주택 288세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -11967,12 +11961,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -12083,7 +12071,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 다대동구한진중공업부지주택건설사업 3,095세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -12103,12 +12091,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -12154,7 +12136,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 구서동소규모재건축사업 285세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -12168,12 +12150,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -12751,7 +12727,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 평리4구역한라비발디 1,151세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -12771,12 +12747,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -12822,7 +12792,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 서봉덕재개발 538세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -12842,12 +12812,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -13159,7 +13123,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 황금동파크드림 140세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -13173,12 +13137,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -13224,7 +13182,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 수성지구2차우방타운재건축 705세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -13244,12 +13202,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -13425,7 +13377,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 명지파크가로주택정비사업 270세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -13445,12 +13397,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -13638,7 +13584,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 포항신도시지구도시개발사업B1블록 1,809세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -13658,12 +13604,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -13780,7 +13720,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 구미괴평송림지구공동주택 1,171세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -13794,12 +13734,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -13916,7 +13850,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 형곡센트럴아테라 770세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -13936,12 +13870,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -14200,7 +14128,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 경산상방공원호반써밋2단지 1,101세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -14220,12 +14148,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -14342,7 +14264,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 칠곡북삼도시개발사업구역A-2BL 1,313세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -14362,12 +14284,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -14413,7 +14329,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 경북도청푸르지오퍼스티온 1,165세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -14433,12 +14349,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -14697,7 +14607,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 상남푸르지오퍼스티엘 728세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -14711,12 +14621,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -15229,7 +15133,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 경화구역재개발 1,415세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -15243,12 +15147,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -15495,7 +15393,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-17 · 주촌힐스테이트 878세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -15515,12 +15413,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -17051,6 +16943,12 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "G1_stale",
+     "level": "warn",
+     "field": "status",
+     "msg": "갱신 주기를 넘김 — 최신 확인 필요 — 마지막 수정 2026-11-01, 「착공임박」 갱신 주기 45일"
     }
    ]
   },
