@@ -73,7 +73,7 @@ def code_map():
 
 def sgg_code(cmap, sido, sgg):
     sd = SIDO.get(sido, sido)
-    for k in (sgg, sgg.replace('창원 ', '창원시 '), sgg.replace(' ', '')):
+    for k in (sgg, sgg.replace('창원 ', '창원시 '), sgg.replace('포항 ', '포항시 '), sgg.replace(' ', '')):
         if (sd, k) in cmap:
             return cmap[(sd, k)]
     return next((v for (a, b), v in cmap.items() if a == sd and b.replace(' ', '') == sgg.replace('창원', '창원시').replace(' ', '')), None)
@@ -234,6 +234,14 @@ def seumter_guess(m, months, sub):
 
 
 # ── 실행 ──────────────────────────────────────────────────────
+def fill_done(cur, done, start, now):
+    """준공 칸이 「미확인」이면 건축HUB 준공예정(YYYYMMDD)으로 채움 — 이미 지났거나 착공 달보다 같거나 빠르면(원자료 모순) 그대로"""
+    done = (done or '').strip()
+    if '미확인' in cur and len(done) >= 6 and done[:8] > now and done[:6] > start[:6]:
+        return f'{done[:4]}.{done[4:6]}'
+    return cur
+
+
 def run(housing_zip, permit_zip, dry=False, report=None, refs=None):
     html, rows = load_rows()
     cmap = code_map()
@@ -280,8 +288,7 @@ def run(housing_zip, permit_zip, dry=False, report=None, refs=None):
                     g[11] = '공사중'             # 2026-12-01: 착공「예정」일이 지난 것만으로는 바꾸지 않음(실제 착공 증명 아님)
                 if future and g[11] == '공사중':
                     g[11] = '착공임박'
-                if '미확인' in g[7] and len(done) >= 6 and done[:8] > now:
-                    g[7] = f'{done[:4]}.{done[4:6]}'
+                g[7] = fill_done(g[7], done, dt, now)
                 src[str(no)] = ['HUB', f'건축HUB {kind} {label} {d8(dt)}' + (f' · 연면적 {area:,}㎡' if area else '')]
             else:
                 src[str(no)] = ['수동', f'건축HUB {kind}에 사업은 있으나 착공일이 아직 없음']

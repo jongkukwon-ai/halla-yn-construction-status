@@ -112,6 +112,20 @@ class NewProjects(unittest.TestCase):
         self.assertEqual([p['addr'] for p in new], ['부산광역시 해운대구 중동 777번지'])
         self.assertEqual([no for _, no in maybe], [1])
 
+    def test_sgg_code_pohang_gu(self):
+        """2026-12-20 버그: 「포항 북구」를 「포항시 북구」 코드로 못 바꿔 이미 넣은 포항 현장 3곳이 다시 추가됨"""
+        cm = start_dates.code_map()
+        self.assertEqual(start_dates.sgg_code(cm, '경북', '포항 북구'), '47113')
+        self.assertEqual(start_dates.sgg_code(cm, '경북', '포항 남구'), '47111')
+        self.assertEqual(start_dates.sgg_code(cm, '경남', '창원 성산구'), '48123')
+
+    def test_fill_done_skips_before_start(self):
+        """2026-12-20 버그: 준공 「미확인」을 건축HUB 준공예정(2026-12)으로 채웠는데 착공(2027-01)보다 빨라 검증 실패(No.263)"""
+        self.assertEqual(start_dates.fill_done('미확인', '20261231', '20270131', '20261220'), '미확인')
+        self.assertEqual(start_dates.fill_done('미확인', '20291231', '20270131', '20261220'), '2029.12')
+        self.assertEqual(start_dates.fill_done('2030.03', '20291231', '20270131', '20261220'), '2030.03')
+        self.assertEqual(start_dates.fill_done('미확인', '20251231', '20240131', '20261220'), '미확인')   # 이미 지난 준공예정은 채우지 않음(기존 동작)
+
     def test_yn_codes(self):
         cm = site_sync.yn_codes()
         self.assertEqual(cm['48123'], ('경남', '창원 성산구'))

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 16:59",
+ "generated": "2026-12-21 08:45",
  "sites": [
   {
    "project_id": "YN-APT-0001",
@@ -13433,7 +13433,7 @@
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 명지파크가로주택정비사업 270세대",
-   "verification_status": "검증 실패",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B4_imminent_past_start",
@@ -13452,12 +13452,6 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "H2_dup_confirmed",
-     "level": "error",
-     "field": "name",
-     "msg": "동일 현장이 두 번 등록됨 — No.267 (점수 100: 이름 유사도 1.00, 세대수 같음(270), 면적 같음(40,350㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
     }
    ]
   },
@@ -13504,7 +13498,7 @@
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
    "verified_at": null,
-   "verification_status": "검증 실패",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B4_imminent_past_start",
@@ -13529,12 +13523,6 @@
      "level": "warn",
      "field": "name",
      "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
-    },
-    {
-     "code": "H2_dup_confirmed",
-     "level": "error",
-     "field": "name",
-     "msg": "동일 현장이 두 번 등록됨 — No.268 (점수 100: 이름 유사도 1.00, 세대수 같음(671), 면적 같음(162,440㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
     }
    ]
   },
@@ -13581,7 +13569,7 @@
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
    "verified_at": null,
-   "verification_status": "검증 실패",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B4_imminent_past_start",
@@ -13606,12 +13594,6 @@
      "level": "warn",
      "field": "name",
      "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
-    },
-    {
-     "code": "H2_dup_confirmed",
-     "level": "error",
-     "field": "name",
-     "msg": "동일 현장이 두 번 등록됨 — No.269 (점수 100: 이름 유사도 1.00, 세대수 같음(430), 면적 같음(91,875㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
     }
    ]
   },
@@ -15457,9 +15439,9 @@
     "precision": "month"
    },
    "expected_completion_date": {
-    "text": "2026.12",
-    "ym": "2026-12",
-    "precision": "month"
+    "text": "미확인",
+    "ym": null,
+    "precision": null
    },
    "project_scale": {
     "units": 519,
@@ -15476,15 +15458,15 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2026-12-21",
    "verified_at": null,
-   "verification_status": "검증 실패",
+   "verification_status": "확인 필요",
    "issues": [
     {
-     "code": "B2_done_before_start",
-     "level": "error",
+     "code": "B7_done_unknown",
+     "level": "warn",
      "field": "done",
-     "msg": "준공이 착공보다 빠르거나 같음 — 착공 2027-01 / 준공 2026-12"
+     "msg": "준공 미확인"
     },
     {
      "code": "D1_builder_unknown",
@@ -15714,237 +15696,6 @@
    ]
   },
   {
-   "project_id": "YN-APT-0267",
-   "no": 267,
-   "project_name": "명지파트 가로주택 정비사업 (자동·건축HUB)",
-   "project_type": "아파트",
-   "province": "경북",
-   "city": "포항",
-   "district": "북구",
-   "address": null,
-   "latitude": null,
-   "longitude": null,
-   "developer": null,
-   "contractor": [
-    "미확인"
-   ],
-   "approval_number": null,
-   "construction_start_date": {
-    "text": "2026.06",
-    "ym": "2026-06",
-    "precision": "month"
-   },
-   "expected_completion_date": {
-    "text": "2030.06",
-    "ym": "2030-06",
-    "precision": "month"
-   },
-   "project_scale": {
-    "units": 270,
-    "area_m2": 40350
-   },
-   "project_status": "착공임박",
-   "source_information": {
-    "start": "manual",
-    "done": "manual",
-    "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
-    "other_fields": "manual"
-   },
-   "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-20",
-   "verified_at": null,
-   "verification_status": "검증 실패",
-   "issues": [
-    {
-     "code": "B4_imminent_past_start",
-     "level": "warn",
-     "field": "status",
-     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-06"
-    },
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
-    },
-    {
-     "code": "H2_dup_confirmed",
-     "level": "error",
-     "field": "name",
-     "msg": "동일 현장이 두 번 등록됨 — No.232 (점수 100: 이름 유사도 1.00, 세대수 같음(270), 면적 같음(40,350㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
-    }
-   ]
-  },
-  {
-   "project_id": "YN-APT-0268",
-   "no": 268,
-   "project_name": "포항시 두호동 주상복합 신축공사 (자동·건축HUB)",
-   "project_type": "주상복합",
-   "province": "경북",
-   "city": "포항",
-   "district": "북구",
-   "address": null,
-   "latitude": null,
-   "longitude": null,
-   "developer": null,
-   "contractor": [
-    "미확인"
-   ],
-   "approval_number": null,
-   "construction_start_date": {
-    "text": "2026.03",
-    "ym": "2026-03",
-    "precision": "month"
-   },
-   "expected_completion_date": {
-    "text": "2030.08",
-    "ym": "2030-08",
-    "precision": "month"
-   },
-   "project_scale": {
-    "units": 671,
-    "area_m2": 162440
-   },
-   "project_status": "착공임박",
-   "source_information": {
-    "start": "manual",
-    "done": "manual",
-    "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
-    "other_fields": "manual"
-   },
-   "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-20",
-   "verified_at": null,
-   "verification_status": "검증 실패",
-   "issues": [
-    {
-     "code": "B4_imminent_past_start",
-     "level": "warn",
-     "field": "status",
-     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-03"
-    },
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
-    },
-    {
-     "code": "H2_dup_confirmed",
-     "level": "error",
-     "field": "name",
-     "msg": "동일 현장이 두 번 등록됨 — No.233 (점수 100: 이름 유사도 1.00, 세대수 같음(671), 면적 같음(162,440㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
-    }
-   ]
-  },
-  {
-   "project_id": "YN-APT-0269",
-   "no": 269,
-   "project_name": "포항시 항구동 주상복합 신축공사 (자동·건축HUB)",
-   "project_type": "주상복합",
-   "province": "경북",
-   "city": "포항",
-   "district": "북구",
-   "address": null,
-   "latitude": null,
-   "longitude": null,
-   "developer": null,
-   "contractor": [
-    "미확인"
-   ],
-   "approval_number": null,
-   "construction_start_date": {
-    "text": "2026.05",
-    "ym": "2026-05",
-    "precision": "month"
-   },
-   "expected_completion_date": {
-    "text": "2031.03",
-    "ym": "2031-03",
-    "precision": "month"
-   },
-   "project_scale": {
-    "units": 430,
-    "area_m2": 91875
-   },
-   "project_status": "착공임박",
-   "source_information": {
-    "start": "manual",
-    "done": "manual",
-    "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
-    "other_fields": "manual"
-   },
-   "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-20",
-   "verified_at": null,
-   "verification_status": "검증 실패",
-   "issues": [
-    {
-     "code": "B4_imminent_past_start",
-     "level": "warn",
-     "field": "status",
-     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-05"
-    },
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
-    },
-    {
-     "code": "H2_dup_confirmed",
-     "level": "error",
-     "field": "name",
-     "msg": "동일 현장이 두 번 등록됨 — No.234 (점수 100: 이름 유사도 1.00, 세대수 같음(430), 면적 같음(91,875㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
-    }
-   ]
-  },
-  {
    "project_id": "YN-APT-0270",
    "no": 270,
    "project_name": "영주시 가흥동 공동주택 (자동·건축HUB)",
@@ -16059,6 +15810,5548 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0272",
+   "no": 272,
+   "project_name": "범일3-1구역 재개발정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "동구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 368,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0273",
+   "no": 273,
+   "project_name": "가야1구역 재개발 가야동 361-132 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "부산진구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "HDC현대산업개발",
+    "대우건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 935,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0274",
+   "no": 274,
+   "project_name": "가야1구역 재개발 가야동 403-1 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "부산진구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "HDC현대산업개발",
+    "대우건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 933,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0275",
+   "no": 275,
+   "project_name": "부산 범천동 1090-61 일원 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "부산진구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.08",
+    "ym": "2026-08",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 518,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-08"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0276",
+   "no": 276,
+   "project_name": "부산진구 부암동3차 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "부산진구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 376,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0277",
+   "no": 277,
+   "project_name": "낙민1구역 가로주택정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "동래구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 286,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0278",
+   "no": 278,
+   "project_name": "부산시 동래구 명륜동 00공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "동래구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.02",
+    "ym": "2027-02",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 747,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0279",
+   "no": 279,
+   "project_name": "수안동 반도보라맨션 소규모재건축정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "동래구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "자이에스앤디"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.08",
+    "ym": "2026-08",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 284,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-08"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0280",
+   "no": 280,
+   "project_name": "온천동 공작아파트 일원 가로주택정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "동래구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "쌍용건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.03",
+    "ym": "2026-03",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 166,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-03"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0281",
+   "no": 281,
+   "project_name": "대연동 가로주택정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.06",
+    "ym": "2027-06",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 225,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0282",
+   "no": 282,
+   "project_name": "문현동 공동주택신축공사 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 557,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0283",
+   "no": 283,
+   "project_name": "문현3구역 G-1블록 재개발 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "두산건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.01",
+    "ym": "2027-01",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 262,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0284",
+   "no": 284,
+   "project_name": "문현3구역 K-1블록 재개발 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "두산건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.01",
+    "ym": "2027-01",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 205,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0285",
+   "no": 285,
+   "project_name": "문현3구역 J-1블록 재개발 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "두산건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.01",
+    "ym": "2027-01",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 124,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0286",
+   "no": 286,
+   "project_name": "문현3구역 A-1블록 재개발 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "두산건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.01",
+    "ym": "2027-01",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 353,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0287",
+   "no": 287,
+   "project_name": "문현3구역 I-1블록 재개발 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "두산건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.01",
+    "ym": "2027-01",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 401,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0288",
+   "no": 288,
+   "project_name": "문현3구역 F-1블록 재개발 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "두산건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.01",
+    "ym": "2027-01",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 438,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0289",
+   "no": 289,
+   "project_name": "문현3구역 D-1블록 재개발 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "두산건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.01",
+    "ym": "2027-01",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 683,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0290",
+   "no": 290,
+   "project_name": "부산광역시 남구 문현동 821 주거복합 신축공사 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "부산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.07",
+    "ym": "2026-07",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 992,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-07"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0291",
+   "no": 291,
+   "project_name": "우암동 구.부산외대부지 공동주택 개발사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "사 미선정"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.07",
+    "ym": "2026-07",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 2454,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-07"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 시공사 미선정"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0292",
+   "no": 292,
+   "project_name": "구포강변뷰지역주택조합 주상복합 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "부산",
+   "city": "북구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.10",
+    "ym": "2026-10",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 350,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-10"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0293",
+   "no": 293,
+   "project_name": "재송동 산74-87번지 일원 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "해운대구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.08",
+    "ym": "2026-08",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 110,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-08"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0294",
+   "no": 294,
+   "project_name": "해운대구 좌동1360번지 공동주택 신축공사 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "해운대구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.07",
+    "ym": "2026-07",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 534,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-07"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0295",
+   "no": 295,
+   "project_name": "해운대구 중동 주상복합 신축공사 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "부산",
+   "city": "해운대구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.03",
+    "ym": "2026-03",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 516,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-03"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0296",
+   "no": 296,
+   "project_name": "중동 OO 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "해운대구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 546,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0297",
+   "no": 297,
+   "project_name": "사하오성맨션 소규모재건축정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "사하구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "한신공영"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.02",
+    "ym": "2027-02",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 217,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0298",
+   "no": 298,
+   "project_name": "부곡동 역세권 복합용도개발사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "금정구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.11",
+    "ym": "2026-11",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 370,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-11"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0299",
+   "no": 299,
+   "project_name": "부곡동812의1번지일원 소규모재건축정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "금정구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.10",
+    "ym": "2026-10",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 181,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-10"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0300",
+   "no": 300,
+   "project_name": "LH아파트 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "강서구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "LH"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2025.12",
+    "ym": "2025-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 315,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2025-12"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0301",
+   "no": 301,
+   "project_name": "에코델타시티 15BL 민간참여 통합공공임대주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "강서구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "경동건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.05",
+    "ym": "2026-05",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 993,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-05"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0302",
+   "no": 302,
+   "project_name": "부산명지 B14BL 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "강서구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.10",
+    "ym": "2026-10",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 1140,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-10"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0303",
+   "no": 303,
+   "project_name": "연제구 연산동 주상복합 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "부산",
+   "city": "연제구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.05",
+    "ym": "2026-05",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 771,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-05"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0304",
+   "no": 304,
+   "project_name": "연산동 1291번지 일원 가로주택정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "연제구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.01",
+    "ym": "2027-01",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 131,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0305",
+   "no": 305,
+   "project_name": "광안동 373BL 가로주택 정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "수영구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "대우건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.11",
+    "ym": "2026-11",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 447,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-11"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0306",
+   "no": 306,
+   "project_name": "화목타운 소규모재건축사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "부산",
+   "city": "수영구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.03",
+    "ym": "2027-03",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 275,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0307",
+   "no": 307,
+   "project_name": "대구 계산동1가 주상복합 신축공사 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "대구",
+   "city": "중구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.06",
+    "ym": "2027-06",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 420,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0308",
+   "no": 308,
+   "project_name": "대구 대명동 영대병원역 주거복합 신축공사 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "대구",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.05",
+    "ym": "2027-05",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 364,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0309",
+   "no": 309,
+   "project_name": "대명동 87-56 주거복합 신축공사 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "대구",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.02",
+    "ym": "2027-02",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 760,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0310",
+   "no": 310,
+   "project_name": "대광로제비앙 D1 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "대구",
+   "city": "북구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "대광건영"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 1077,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0311",
+   "no": 311,
+   "project_name": "북구 매천동 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "대구",
+   "city": "북구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.05",
+    "ym": "2026-05",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 689,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-05"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0312",
+   "no": 312,
+   "project_name": "대구 북구 칠성동 더퍼스트 주거복합 개발사업 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "대구",
+   "city": "북구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.01",
+    "ym": "2026-01",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 627,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-01"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0313",
+   "no": 313,
+   "project_name": "범어 하늘채 에듀 원 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "대구",
+   "city": "수성구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "코오롱글로벌"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.05",
+    "ym": "2026-05",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 163,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-05"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0314",
+   "no": 314,
+   "project_name": "을지맨션 재건축사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "대구",
+   "city": "수성구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2025.12",
+    "ym": "2025-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 234,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2025-12"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0315",
+   "no": 315,
+   "project_name": "범어목련아파트재건축정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "대구",
+   "city": "수성구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "HDC현대산업개발"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.02",
+    "ym": "2026-02",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 279,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-02"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0316",
+   "no": 316,
+   "project_name": "범어동 I-WISH 주거복합 신축공사 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "대구",
+   "city": "수성구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "동화주택"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.05",
+    "ym": "2027-05",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 302,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0317",
+   "no": 317,
+   "project_name": "사월동 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "대구",
+   "city": "수성구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.08",
+    "ym": "2026-08",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 448,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-08"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0318",
+   "no": 318,
+   "project_name": "성당우방 주택재건축 정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "대구",
+   "city": "달서구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 534,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0319",
+   "no": 319,
+   "project_name": "본리동 주거복합 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "대구",
+   "city": "달서구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.03",
+    "ym": "2027-03",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 627,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0320",
+   "no": 320,
+   "project_name": "울산광역시 신정동 1094 주상복합 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "울산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "HS화성"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.05",
+    "ym": "2026-05",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 301,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-05"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0321",
+   "no": 321,
+   "project_name": "울산 광역시 남구 신정동 563-1 일원 주상복합 신축공사 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "울산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.10",
+    "ym": "2026-10",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 475,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-10"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0322",
+   "no": 322,
+   "project_name": "울산광역시 남구 야음13지구 공동주택 신축공사 (368-6번지 일원) (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "울산",
+   "city": "남구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.11",
+    "ym": "2026-11",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 244,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-11"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0323",
+   "no": 323,
+   "project_name": "울산 모바일테크 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "울산",
+   "city": "북구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 681,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0324",
+   "no": 324,
+   "project_name": "울산 북구 신천동 주상복합 신축공사 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "울산",
+   "city": "북구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.02",
+    "ym": "2027-02",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 1238,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0325",
+   "no": 325,
+   "project_name": "울산 북구 신천동 00 공동주택 신축공사 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "울산",
+   "city": "북구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 524,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0326",
+   "no": 326,
+   "project_name": "신천동 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "울산",
+   "city": "북구",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.02",
+    "ym": "2026-02",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 230,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-02"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0327",
+   "no": 327,
+   "project_name": "힐스테이트 울산역리버포레 (KTX역세권 M5BL) (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "울산",
+   "city": "울주군",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "현대엔지니어링"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.11",
+    "ym": "2026-11",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 436,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-11"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0328",
+   "no": 328,
+   "project_name": "울산KTX역세권복합특화단지 A3블록 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "울산",
+   "city": "울주군",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "동문건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 1320,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0329",
+   "no": 329,
+   "project_name": "울주군 청량읍 덕하리 공동주택 신축공사 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "울산",
+   "city": "울주군",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.01",
+    "ym": "2027-01",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 631,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0330",
+   "no": 330,
+   "project_name": "대잠동 행복아파트2단지 소규모재건축사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경북",
+   "city": "포항",
+   "district": "남구",
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "HJ중공업"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.09",
+    "ym": "2026-09",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 204,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-09"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0331",
+   "no": 331,
+   "project_name": "포항시 장성동 주상복합 건설 사업 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "경북",
+   "city": "포항",
+   "district": "북구",
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.03",
+    "ym": "2026-03",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 421,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-03"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0332",
+   "no": 332,
+   "project_name": "송현1주공아파트 주택재건축 정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경북",
+   "city": "안동시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.06",
+    "ym": "2026-06",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 681,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-06"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0333",
+   "no": 333,
+   "project_name": "안동시 용상동 1073도시형생활주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경북",
+   "city": "안동시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.09",
+    "ym": "2026-09",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 100,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-09"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0334",
+   "no": 334,
+   "project_name": "경상북도 안동시 용상동 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경북",
+   "city": "안동시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 409,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0335",
+   "no": 335,
+   "project_name": "구미 인덕지구 B2블록 공동주택 신축공사 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경북",
+   "city": "구미시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.09",
+    "ym": "2026-09",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 965,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-09"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0336",
+   "no": 336,
+   "project_name": "창원 복합행정타운 공동주택(C1,2BL) (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경남",
+   "city": "창원",
+   "district": "마산회원구",
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "대우건설",
+    "태영건설"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 2036,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0337",
+   "no": 337,
+   "project_name": "김해시 삼계동 공동주택 신축공사 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경남",
+   "city": "김해시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.04",
+    "ym": "2027-04",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 673,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0338",
+   "no": 338,
+   "project_name": "김해 진영지역주택조합 주상복합 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "경남",
+   "city": "김해시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.04",
+    "ym": "2026-04",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 448,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-04"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0339",
+   "no": 339,
+   "project_name": "경상남도 밀양시 내이3지구 1BL 2롯트 공동주택 신축공사 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경남",
+   "city": "밀양시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.04",
+    "ym": "2026-04",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 705,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-04"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0340",
+   "no": 340,
+   "project_name": "밀양 삼문동 OO 공동주택 신축공사 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경남",
+   "city": "밀양시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.06",
+    "ym": "2026-06",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 411,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-06"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0341",
+   "no": 341,
+   "project_name": "동면 석산리 산 40-1번지 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경남",
+   "city": "양산시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "포스코이앤씨"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2025.12",
+    "ym": "2025-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 783,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2025-12"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0342",
+   "no": 342,
+   "project_name": "양산 평산동 공공지원 민간임대주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경남",
+   "city": "양산시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.11",
+    "ym": "2026-11",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "미확인",
+    "ym": null,
+    "precision": null
+   },
+   "project_scale": {
+    "units": 602,
+    "area_m2": null
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "직접 입력",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-21",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-11"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "E2_area_missing",
+     "level": "warn",
+     "field": "area",
+     "msg": "착공면적(연면적) 없음"
     },
     {
      "code": "V1_portal_unverified",
