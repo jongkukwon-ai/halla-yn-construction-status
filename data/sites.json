@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 16:49",
+ "generated": "2026-12-20 16:59",
  "sites": [
   {
    "project_id": "YN-APT-0001",
@@ -34,14 +34,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-12-01 · 연면적 319,379㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -146,23 +146,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-01-15 · 연면적 91,014㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-01-15 · 연면적 91,014㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2028-06 / 현재 입력값 2029-04"
     }
    ]
   },
@@ -199,14 +205,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2022-12-31 · 연면적 136,230㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -252,23 +258,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-02-05 · 연면적 289,856㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-02-05 · 연면적 289,856㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2029-03 / 현재 입력값 2029-11"
     }
    ]
   },
@@ -305,14 +317,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-07-14 · 연면적 195,706㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -465,14 +477,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-10-01 · 연면적 636,381㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -518,23 +530,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-02-07 · 연면적 72,691㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-02-07 · 연면적 72,691㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2029-07 / 현재 입력값 2028-05"
     }
    ]
   },
@@ -571,18 +589,25 @@
    "project_status": "착공임박",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-04-30 · 연면적 710,773㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
-   "issues": []
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2032-12 / 현재 입력값 2032-05"
+    }
+   ]
   },
   {
    "project_id": "YN-APT-0012",
@@ -617,14 +642,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-04-15 · 연면적 133,351㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -670,14 +695,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-12-02 · 연면적 262,896㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -782,14 +807,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-01-02 · 연면적 84,846㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-20",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -841,14 +866,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-03-27 · 연면적 139,160㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -894,14 +919,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-12-31 · 연면적 148,963㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -947,14 +972,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-11-24 · 연면적 84,446㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -1000,14 +1025,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-10-24 · 연면적 124,045㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -1054,14 +1079,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-02-28 · 연면적 168,622㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -1107,23 +1132,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-06-10 · 연면적 68,759㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-01",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-06-10 · 연면적 68,759㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2027-09 / 현재 입력값 2029-08"
     }
    ]
   },
@@ -1243,14 +1274,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-05-18 · 연면적 66,042㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -1296,14 +1327,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-07-15 · 연면적 173,775㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -1432,14 +1463,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-01-02 · 연면적 177,227㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -1491,14 +1522,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-05-01 · 연면적 49,256㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-20",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -1621,14 +1652,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-12-01 · 연면적 110,133㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-01",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -1739,14 +1770,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
-    "units": "manual",
+    "done": "hub_planned",
+    "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-06-10 · 연면적 242,818㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -1851,14 +1882,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-27 · 연면적 223,156㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -1904,23 +1935,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-07-01 · 연면적 72,754㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-07-01 · 연면적 72,754㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2029-07 / 현재 입력값 2029-11"
     }
    ]
   },
@@ -1957,14 +1994,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2022-11-30 · 연면적 119,754㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -2010,14 +2047,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-06-30 · 연면적 128,413㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -2063,14 +2100,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2022-03-02 · 연면적 138,529㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -2116,14 +2153,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-11-29 · 연면적 88,314㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -2169,14 +2206,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-07-01 · 연면적 65,585㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -2346,14 +2383,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-10-15 · 연면적 125,120㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -2870,14 +2907,14 @@
    "project_status": "인허가진행",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-12-01 · 연면적 104,078㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -2929,14 +2966,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-05-04 · 연면적 447,118㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -2982,14 +3019,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2021-10-26 · 연면적 81,648㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-19",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -3035,23 +3072,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-06-30 · 연면적 127,386㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-06-30 · 연면적 127,386㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2029-06 / 현재 입력값 2029-12"
     }
    ]
   },
@@ -3088,14 +3131,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-02-25 · 연면적 176,606㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -3224,14 +3267,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-10-28 · 연면적 236,582㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-01",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -3277,14 +3320,14 @@
    "project_status": "착공임박",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-12-31 · 연면적 98,381㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -3342,14 +3385,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-02-25 · 연면적 155,143㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -3537,14 +3580,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-04-30 · 연면적 187,039㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -3585,28 +3628,34 @@
    },
    "project_scale": {
     "units": 1968,
-    "area_m2": 395761
+    "area_m2": 395243
    },
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
-    "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-09-01 · 연면적 395,761㎡",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-09-01 · 연면적 395,243㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
-   "last_changed_at": "2026-11-18",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
-     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2024-09-01 · 연면적 395,761㎡"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2024-09-01 · 연면적 395,243㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2029-06 / 현재 입력값 2028-07"
     }
    ]
   },
@@ -3643,23 +3692,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-12-01 · 연면적 71,983㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-12-01 · 연면적 71,983㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2026-09 / 현재 입력값 2029-03"
     }
    ]
   },
@@ -3774,23 +3829,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-07-23 · 연면적 172,940㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-10",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-07-23 · 연면적 172,940㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2028-07 / 현재 입력값 2029-09"
     }
    ]
   },
@@ -3827,14 +3888,14 @@
    "project_status": "착공예정",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-11-01 · 연면적 138,539㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-20",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -3957,14 +4018,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-11-01 · 연면적 177,322㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -4010,14 +4071,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
-    "units": "manual",
+    "done": "hub_planned",
+    "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-04-30 · 연면적 466,014㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-20",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -4071,14 +4132,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-09-07 · 연면적 131,231㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-10",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -4130,14 +4191,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2022-11-15 · 연면적 65,216㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -4183,14 +4244,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-07 · 연면적 120,676㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -4236,14 +4297,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-09-23 · 연면적 90,238㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-16",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -4289,14 +4350,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-04-28 · 연면적 104,582㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -4348,23 +4409,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-07-18 · 연면적 260,536㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-07-18 · 연면적 260,536㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2030-11 / 현재 입력값 2031-04"
     }
    ]
   },
@@ -4401,14 +4468,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-09-23 · 연면적 391,875㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-10",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -4525,14 +4592,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-01-31 · 연면적 135,816㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -4578,14 +4645,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-10-04 · 연면적 61,709㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -4631,14 +4698,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-12-15 · 연면적 164,384㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-20",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -4749,14 +4816,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-10-14 · 연면적 55,440㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -4802,23 +4869,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-09-09 · 연면적 183,888㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-09-09 · 연면적 183,888㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2028-03 / 현재 입력값 2029-01"
     }
    ]
   },
@@ -4857,14 +4930,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-12-17 · 연면적 391,534㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -4905,20 +4978,20 @@
    },
    "project_scale": {
     "units": 434,
-    "area_m2": 76901
+    "area_m2": 76906
    },
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
-    "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-06-02 · 연면적 76,901㎡",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-06-02 · 연면적 76,906㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
-   "last_changed_at": "2026-11-18",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -4926,7 +4999,7 @@
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
-     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-06-02 · 연면적 76,901㎡"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-06-02 · 연면적 76,906㎡"
     }
    ]
   },
@@ -4963,14 +5036,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-07-30 · 연면적 118,891㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5016,14 +5089,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-06-01 · 연면적 71,608㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5134,14 +5207,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-02-01 · 연면적 150,442㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5187,14 +5260,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-04-24 · 연면적 75,811㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -5312,23 +5385,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-12-27 · 연면적 350,589㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2023-12-27 · 연면적 350,589㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2027-06 / 현재 입력값 2028-02"
     }
    ]
   },
@@ -5365,14 +5444,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-09-01 · 연면적 160,315㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5418,14 +5497,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-08-01 · 연면적 124,603㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5471,14 +5550,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2022-08-01 · 연면적 118,222㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5524,14 +5603,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-02-01 · 연면적 91,784㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5577,14 +5656,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-01-21 · 연면적 65,566㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5630,14 +5709,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2022-04-29 · 연면적 58,401㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5683,14 +5762,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2022-04-29 · 연면적 34,877㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5736,14 +5815,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-10-06 · 연면적 254,356㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-01",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -5795,14 +5874,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-09-20 · 연면적 83,276㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5848,23 +5927,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2021-11-23 · 연면적 75,592㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2021-11-23 · 연면적 75,592㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2029-03 / 현재 입력값 2027-11"
     }
    ]
   },
@@ -5901,14 +5986,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2022-09-01 · 연면적 96,073㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -5954,23 +6039,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-12-30 · 연면적 59,881㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2024-12-30 · 연면적 59,881㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2027-07 / 현재 입력값 2027-11"
     }
    ]
   },
@@ -6007,14 +6098,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-04-01 · 연면적 50,279㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -6060,14 +6151,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-11-01 · 연면적 202,268㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -6119,14 +6210,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-01-31 · 연면적 104,735㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -6316,14 +6407,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-07-15 · 연면적 73,334㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -6369,14 +6460,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-04-18 · 연면적 88,099㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -6421,15 +6512,15 @@
    },
    "project_status": "공사중",
    "source_information": {
-    "start": "hub_planned",
+    "start": "manual",
     "done": "manual",
     "units": "hub_planned",
-    "area": "hub_planned",
-    "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-12-01 · 연면적 135,243㎡",
+    "area": "manual",
+    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": null,
    "last_changed_at": "2026-12-01",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -6441,10 +6532,10 @@
      "msg": "준공(예정)월이 지났는데 공사중 — 사용승인 확인 필요 — 준공 2026-11"
     },
     {
-     "code": "B8_planned_start_passed",
-     "level": "info",
+     "code": "S1_no_official_source",
+     "level": "warn",
      "field": "start",
-     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2023-12-01 · 연면적 135,243㎡"
+     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
     }
    ]
   },
@@ -6481,14 +6572,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-01 · 연면적 73,742㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -6534,14 +6625,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-07-17 · 연면적 45,053㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -6593,14 +6684,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-06-02 · 연면적 39,076㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -6723,14 +6814,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-04-14 · 연면적 134,963㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -6776,14 +6867,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-11-15 · 연면적 115,356㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -6829,14 +6920,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-04-16 · 연면적 63,566㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -6882,14 +6973,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-04-01 · 연면적 239,669㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -6935,14 +7026,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-04-03 · 연면적 63,437㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -6988,14 +7079,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-05-07 · 연면적 84,032㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7041,14 +7132,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-03-05 · 연면적 96,886㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7094,14 +7185,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-10-24 · 연면적 18,268㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7272,14 +7363,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-05-21 · 연면적 176,897㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7325,14 +7416,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-05-20 · 연면적 232,235㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7378,14 +7469,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_actual",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 실제착공일 2023-01-31 · 연면적 67,990㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-01",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -7431,14 +7522,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_actual",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 실제착공일 2023-07-31 · 연면적 145,452㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7477,14 +7568,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-04-15 · 연면적 49,997㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-01",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7595,23 +7686,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-02-29 · 연면적 130,337㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2024-02-29 · 연면적 130,337㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2027-05 / 현재 입력값 2029-12"
     }
    ]
   },
@@ -7648,14 +7745,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-10-01 · 연면적 163,144㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7701,14 +7798,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-10-01 · 연면적 151,905㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7754,14 +7851,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-10-10 · 연면적 47,838㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7878,14 +7975,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-09-30 · 연면적 10,451㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7931,14 +8028,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-02-06 · 연면적 108,519㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -7984,14 +8081,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-12-26 · 연면적 247,188㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -8037,14 +8134,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_actual",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 실제착공일 2024-12-31 · 연면적 57,810㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -8090,14 +8187,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-02-26 · 연면적 48,731㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -8144,20 +8241,20 @@
    },
    "project_scale": {
     "units": 714,
-    "area_m2": 121507
+    "area_m2": 121519
    },
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
-    "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-03-21 · 연면적 121,507㎡",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-03-21 · 연면적 121,519㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
-   "last_changed_at": "2026-11-18",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -8165,7 +8262,7 @@
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
-     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2024-03-21 · 연면적 121,507㎡"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2024-03-21 · 연면적 121,519㎡"
     }
    ]
   },
@@ -8202,14 +8299,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-09-15 · 연면적 268,597㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -8255,14 +8352,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-05-13 · 연면적 87,606㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -8278,6 +8375,12 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2027-07 / 현재 입력값 2028-09"
     }
    ]
   },
@@ -8314,14 +8417,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-04-30 · 연면적 65,963㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -8367,14 +8470,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-12-01 · 연면적 182,298㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-01",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -8421,20 +8524,20 @@
    },
    "project_scale": {
     "units": 744,
-    "area_m2": 97049
+    "area_m2": 95889
    },
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
-    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-01 · 연면적 97,049㎡",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-01 · 연면적 95,889㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
-   "last_changed_at": "2026-11-17",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -8442,7 +8545,7 @@
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
-     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-03-01 · 연면적 97,049㎡"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-03-01 · 연면적 95,889㎡"
     }
    ]
   },
@@ -8474,20 +8577,20 @@
    },
    "project_scale": {
     "units": 322,
-    "area_m2": 47143
+    "area_m2": 46635
    },
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
-    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-06-01 · 연면적 47,143㎡",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-06-01 · 연면적 46,635㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
-   "last_changed_at": "2026-11-17",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -8495,7 +8598,7 @@
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
-     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-06-01 · 연면적 47,143㎡"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-06-01 · 연면적 46,635㎡"
     }
    ]
   },
@@ -8527,20 +8630,20 @@
    },
    "project_scale": {
     "units": 440,
-    "area_m2": 84848
+    "area_m2": 84924
    },
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
-    "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-07-25 · 연면적 84,848㎡",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-07-25 · 연면적 84,924㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
-   "last_changed_at": "2026-11-18",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -8548,7 +8651,7 @@
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
-     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-07-25 · 연면적 84,848㎡"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-07-25 · 연면적 84,924㎡"
     }
    ]
   },
@@ -8585,14 +8688,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-03-12 · 연면적 96,228㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -8638,14 +8741,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-05-01 · 연면적 16,461㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -8697,14 +8800,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-06-30 · 연면적 8,122㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -8756,14 +8859,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-06-30 · 연면적 201,024㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -8815,14 +8918,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-08-05 · 연면적 87,086㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -8857,9 +8960,9 @@
     "precision": "month"
    },
    "expected_completion_date": {
-    "text": "미확인",
-    "ym": null,
-    "precision": null
+    "text": "2029.02",
+    "ym": "2029-02",
+    "precision": "month"
    },
    "project_scale": {
     "units": 1862,
@@ -8868,24 +8971,18 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-11-10 · 연면적 304,112㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
-   "last_changed_at": "2026-11-18",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
-   "verification_status": "확인 필요",
+   "verification_status": "검증 완료",
    "issues": [
-    {
-     "code": "B7_done_unknown",
-     "level": "warn",
-     "field": "done",
-     "msg": "준공 미확인"
-    },
     {
      "code": "B8_planned_start_passed",
      "level": "info",
@@ -8927,14 +9024,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-01-16 · 연면적 265,558㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -8980,14 +9077,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-01-16 · 연면적 265,158㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9098,14 +9195,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-11-30 · 연면적 95,428㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-01",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -9157,14 +9254,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-01-30 · 연면적 65,858㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-20",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -9180,6 +9277,12 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2029-08 / 현재 입력값 2029-04"
     }
    ]
   },
@@ -9216,14 +9319,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-01-29 · 연면적 415,539㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9269,14 +9372,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-02 · 연면적 138,456㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9322,14 +9425,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2023-11-01 · 연면적 151,831㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9375,14 +9478,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-12-01 · 연면적 47,223㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9428,14 +9531,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-10-13 · 연면적 76,323㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9476,20 +9579,20 @@
    },
    "project_scale": {
     "units": 493,
-    "area_m2": 87301
+    "area_m2": 87412
    },
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
-    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-31 · 연면적 87,301㎡",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-31 · 연면적 87,412㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
-   "last_changed_at": "2026-11-17",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -9497,7 +9600,7 @@
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
-     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-03-31 · 연면적 87,301㎡"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-03-31 · 연면적 87,412㎡"
     }
    ]
   },
@@ -9534,14 +9637,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-10-01 · 연면적 239,319㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9587,23 +9690,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
-    "units": "manual",
+    "done": "hub_planned",
+    "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-07-11 · 연면적 36,715㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-07-11 · 연면적 36,715㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "units",
+     "msg": "출처 간 값이 다름 — 세대수: 건축HUB 258 / 현재 입력값 143"
     }
    ]
   },
@@ -9647,7 +9756,7 @@
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9670,8 +9779,8 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2026.10",
-    "ym": "2026-10",
+    "text": "2026.11",
+    "ym": "2026-11",
     "precision": "month"
    },
    "expected_completion_date": {
@@ -9686,15 +9795,15 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
-    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-10-01 · 연면적 276,476㎡",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-11-13 · 연면적 276,476㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
-   "last_changed_at": "2026-11-17",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -9702,13 +9811,19 @@
      "code": "B9_long_duration",
      "level": "warn",
      "field": "done",
-     "msg": "착공~준공 기간이 비정상(6개월 미만 또는 10년 초과) — 5개월"
+     "msg": "착공~준공 기간이 비정상(6개월 미만 또는 10년 초과) — 4개월"
     },
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
-     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-10-01 · 연면적 276,476㎡"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-11-13 · 연면적 276,476㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2030-03 / 현재 입력값 2027-03"
     }
    ]
   },
@@ -9745,14 +9860,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-12-31 · 연면적 92,567㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9798,14 +9913,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2022-07-08 · 연면적 68,192㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9858,7 +9973,7 @@
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9904,7 +10019,7 @@
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -9943,14 +10058,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-08-09 · 연면적 53,544㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -10003,7 +10118,7 @@
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -10042,14 +10157,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-05-01 · 연면적 46,242㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -10059,6 +10174,12 @@
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-05-01 · 연면적 46,242㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2027-09 / 현재 입력값 2028-08"
     },
     {
      "code": "F1_conflict",
@@ -10101,14 +10222,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-07-11 · 연면적 241,014㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -10154,23 +10275,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-12-06 · 연면적 123,563㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2024-12-06 · 연면적 123,563㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2029-12 / 현재 입력값 2029-05"
     }
    ]
   },
@@ -10214,7 +10341,7 @@
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -10260,7 +10387,7 @@
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -10299,14 +10426,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-07-31 · 연면적 25,707㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -10358,14 +10485,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-10-01 · 연면적 139,233㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -10423,14 +10550,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-20 · 연면적 16,485㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -10476,14 +10603,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-06-26 · 연면적 76,454㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -10607,7 +10734,7 @@
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-01",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -10660,7 +10787,7 @@
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -10699,23 +10826,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2024-07-26 · 연면적 137,755㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2024-07-26 · 연면적 137,755㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2027-07 / 현재 입력값 2027-11"
     }
    ]
   },
@@ -10759,7 +10892,7 @@
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -10805,7 +10938,7 @@
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -10910,7 +11043,7 @@
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -10949,14 +11082,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-04-21 · 연면적 80,119㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -11002,23 +11135,29 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-12-31 · 연면적 27,767㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-17",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-12-31 · 연면적 27,767㎡"
+    },
+    {
+     "code": "F1_conflict",
+     "level": "warn",
+     "field": "done",
+     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2023-04 / 현재 입력값 2028-10"
     }
    ]
   },
@@ -11055,14 +11194,14 @@
    "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
     "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-11-01 · 연면적 201,268㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-01",
    "verified_at": null,
    "verification_status": "검증 완료",
@@ -11094,8 +11233,8 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2026.11",
-    "ym": "2026-11",
+    "text": "2026.12",
+    "ym": "2026-12",
     "precision": "month"
    },
    "expected_completion_date": {
@@ -11105,34 +11244,28 @@
    },
    "project_scale": {
     "units": 588,
-    "area_m2": 104848
+    "area_m2": 104843
    },
    "project_status": "착공임박",
    "source_information": {
     "start": "hub_planned",
-    "done": "manual",
+    "done": "hub_planned",
     "units": "hub_planned",
     "area": "hub_planned",
-    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-11-27 · 연면적 104,848㎡",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-12-14 · 연면적 104,843㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": "2026-12-01",
-   "last_changed_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
     {
-     "code": "B4_imminent_past_start",
-     "level": "warn",
-     "field": "status",
-     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-11"
-    },
-    {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
-     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-11-27 · 연면적 104,848㎡"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-12-14 · 연면적 104,843㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -11184,7 +11317,7 @@
     "done": "manual",
     "units": "manual",
     "area": "manual",
-    "start_detail": "직접 입력",
+    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
     "other_fields": "manual"
    },
    "first_collected_at": null,
@@ -11230,9 +11363,9 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "미확인",
-    "ym": null,
-    "precision": null
+    "text": "2022.03",
+    "ym": "2022-03",
+    "precision": "month"
    },
    "expected_completion_date": {
     "text": "미확인",
@@ -11241,40 +11374,28 @@
    },
    "project_scale": {
     "units": 299,
-    "area_m2": null
+    "area_m2": 99380
    },
-   "project_status": "착공임박",
+   "project_status": "공사중",
    "source_information": {
-    "start": "manual",
+    "start": "hub_actual",
     "done": "manual",
-    "units": "manual",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "units": "hub_planned",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 건축인허가 실제착공일 2022-03-29 · 연면적 99,380㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "B6_start_unknown",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공 미확인"
-    },
     {
      "code": "B7_done_unknown",
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
-    },
-    {
-     "code": "E2_area_missing",
-     "level": "warn",
-     "field": "area",
-     "msg": "착공면적(연면적) 없음"
     }
    ]
   },
@@ -11314,7 +11435,7 @@
     "done": "manual",
     "units": "manual",
     "area": "manual",
-    "start_detail": "직접 입력",
+    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
     "other_fields": "manual"
    },
    "first_collected_at": null,
@@ -11360,9 +11481,9 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "미확인",
-    "ym": null,
-    "precision": null
+    "text": "2026.04",
+    "ym": "2026-04",
+    "precision": "month"
    },
    "expected_completion_date": {
     "text": "2029",
@@ -11371,20 +11492,20 @@
    },
    "project_scale": {
     "units": 275,
-    "area_m2": null
+    "area_m2": 46699
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
-    "units": "manual",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "start": "hub_planned",
+    "done": "hub_planned",
+    "units": "hub_planned",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-04-24 · 연면적 46,699㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11395,16 +11516,16 @@
      "msg": "날짜 형식이 표준(YYYY.MM)이 아님 — 「2029」 월 단위 아님"
     },
     {
-     "code": "B6_start_unknown",
+     "code": "B4_imminent_past_start",
      "level": "warn",
-     "field": "start",
-     "msg": "착공 미확인"
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-04"
     },
     {
-     "code": "E2_area_missing",
-     "level": "warn",
-     "field": "area",
-     "msg": "착공면적(연면적) 없음"
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-04-24 · 연면적 46,699㎡"
     }
    ]
   },
@@ -11440,15 +11561,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-04-30 · 연면적 74,667㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -11460,10 +11581,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-04"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-04-30 · 연면적 74,667㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -11511,15 +11632,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-01 · 연면적 220,373㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -11531,10 +11652,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-03"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-03-01 · 연면적 220,373㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -11582,15 +11703,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-11-23 · 연면적 34,005㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -11602,10 +11723,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-11"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-11-23 · 연면적 34,005㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -11653,15 +11774,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-11-23 · 연면적 57,863㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -11673,10 +11794,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-11"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-11-23 · 연면적 57,863㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -11724,15 +11845,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-01-31 · 연면적 115,727㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -11744,10 +11865,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-01"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-01-31 · 연면적 115,727㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -11795,15 +11916,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-06-30 · 연면적 284,945㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -11815,10 +11936,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-06"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-06-30 · 연면적 284,945㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -11866,15 +11987,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-31 · 연면적 180,766㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 용호2구역주택재개발 1,041세대",
    "verification_status": "확인 필요",
@@ -11886,10 +12007,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-03"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-03-31 · 연면적 180,766㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -11931,15 +12052,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-10-01 · 연면적 99,241㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 용호동973번지공동주택 288세대",
    "verification_status": "확인 필요",
@@ -11951,10 +12072,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-10"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-10-01 · 연면적 99,241㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -11981,7 +12102,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.03",
+    "text": "2027.03(예정)",
     "ym": "2027-03",
     "precision": "month"
    },
@@ -11996,25 +12117,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-03-31 · 연면적 90,721㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -12061,15 +12176,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-27 · 연면적 553,698㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 다대동구한진중공업부지주택건설사업 3,095세대",
    "verification_status": "확인 필요",
@@ -12081,10 +12196,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-03"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-03-27 · 연면적 553,698㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -12111,7 +12226,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.02",
+    "text": "2027.02(예정)",
     "ym": "2027-02",
     "precision": "month"
    },
@@ -12126,25 +12241,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-02-08 · 연면적 44,154㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": "호갱노노 2026-12-17 · 구서동소규모재건축사업 285세대",
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -12170,7 +12279,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.06",
+    "text": "2027.06(예정)",
     "ym": "2027-06",
     "precision": "month"
    },
@@ -12185,25 +12294,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-06-01 · 연면적 194,563㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -12235,7 +12338,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.06",
+    "text": "2027.06(예정)",
     "ym": "2027-06",
     "precision": "month"
    },
@@ -12250,25 +12353,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-06-01 · 연면적 194,708㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -12300,7 +12397,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.06",
+    "text": "2027.06(예정)",
     "ym": "2027-06",
     "precision": "month"
    },
@@ -12315,25 +12412,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-06-01 · 연면적 392,317㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -12365,7 +12456,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.01",
+    "text": "2027.01(예정)",
     "ym": "2027-01",
     "precision": "month"
    },
@@ -12380,25 +12471,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-01-20 · 연면적 42,787㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -12430,7 +12515,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.01",
+    "text": "2027.01(예정)",
     "ym": "2027-01",
     "precision": "month"
    },
@@ -12445,25 +12530,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-01-11 · 연면적 188,120㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -12510,15 +12589,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-02 · 연면적 75,975㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -12530,10 +12609,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-03"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-03-02 · 연면적 75,975㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -12581,15 +12660,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-08-01 · 연면적 127,239㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -12601,10 +12680,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-08"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-08-01 · 연면적 127,239㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -12637,7 +12716,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.05",
+    "text": "2027.05(예정)",
     "ym": "2027-05",
     "precision": "month"
    },
@@ -12652,25 +12731,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-05-01 · 연면적 113,387㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -12717,15 +12790,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-12-31 · 연면적 167,117㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 평리4구역한라비발디 1,151세대",
    "verification_status": "확인 필요",
@@ -12737,10 +12810,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2025-12"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-12-31 · 연면적 167,117㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -12782,15 +12855,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-10-30 · 연면적 92,473㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 서봉덕재개발 538세대",
    "verification_status": "확인 필요",
@@ -12802,10 +12875,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-10"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-10-30 · 연면적 92,473㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -12847,24 +12920,24 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-12-01 · 연면적 21,686㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-12-01 · 연면적 21,686㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -12897,7 +12970,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.03",
+    "text": "2027.03(예정)",
     "ym": "2027-03",
     "precision": "month"
    },
@@ -12912,25 +12985,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-03-05 · 연면적 101,393㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -12977,15 +13044,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-10 · 연면적 192,784㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -12997,10 +13064,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-03"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-03-10 · 연면적 192,784㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -13048,24 +13115,24 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-12-01 · 연면적 31,622㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-12-01 · 연면적 31,622㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -13098,7 +13165,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.02",
+    "text": "2027.02(예정)",
     "ym": "2027-02",
     "precision": "month"
    },
@@ -13113,25 +13180,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-02-01 · 연면적 24,356㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": "호갱노노 2026-12-17 · 황금동파크드림 140세대",
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -13172,15 +13233,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-10-31 · 연면적 160,250㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 수성지구2차우방타운재건축 705세대",
    "verification_status": "확인 필요",
@@ -13192,10 +13253,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-10"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-10-31 · 연면적 160,250㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -13237,24 +13298,24 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-12-01 · 연면적 172,003㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-12-01 · 연면적 172,003㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -13287,7 +13348,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.04",
+    "text": "2027.04(예정)",
     "ym": "2027-04",
     "precision": "month"
    },
@@ -13302,25 +13363,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-04-01 · 연면적 247,640㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -13371,14 +13426,14 @@
     "done": "manual",
     "units": "hub_planned",
     "area": "manual",
-    "start_detail": "직접 입력",
+    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
     "other_fields": "manual"
    },
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 명지파크가로주택정비사업 270세대",
-   "verification_status": "확인 필요",
+   "verification_status": "검증 실패",
    "issues": [
     {
      "code": "B4_imminent_past_start",
@@ -13390,13 +13445,19 @@
      "code": "S1_no_official_source",
      "level": "warn",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
     },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "H2_dup_confirmed",
+     "level": "error",
+     "field": "name",
+     "msg": "동일 현장이 두 번 등록됨 — No.267 (점수 100: 이름 유사도 1.00, 세대수 같음(270), 면적 같음(40,350㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
     }
    ]
   },
@@ -13436,14 +13497,14 @@
     "done": "manual",
     "units": "hub_planned",
     "area": "manual",
-    "start_detail": "직접 입력",
+    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
     "other_fields": "manual"
    },
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
    "verified_at": null,
-   "verification_status": "확인 필요",
+   "verification_status": "검증 실패",
    "issues": [
     {
      "code": "B4_imminent_past_start",
@@ -13455,7 +13516,7 @@
      "code": "S1_no_official_source",
      "level": "warn",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
     },
     {
      "code": "D1_builder_unknown",
@@ -13468,6 +13529,12 @@
      "level": "warn",
      "field": "name",
      "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    },
+    {
+     "code": "H2_dup_confirmed",
+     "level": "error",
+     "field": "name",
+     "msg": "동일 현장이 두 번 등록됨 — No.268 (점수 100: 이름 유사도 1.00, 세대수 같음(671), 면적 같음(162,440㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
     }
    ]
   },
@@ -13507,14 +13574,14 @@
     "done": "manual",
     "units": "hub_planned",
     "area": "manual",
-    "start_detail": "직접 입력",
+    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
     "other_fields": "manual"
    },
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-14",
    "verified_at": null,
-   "verification_status": "확인 필요",
+   "verification_status": "검증 실패",
    "issues": [
     {
      "code": "B4_imminent_past_start",
@@ -13526,7 +13593,7 @@
      "code": "S1_no_official_source",
      "level": "warn",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
     },
     {
      "code": "D1_builder_unknown",
@@ -13539,6 +13606,12 @@
      "level": "warn",
      "field": "name",
      "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    },
+    {
+     "code": "H2_dup_confirmed",
+     "level": "error",
+     "field": "name",
+     "msg": "동일 현장이 두 번 등록됨 — No.269 (점수 100: 이름 유사도 1.00, 세대수 같음(430), 면적 같음(91,875㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
     }
    ]
   },
@@ -13578,7 +13651,7 @@
     "done": "manual",
     "units": "hub_planned",
     "area": "manual",
-    "start_detail": "직접 입력",
+    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
     "other_fields": "manual"
    },
    "first_collected_at": null,
@@ -13597,7 +13670,7 @@
      "code": "S1_no_official_source",
      "level": "warn",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
     },
     {
      "code": "D1_builder_unknown",
@@ -13643,7 +13716,7 @@
     "done": "manual",
     "units": "hub_planned",
     "area": "manual",
-    "start_detail": "직접 입력",
+    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
     "other_fields": "manual"
    },
    "first_collected_at": null,
@@ -13662,7 +13735,7 @@
      "code": "S1_no_official_source",
      "level": "warn",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
     },
     {
      "code": "D1_builder_unknown",
@@ -13695,7 +13768,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.02",
+    "text": "2027.02(예정)",
     "ym": "2027-02",
     "precision": "month"
    },
@@ -13710,25 +13783,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-02-01 · 연면적 205,431㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": "호갱노노 2026-12-17 · 구미괴평송림지구공동주택 1,171세대",
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -13769,15 +13836,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-09-30 · 연면적 18,675㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -13789,10 +13856,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-09"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-09-30 · 연면적 18,675㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -13840,15 +13907,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-02-23 · 연면적 130,257㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 형곡센트럴아테라 770세대",
    "verification_status": "확인 필요",
@@ -13860,10 +13927,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-02"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-02-23 · 연면적 130,257㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -13905,15 +13972,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-01-01 · 연면적 110,637㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -13925,10 +13992,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-01"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-01-01 · 연면적 110,637㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -13976,15 +14043,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-06-01 · 연면적 28,941㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -13996,10 +14063,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-06"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-06-01 · 연면적 28,941㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -14047,15 +14114,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-04-06 · 연면적 72,600㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -14067,10 +14134,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-04"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-04-06 · 연면적 72,600㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -14118,15 +14185,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-02-01 · 연면적 198,022㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 경산상방공원호반써밋2단지 1,101세대",
    "verification_status": "확인 필요",
@@ -14138,10 +14205,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-02"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-02-01 · 연면적 198,022㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -14183,15 +14250,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-05-31 · 연면적 6,108㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -14203,10 +14270,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-05"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-05-31 · 연면적 6,108㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -14254,15 +14321,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-04-17 · 연면적 163,357㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 칠곡북삼도시개발사업구역A-2BL 1,313세대",
    "verification_status": "확인 필요",
@@ -14274,10 +14341,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-04"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-04-17 · 연면적 163,357㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -14319,15 +14386,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-11-30 · 연면적 196,560㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 경북도청푸르지오퍼스티온 1,165세대",
    "verification_status": "확인 필요",
@@ -14339,10 +14406,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-11"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-11-30 · 연면적 196,560㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -14384,15 +14451,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-08-28 · 연면적 120,834㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -14404,10 +14471,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-08"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-08-28 · 연면적 120,834㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -14455,15 +14522,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-02-01 · 연면적 186,744㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -14475,10 +14542,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-02"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-02-01 · 연면적 186,744㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -14526,15 +14593,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-09-30 · 연면적 179,650㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -14546,10 +14613,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-09"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-09-30 · 연면적 179,650㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -14582,7 +14649,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.01",
+    "text": "2027.01(예정)",
     "ym": "2027-01",
     "precision": "month"
    },
@@ -14597,25 +14664,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-01-02 · 연면적 119,570㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": "호갱노노 2026-12-17 · 상남푸르지오퍼스티엘 728세대",
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -14641,7 +14702,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.03",
+    "text": "2027.03(예정)",
     "ym": "2027-03",
     "precision": "month"
    },
@@ -14656,25 +14717,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-03-01 · 연면적 301,551㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -14721,15 +14776,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-02-27 · 연면적 303,111㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -14741,10 +14796,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-02"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-02-27 · 연면적 303,111㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -14777,7 +14832,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.01",
+    "text": "2027.01(예정)",
     "ym": "2027-01",
     "precision": "month"
    },
@@ -14792,25 +14847,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-01-01 · 연면적 84,315㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -14842,7 +14891,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.01",
+    "text": "2027.01(예정)",
     "ym": "2027-01",
     "precision": "month"
    },
@@ -14857,25 +14906,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-01-01 · 연면적 244,879㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -14907,7 +14950,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.01",
+    "text": "2027.01(예정)",
     "ym": "2027-01",
     "precision": "month"
    },
@@ -14922,25 +14965,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-01-01 · 연면적 53,036㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -14972,7 +15009,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.01",
+    "text": "2027.01(예정)",
     "ym": "2027-01",
     "precision": "month"
    },
@@ -14987,25 +15024,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-01-01 · 연면적 204,832㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -15052,15 +15083,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-07-31 · 연면적 28,896㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -15072,10 +15103,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-07"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-07-31 · 연면적 28,896㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -15108,7 +15139,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.03",
+    "text": "2027.03(예정)",
     "ym": "2027-03",
     "precision": "month"
    },
@@ -15123,25 +15154,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-03-02 · 연면적 226,740㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": "호갱노노 2026-12-17 · 경화구역재개발 1,415세대",
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -15167,7 +15192,7 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2026.12",
+    "text": "2026.12(예정)",
     "ym": "2026-12",
     "precision": "month"
    },
@@ -15182,24 +15207,24 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-12-31 · 연면적 57,745㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-12-31 · 연면적 57,745㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -15247,15 +15272,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-11-06 · 연면적 107,494㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -15267,10 +15292,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-11"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-11-06 · 연면적 107,494㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -15303,8 +15328,8 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2026.12",
-    "ym": "2026-12",
+    "text": "2027.12(예정)",
+    "ym": "2027-12",
     "precision": "month"
    },
    "expected_completion_date": {
@@ -15318,25 +15343,19 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-12-22 · 연면적 71,926㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -15383,15 +15402,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-06-01 · 연면적 156,483㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": "호갱노노 2026-12-17 · 주촌힐스테이트 878세대",
    "verification_status": "확인 필요",
@@ -15403,10 +15422,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-06"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-06-01 · 연면적 156,483㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -15433,14 +15452,14 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2027.01",
+    "text": "2027.01(예정)",
     "ym": "2027-01",
     "precision": "month"
    },
    "expected_completion_date": {
-    "text": "미확인",
-    "ym": null,
-    "precision": null
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
    },
    "project_scale": {
     "units": 519,
@@ -15448,30 +15467,24 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-01-27 · 연면적 85,286㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
    "verified_at": null,
-   "verification_status": "확인 필요",
+   "verification_status": "검증 실패",
    "issues": [
     {
-     "code": "B7_done_unknown",
-     "level": "warn",
+     "code": "B2_done_before_start",
+     "level": "error",
      "field": "done",
-     "msg": "준공 미확인"
-    },
-    {
-     "code": "S1_no_official_source",
-     "level": "warn",
-     "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "준공이 착공보다 빠르거나 같음 — 착공 2027-01 / 준공 2026-12"
     },
     {
      "code": "D1_builder_unknown",
@@ -15519,15 +15532,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-03-31 · 연면적 64,098㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -15539,10 +15552,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-03"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-03-31 · 연면적 64,098㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -15590,15 +15603,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-05-01 · 연면적 74,613㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -15610,10 +15623,10 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-05"
     },
     {
-     "code": "S1_no_official_source",
-     "level": "warn",
+     "code": "B8_planned_start_passed",
+     "level": "info",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-05-01 · 연면적 74,613㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -15661,15 +15674,15 @@
    },
    "project_status": "착공임박",
    "source_information": {
-    "start": "manual",
-    "done": "manual",
+    "start": "hub_planned",
+    "done": "hub_planned",
     "units": "hub_planned",
-    "area": "manual",
-    "start_detail": "직접 입력",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2025-12-31 · 연면적 11,199㎡",
     "other_fields": "manual"
    },
    "first_collected_at": null,
-   "last_collected_at": null,
+   "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-14",
    "verified_at": null,
    "verification_status": "확인 필요",
@@ -15681,11 +15694,366 @@
      "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2025-12"
     },
     {
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-12-31 · 연면적 11,199㎡"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0267",
+   "no": 267,
+   "project_name": "명지파트 가로주택 정비사업 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경북",
+   "city": "포항",
+   "district": "북구",
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.06",
+    "ym": "2026-06",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "2030.06",
+    "ym": "2030-06",
+    "precision": "month"
+   },
+   "project_scale": {
+    "units": 270,
+    "area_m2": 40350
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-20",
+   "verified_at": null,
+   "verification_status": "검증 실패",
+   "issues": [
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-06"
+    },
+    {
      "code": "S1_no_official_source",
      "level": "warn",
      "field": "start",
-     "msg": "착공월의 공식 근거 없음(직접 입력값)"
+     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
     },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    },
+    {
+     "code": "H2_dup_confirmed",
+     "level": "error",
+     "field": "name",
+     "msg": "동일 현장이 두 번 등록됨 — No.232 (점수 100: 이름 유사도 1.00, 세대수 같음(270), 면적 같음(40,350㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0268",
+   "no": 268,
+   "project_name": "포항시 두호동 주상복합 신축공사 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "경북",
+   "city": "포항",
+   "district": "북구",
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.03",
+    "ym": "2026-03",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "2030.08",
+    "ym": "2030-08",
+    "precision": "month"
+   },
+   "project_scale": {
+    "units": 671,
+    "area_m2": 162440
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-20",
+   "verified_at": null,
+   "verification_status": "검증 실패",
+   "issues": [
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-03"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    },
+    {
+     "code": "H2_dup_confirmed",
+     "level": "error",
+     "field": "name",
+     "msg": "동일 현장이 두 번 등록됨 — No.233 (점수 100: 이름 유사도 1.00, 세대수 같음(671), 면적 같음(162,440㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0269",
+   "no": 269,
+   "project_name": "포항시 항구동 주상복합 신축공사 (자동·건축HUB)",
+   "project_type": "주상복합",
+   "province": "경북",
+   "city": "포항",
+   "district": "북구",
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.05",
+    "ym": "2026-05",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "2031.03",
+    "ym": "2031-03",
+    "precision": "month"
+   },
+   "project_scale": {
+    "units": 430,
+    "area_m2": 91875
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "manual",
+    "done": "manual",
+    "units": "hub_planned",
+    "area": "manual",
+    "start_detail": "건축HUB·세움터로 정하지 못해 직접 입력한 값",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": null,
+   "last_changed_at": "2026-12-20",
+   "verified_at": null,
+   "verification_status": "검증 실패",
+   "issues": [
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-05"
+    },
+    {
+     "code": "S1_no_official_source",
+     "level": "warn",
+     "field": "start",
+     "msg": "착공월의 공식 근거 없음(직접 입력값) — 건축HUB·세움터로 정하지 못해 직접 입력한 값"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    },
+    {
+     "code": "H2_dup_confirmed",
+     "level": "error",
+     "field": "name",
+     "msg": "동일 현장이 두 번 등록됨 — No.234 (점수 100: 이름 유사도 1.00, 세대수 같음(430), 면적 같음(91,875㎡), 착공월 같음, 건축HUB 같은 사업장과 짝지어짐)"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0270",
+   "no": 270,
+   "project_name": "영주시 가흥동 공동주택 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경북",
+   "city": "영주시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2026.12",
+    "ym": "2026-12",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "2029.08",
+    "ym": "2029-08",
+    "precision": "month"
+   },
+   "project_scale": {
+    "units": 765,
+    "area_m2": 133825
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "hub_planned",
+    "done": "hub_planned",
+    "units": "hub_planned",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2026-12-01 · 연면적 133,825㎡",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-12-01 · 연면적 133,825㎡"
+    },
+    {
+     "code": "D1_builder_unknown",
+     "level": "warn",
+     "field": "builder",
+     "msg": "시공사 미확인 — 미확인"
+    },
+    {
+     "code": "V1_portal_unverified",
+     "level": "warn",
+     "field": "name",
+     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
+    }
+   ]
+  },
+  {
+   "project_id": "YN-APT-0271",
+   "no": 271,
+   "project_name": "영주시 가흥동 공동주택 신축공사 (자동·건축HUB)",
+   "project_type": "아파트",
+   "province": "경북",
+   "city": "영주시",
+   "district": null,
+   "address": null,
+   "latitude": null,
+   "longitude": null,
+   "developer": null,
+   "contractor": [
+    "미확인"
+   ],
+   "approval_number": null,
+   "construction_start_date": {
+    "text": "2027.01(예정)",
+    "ym": "2027-01",
+    "precision": "month"
+   },
+   "expected_completion_date": {
+    "text": "2029.12",
+    "ym": "2029-12",
+    "precision": "month"
+   },
+   "project_scale": {
+    "units": 482,
+    "area_m2": 84436
+   },
+   "project_status": "착공임박",
+   "source_information": {
+    "start": "hub_planned",
+    "done": "hub_planned",
+    "units": "hub_planned",
+    "area": "hub_planned",
+    "start_detail": "건축HUB 주택인허가 착공(예정)일 2027-01-31 · 연면적 84,436㎡",
+    "other_fields": "manual"
+   },
+   "first_collected_at": null,
+   "last_collected_at": "2026-12-20",
+   "last_changed_at": "2026-12-20",
+   "verified_at": null,
+   "verification_status": "확인 필요",
+   "issues": [
     {
      "code": "D1_builder_unknown",
      "level": "warn",
