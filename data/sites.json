@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 09:02",
+ "generated": "2026-12-21 09:15",
  "sites": [
   {
    "project_id": "YN-APT-0001",
@@ -16106,7 +16106,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "동원개발"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -16135,7 +16135,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-21",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-21 · 시민공원비스타동원2차(부암동 314-1)",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -16151,22 +16151,10 @@
      "msg": "착공월의 공식 근거 없음(직접 입력값)"
     },
     {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
-    },
-    {
      "code": "E2_area_missing",
      "level": "warn",
      "field": "area",
      "msg": "착공면적(연면적) 없음"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -16437,7 +16425,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-21",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-21 · 부산온천2차가로주택정비사업(온천동 1376-5, 쌍용건설)",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -16463,12 +16451,6 @@
      "level": "warn",
      "field": "area",
      "msg": "착공면적(연면적) 없음"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -18681,7 +18663,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "현대엔지니어링"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -18710,7 +18692,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-21",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-21 · 대구칠성동주상복합2차힐스테이트(칠성동2가 378-21) 630세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -18732,22 +18714,10 @@
      "msg": "착공월의 공식 근거 없음(직접 입력값)"
     },
     {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
-    },
-    {
      "code": "E2_area_missing",
      "level": "warn",
      "field": "area",
      "msg": "착공면적(연면적) 없음"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
@@ -19652,7 +19622,7 @@
    "first_collected_at": null,
    "last_collected_at": null,
    "last_changed_at": "2026-12-21",
-   "verified_at": null,
+   "verified_at": "호갱노노 2026-12-21 · 울산광역시북구신천동158-12신축공사 1,238세대",
    "verification_status": "확인 필요",
    "issues": [
     {
@@ -19678,12 +19648,6 @@
      "level": "warn",
      "field": "area",
      "msg": "착공면적(연면적) 없음"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 호갱노노·네이버부동산 확인 전"
     }
    ]
   },
