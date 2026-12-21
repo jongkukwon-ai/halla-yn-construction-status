@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 09:15",
+ "generated": "2026-12-21 09:24",
  "sites": [
   {
    "project_id": "YN-APT-0001",
@@ -16171,7 +16171,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "한신공영"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -16214,12 +16214,6 @@
      "level": "warn",
      "field": "start",
      "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
     },
     {
      "code": "E2_area_missing",
@@ -17591,7 +17585,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "우성종합건설"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -17640,12 +17634,6 @@
      "level": "warn",
      "field": "start",
      "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
     },
     {
      "code": "E2_area_missing",
@@ -18059,7 +18047,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "HJ중공업"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -18102,12 +18090,6 @@
      "level": "warn",
      "field": "start",
      "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
     },
     {
      "code": "E2_area_missing",
@@ -18811,7 +18793,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "HDC현대산업개발"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -18860,12 +18842,6 @@
      "level": "warn",
      "field": "start",
      "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
     },
     {
      "code": "E2_area_missing",
@@ -19042,7 +19018,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "태왕이앤씨"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -19093,12 +19069,6 @@
      "msg": "착공월의 공식 근거 없음(직접 입력값)"
     },
     {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
-    },
-    {
      "code": "E2_area_missing",
      "level": "warn",
      "field": "area",
@@ -19125,7 +19095,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "서한"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -19168,12 +19138,6 @@
      "level": "warn",
      "field": "start",
      "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
     },
     {
      "code": "E2_area_missing",
@@ -19516,7 +19480,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "호반건설"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -19559,12 +19523,6 @@
      "level": "warn",
      "field": "start",
      "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
     },
     {
      "code": "E2_area_missing",
@@ -19664,7 +19622,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "두산건설"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -19707,12 +19665,6 @@
      "level": "warn",
      "field": "start",
      "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
     },
     {
      "code": "E2_area_missing",
@@ -20636,7 +20588,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "동원건설산업"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -20685,12 +20637,6 @@
      "level": "warn",
      "field": "start",
      "msg": "착공월의 공식 근거 없음(직접 입력값)"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
     },
     {
      "code": "E2_area_missing",
