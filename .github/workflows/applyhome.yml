@@ -7,7 +7,7 @@ name: 착공현장 자동 추가 (청약홈 분양공고)
 
 on:
   schedule:
-    - cron: '30 23 * * 0'    # 매주 월요일 08:30 KST (UTC 일요일 23:30)
+    - cron: '30 0 1 * *'     # 매월 1일 09:30 KST (UTC 1일 00:30) — 2026-12-22~ 매주 월요일에서 변경(사용자 요청)
   workflow_dispatch: {}       # Actions 탭에서 수동 실행
   push:                       # 이 설정이나 스크립트를 고치면 미리보기(파일 안 고침)만 한 번 돌림(이슈·커밋 없음)
     branches: [main]
@@ -68,7 +68,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           OWNER: ${{ github.repository_owner }}
         run: |
-          TITLE="[주간] 청약홈 자동 추가·채움 결과"
+          TITLE="[월간] 청약홈 자동 추가·채움 결과"
           { echo "@$OWNER"; echo; cat report.md; } > body.md
           num=$(gh issue list --state open --limit 50 --json number,title \
                 -q ".[] | select(.title == \"$TITLE\") | .number" | head -n1)

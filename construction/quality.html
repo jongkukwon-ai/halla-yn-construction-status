@@ -219,7 +219,7 @@ function openSite(k) {
       <b>포털 확인</b> ${s.vf ? `<span class="chip ok">검증: ${esc(s.vf)}</span>` : s.auto ? '<span class="chip need">자동 추가 — 확인 전</span>' : ''}
       <div style="margin:8px 0">${portalLinks(n.n)}</div>
       ${s.vf ? '' : `<div><button class="btn pri" data-snip="${esc(verifySnippet(k, '호갱노노'))}">확인 완료(호갱노노)</button></div>
-      <p class="muted" style="margin:6px 0 0">청약홈 입주자모집공고가 나오면 공급위치가 맞는 현장은 매주 월요일 자동으로 「확인 완료」가 기록됩니다. 그 전에 확인하려면 호갱노노에서 단지명·위치·세대수가 맞는지 본 뒤 「확인 완료」를 누르세요 — 기록할 한 줄이 복사되고 data/review.json이 열립니다. <b>"verify"</b> 안에 붙여 넣고 저장(Commit)하세요.</p>`}
+      <p class="muted" style="margin:6px 0 0">청약홈 입주자모집공고가 나오면 공급위치가 맞는 현장은 매월 1일 자동으로 「확인 완료」가 기록됩니다. 그 전에 확인하려면 호갱노노에서 단지명·위치·세대수가 맞는지 본 뒤 「확인 완료」를 누르세요 — 기록할 한 줄이 복사되고 data/review.json이 열립니다. <b>"verify"</b> 안에 붙여 넣고 저장(Commit)하세요.</p>`}
     </div>`;
   document.getElementById('dlg-t').textContent = `${n.n || k} (${s.id})`;
   document.getElementById('dlg-b').innerHTML = `

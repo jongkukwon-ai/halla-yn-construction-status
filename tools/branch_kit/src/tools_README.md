@@ -18,7 +18,7 @@
 - 이름이 달라 자동 대조가 안 되는 단지는 `applyhome_alias.json`에 적습니다.
 - 종료 코드: 0 = 누락 없음, 10 = 누락 후보 있음, 1 = 조회 실패
 
-## 착공 월 — `start_dates.py` (GitHub Actions `startdates.yml`, 매일 10:40 KST)
+## 착공 월 — `start_dates.py` (GitHub Actions `startdates.yml`, 매월 1일 10:40 KST — 2·3일은 재시도)
 - 1순위 건축HUB 「주택인허가 기본개요」(실제착공일, 없으면 착공(예정)일) → 「건축인허가 기본개요」 신축(실제착공일). 2순위 세움터 시·군·구 착공 면적 「(추정)」. 3순위 사람이 넣은 값 유지.
 - 현장 ↔ 건축HUB 사업장 짝은 `start_keys.json`(처음엔 주소·세대수로 자동, 틀린 짝은 `"hub": false`). 근거는 `construction/index.html`의 `START_SRC`, 건축HUB 원본 줄은 `data/evidence/hub.json`.
 - `--auto`: 새 달 자료가 있을 때만 실행(`--force`로 강제). 원자료 zip은 임시 폴더에만 받고 저장소에 넣지 않음.
