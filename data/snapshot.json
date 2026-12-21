@@ -5010,7 +5010,7 @@
    "precision": null
   },
   "project_scale": {
-   "units": 618,
+   "units": 516,
    "area_m2": null
   },
   "project_status": "착공임박"
@@ -6774,7 +6774,7 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "자이에스앤디"
   ],
   "construction_start_date": {
    "text": "2026.08",
@@ -6924,7 +6924,7 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "코오롱글로벌"
   ],
   "construction_start_date": {
    "text": "2027.06",
@@ -6949,7 +6949,7 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "대성문"
   ],
   "construction_start_date": {
    "text": "2026.12",
@@ -7267,31 +7267,6 @@
   },
   "project_status": "착공임박"
  },
- "YN-APT-0295": {
-  "project_name": "해운대구 중동 주상복합 신축공사 (자동·건축HUB)",
-  "province": "부산",
-  "city": "해운대구",
-  "district": null,
-  "developer": null,
-  "contractor": [
-   "미확인"
-  ],
-  "construction_start_date": {
-   "text": "2026.03",
-   "ym": "2026-03",
-   "precision": "month"
-  },
-  "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
-  },
-  "project_scale": {
-   "units": 516,
-   "area_m2": null
-  },
-  "project_status": "착공임박"
- },
  "YN-APT-0296": {
   "project_name": "중동 OO 공동주택 (자동·건축HUB)",
   "province": "부산",
@@ -7374,7 +7349,7 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "HJ중공업"
   ],
   "construction_start_date": {
    "text": "2026.10",
@@ -7549,7 +7524,7 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "코오롱글로벌"
   ],
   "construction_start_date": {
    "text": "2027.03",
@@ -8199,7 +8174,7 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "코오롱글로벌"
   ],
   "construction_start_date": {
    "text": "2026.06",
@@ -8464,6 +8439,31 @@
   },
   "project_scale": {
    "units": 602,
+   "area_m2": null
+  },
+  "project_status": "착공임박"
+ },
+ "YN-APT-0343": {
+  "project_name": "THE LANDMARK 1752 (자동·건축HUB)",
+  "province": "부산",
+  "city": "해운대구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2026.03",
+   "ym": "2026-03",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "미확인",
+   "ym": null,
+   "precision": null
+  },
+  "project_scale": {
+   "units": 642,
    "area_m2": null
   },
   "project_status": "착공임박"
