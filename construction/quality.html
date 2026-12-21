@@ -203,12 +203,12 @@ function ackSnippet(k, code) {
   return `"${k}:${code}": "${today} 확인 — (확인한 근거를 적으세요)"`;
 }
 
-// 착공현장 자동 추가분 포털 확인(2026-12-14~) — 검색 창만 열고, 확인 결과는 review.json "verify"에 사람이 기록
+// 착공현장 자동 추가분 확인(2026-12-14~) — 청약홈 공고가 맞으면 매주 자동 기록(2026-12-21~), 공고 전이면 호갱노노 검색 창을 열어 사람이 기록
+// (네이버부동산은 접근 불가라 2026-12-21 사용자 결정으로 뺌)
 function portalQuery(name) { return String(name || '').replace(/\s*\(자동·[^)]*\)\s*$/, '').replace(/\s*\([^)]*\)/g, '').trim(); }
 function portalLinks(name) {
   const q = encodeURIComponent(portalQuery(name));
-  return `<a class="btn" href="https://hogangnono.com/search?q=${q}" target="_blank" rel="noopener">호갱노노에서 보기</a> `
-    + `<a class="btn" href="https://m.land.naver.com/search/result/${q}" target="_blank" rel="noopener">네이버부동산에서 보기</a>`;
+  return `<a class="btn" href="https://hogangnono.com/search?q=${q}" target="_blank" rel="noopener">호갱노노에서 보기</a>`;
 }
 function verifySnippet(k, by) { return `"${k}": "${by} ${new Date().toLocaleDateString('sv-SE')}"`; }
 
@@ -218,9 +218,8 @@ function openSite(k) {
     <div class="panel" style="margin:10px 0;padding:12px">
       <b>포털 확인</b> ${s.vf ? `<span class="chip ok">검증: ${esc(s.vf)}</span>` : s.auto ? '<span class="chip need">자동 추가 — 확인 전</span>' : ''}
       <div style="margin:8px 0">${portalLinks(n.n)}</div>
-      ${s.vf ? '' : `<div><button class="btn pri" data-snip="${esc(verifySnippet(k, '호갱노노'))}">확인 완료(호갱노노)</button>
-        <button class="btn pri" data-snip="${esc(verifySnippet(k, '네이버부동산'))}">확인 완료(네이버부동산)</button></div>
-      <p class="muted" style="margin:6px 0 0">두 사이트에서 단지명·위치·세대수가 맞는지 본 뒤 「확인 완료」를 누르면 기록할 한 줄이 복사되고 data/review.json이 열립니다. <b>"verify"</b> 안에 붙여 넣고 저장(Commit)하세요.</p>`}
+      ${s.vf ? '' : `<div><button class="btn pri" data-snip="${esc(verifySnippet(k, '호갱노노'))}">확인 완료(호갱노노)</button></div>
+      <p class="muted" style="margin:6px 0 0">청약홈 입주자모집공고가 나오면 공급위치가 맞는 현장은 매주 월요일 자동으로 「확인 완료」가 기록됩니다. 그 전에 확인하려면 호갱노노에서 단지명·위치·세대수가 맞는지 본 뒤 「확인 완료」를 누르세요 — 기록할 한 줄이 복사되고 data/review.json이 열립니다. <b>"verify"</b> 안에 붙여 넣고 저장(Commit)하세요.</p>`}
     </div>`;
   document.getElementById('dlg-t').textContent = `${n.n || k} (${s.id})`;
   document.getElementById('dlg-b').innerHTML = `

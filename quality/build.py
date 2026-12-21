@@ -171,7 +171,7 @@ def build(today=None, github=True, html=None):
                 'first_collected_at': None,                                    # 이력 기록(2026-12-01) 이전은 알 수 없음
                 'last_collected_at': src.get('기준', {}).get('갱신') if kind == 'A' and s and s[0] != '수동' else None,
                 'last_changed_at': last,
-                'verified_at': vf,                                             # 호갱노노·네이버부동산 확인 기록(review.json verify)
+                'verified_at': vf,                                             # 청약홈 공고 자동 확인·호갱노노 확인 기록(review.json verify)
                 'verification_status': st,
                 'issues': iss,
             }
@@ -267,7 +267,7 @@ def write(sites, quality):
     if not c.REVIEW.exists():
         c.REVIEW.write_text(json.dumps({'_설명': '관리자 확인 기록 — dup: {"작은No-큰No": "different"|"same"}, '
                                         'ack: {"A123:규칙코드": "YYYY-MM-DD 확인 내용"} (A=아파트, S=SOC), '
-                                        'verify: {"A190": "네이버부동산 YYYY-MM-DD"} (자동 추가 현장 포털 확인)',
+                                        'verify: {"A190": "청약홈|호갱노노 YYYY-MM-DD …"} (자동 추가 현장 확인 — 청약홈은 매주 자동 기록)',
                                         'dup': {}, 'ack': {}, 'verify': {}}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     return len(lines)
 

@@ -126,16 +126,23 @@ class Conflicts(unittest.TestCase):
 
 
 class PortalVerify(unittest.TestCase):
-    """착공현장 자동 추가분 — 호갱노노·네이버부동산 확인 기록(review.json verify) 전까지 확인 필요"""
+    """착공현장 자동 추가분 — 청약홈 공고 자동 확인·호갱노노 확인 기록(review.json verify) 전까지 확인 필요"""
 
     def test_auto_row_needs_verify(self):
         r = apt(note='[자동 추가 2026-12-14 · 건축HUB 주택인허가] 대지위치 ...')
         self.assertEqual(codes(rules.check_auto(r, None)), {'V1_portal_unverified'})
         self.assertEqual(rules.verdict(rules.check_auto(r, None)), '확인 필요')
 
+    def test_rule_text_sources(self):
+        """2026-12-21 사용자 결정: 네이버부동산은 접근 불가라 검증 출처에서 삭제, 청약홈 자동 확인 추가"""
+        text = rules.RULES['V1_portal_unverified'][1]
+        self.assertIn('청약홈', text)
+        self.assertIn('호갱노노', text)
+        self.assertNotIn('네이버', text)
+
     def test_verified_row_clear(self):
         r = apt(note='[자동 추가 2026-12-14 · 청약홈] 공급위치 ...')
-        self.assertEqual(rules.check_auto(r, '네이버부동산 2026-12-15'), [])
+        self.assertEqual(rules.check_auto(r, '청약홈 2026-12-15 · 센텀 테스트'), [])
 
     def test_manual_row_no_verify_issue(self):
         self.assertEqual(rules.check_auto(apt(), None), [])

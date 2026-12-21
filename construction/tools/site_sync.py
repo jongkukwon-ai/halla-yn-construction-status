@@ -6,7 +6,9 @@
   3순위 청약홈            : 목록에 없는 100세대 이상·입주 전 분양 단지 추가, 짝 있는 현장의 「미확인」 건설사·분양여부 채움
 
   사람이 넣은 값은 덮어쓰지 않는다(「미확인」 칸 채우기만). 한 번에 30곳 넘게 추가하려 하면 아무것도 쓰지 않는다.
-  자동 추가분은 호갱노노·네이버부동산 확인 기록(data/review.json verify) 전까지 품질 점검에서 「확인 필요」.
+  자동 추가분은 확인 기록(data/review.json verify) 전까지 품질 점검에서 「확인 필요」.
+  확인 기록 = 청약홈 공고의 공급위치(동·번지)가 맞으면 매주 청약홈 단계가 자동으로 씀(2026-12-21~), 공고 전 사업은 사람이 호갱노노로 확인.
+  (네이버부동산은 접근 불가라 2026-12-21 검증 출처에서 뺌. 호갱노노는 robots.txt가 자동 수집을 금지해 사람이 화면에서만 확인)
 
   python construction/tools/site_sync.py --hub 주택인허가.zip [--seumter] [--dry-run] [--max 30] [--out report.md] [--json out.json]
   python construction/tools/site_sync.py --applyhome [--dry-run] [--max 30] [--out report.md] [--json out.json]
@@ -287,6 +289,24 @@ def _addr_row(it, rows):
     return None
 
 
+BLOCK = re.compile(r'(?<![A-Za-z0-9])([A-Za-z]{1,2})\s*-?\s*(\d{1,2})\s*(?:BL|블록|블럭)', re.I)
+
+
+def _block_keys(text):
+    """「S-4BL」「S4블록」「B-10BL」 → {'S4'}, {'B10'} — 택지지구 블록 번호(공급위치가 블록뿐인 공고 짝짓기용)"""
+    return {f'{a.upper()}{int(n)}' for a, n in BLOCK.findall(text or '')}
+
+
+def _block_row(it, rows):
+    """청약홈 공고와 블록 번호가 같은 같은 광역·시군구 현장 → No (2026-12-21: 블록 주소 공고가 중복 추가되던 문제)"""
+    keys = _block_keys(f"{it['addr']} {it['name']}")
+    city = _city_of(it['addr'])
+    for r in rows if keys else ():
+        if r[2] == it['area'] and r[3] == city and keys & _block_keys(f'{r[1]} {r[12]}'):
+            return r[0]
+    return None
+
+
 def applyhome_plan(items, rows, today):
     """applyhome_check.compare 결과 → (새 RAW 줄들(No는 0, 쓸 때 매김), 채우기 [(No, 칸, 값)])"""
     this_month = today[:7].replace('-', '.')
@@ -295,7 +315,7 @@ def applyhome_plan(items, rows, today):
     for it in items:
         if it.get('note') or it['movein'] <= this_month:
             continue
-        no = it['site_no'] or _addr_row(it, rows)
+        no = it['site_no'] or _addr_row(it, rows) or _block_row(it, rows)
         if no in by_no:
             r = by_no[no]
             if r[1].endswith(HUB_TAG) and not r[1].startswith(it['name'] + ' '):
@@ -316,6 +336,31 @@ def applyhome_plan(items, rows, today):
                     it['movein'], it['units'], None, '주상복합' if '주상복합' in name else '아파트', '공사중',
                     _sale_text(it['notice'], today), note, True])
     return new, fills
+
+
+AUTO_MARK = '[자동 추가 '
+
+
+def _verify_text(it, today):
+    return f'청약홈 {today} · {_clean(it["name"])} (공급위치 {_clean(it["addr"])}, 입주자모집공고 {it["notice"]})'
+
+
+def applyhome_verify(items, rows, verified, today):
+    """2026-12-21 사용자 결정: 자동 추가 현장(비고 「[자동 추가 」)은 청약홈 공고의 공급위치(동·번지)가 비고 대지위치와 맞으면
+    「확인 완료」로 자동 기록 → {"A<No>": "청약홈 날짜 · 단지명 (공급위치…, 공고…)"} (이미 기록 있는 현장·수동 현장은 빼고)"""
+    out = {}
+    for it in items:
+        if it.get('note'):
+            continue
+        pairs = sd.ADDR.findall(it['addr'] or '')
+        block_no = _block_row(it, rows)
+        for r in rows:
+            key = f'A{r[0]}'
+            if key in verified or key in out or not str(r[12] or '').startswith(AUTO_MARK) or r[2] != it['area']:
+                continue
+            if any(sd.bunji_hit(r[12], d, b) for d, b in pairs) or r[0] == block_no:
+                out[key] = _verify_text(it, today)
+    return out
 
 
 def apply_fills(html, fills):
@@ -339,6 +384,7 @@ def apply_fills(html, fills):
 PAGE = sd.PAGE
 KEYS = sd.KEYS
 RESULT = sd.ROOT / 'data' / 'site_sync.json'
+REVIEW = sd.ROOT / 'data' / 'review.json'
 
 
 def _today(today):
@@ -422,17 +468,30 @@ def applyhome_step(dry=False, limit=MAX_ADD, today=None, min_rows=50):
         raise RuntimeError(f'사이트 RAW를 {len(rows)}건만 읽음')
     alias = json.loads(ah.ALIAS.read_text(encoding='utf-8')) if ah.ALIAS.exists() else {}
     alias = {k: v for k, v in alias.items() if not k.startswith('_')}
-    new, fills = applyhome_plan(ah.compare(notices, rows, alias), rows, today)
+    items = ah.compare(notices, rows, alias)
+    new, fills = applyhome_plan(items, rows, today)
     guard(len(new), limit)
     no = next_no({r[0]: r for r in rows})
     for r in new:
         r[0] = no
         no += 1
+    review = json.loads(REVIEW.read_text(encoding='utf-8')) if REVIEW.exists() else {'dup': {}, 'ack': {}}
+    verified = review.get('verify', {})
+    found = applyhome_verify(items, rows, verified, today)
+    by_name = {_clean(it['name']) + APPLY_TAG: it for it in items}
+    for r in new:                                   # 청약홈 공고로 새로 넣은 현장은 그 공고가 근거 → 바로 확인 완료
+        if by_name.get(r[1]):
+            found[f'A{r[0]}'] = _verify_text(by_name[r[1]], today)
+    names = {r[0]: r[1] for r in rows + new}
     res = {'run': today, 'source': f'청약홈 입주자모집공고 {first[:4]}.{first[4:]}~{last[:4]}.{last[4:]}',
-           'added': [_brief(r) for r in new], 'fills': [list(f) for f in fills], 'gaps': []}
+           'added': [_brief(r) for r in new], 'fills': [list(f) for f in fills], 'gaps': [],
+           'verified': [{'no': int(k[1:]), 'name': names.get(int(k[1:]), ''), 'by': v} for k, v in sorted(found.items(), key=lambda kv: int(kv[0][1:]))]}
     if not dry:
         if new or fills:
             PAGE.write_text(apply_fills(insert_rows(html, new), fills), encoding='utf-8', newline='')
+        if found:
+            review['verify'] = dict(sorted({**verified, **found}.items(), key=lambda kv: int(kv[0][1:])))
+            REVIEW.write_text(json.dumps(review, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
         _save('applyhome', res)
     return res
 
@@ -446,8 +505,8 @@ def report_md(res, label):
     if res['added']:
         L += ['| No | 단지명 | 지역 | 세대수 | 착공 |', '|---|---|---|---|---|']
         L += [f"| No.{a['no']} | {a['name']} | {a['province']} {a['city']} | {a['units'] or '미확인'} | {a['start']} |" for a in res['added']]
-        L += ['', '추가한 현장은 품질 관리 화면에서 「호갱노노에서 보기」「네이버부동산에서 보기」로 확인한 뒤 「확인 완료」를 기록해 주세요'
-                  '(기록 전까지 「확인 필요」).']
+        L += ['', '추가한 현장은 청약홈 공고가 나오면 매주 자동으로 「확인 완료」가 기록됩니다. 그 전에는 품질 관리 화면의 '
+                  '「호갱노노에서 보기」로 확인한 뒤 「확인 완료」를 기록해 주세요(기록 전까지 「확인 필요」).']
     else:
         L.append('없음')
     if res.get('maybe'):
@@ -466,6 +525,10 @@ def report_md(res, label):
     if res.get('fills'):
         L += ['', f'### 「미확인」 칸 채움 ({len(res["fills"])}건)']
         L += [f'- No.{no} {FILL_LABEL.get(col, col)} → {val}' for no, col, val in res['fills']]
+    if res.get('verified'):
+        L += ['', f'### 청약홈 공고로 확인 완료 기록 ({len(res["verified"])}곳)',
+              '공고의 공급위치(동·번지)가 자동 추가 현장의 대지위치와 같아 data/review.json 「verify」에 자동으로 적었습니다.']
+        L += [f"- No.{v['no']} {v['name']} — {v['by']}" for v in res['verified']]
     if res.get('seumter_months') or res.get('gaps'):
         L += ['', f'### 세움터 공동주택 착공 대비 빠진 현장 의심 ({", ".join(res.get("seumter_months") or [])}, 차이 {GAP_MIN:,}㎡ 이상) — {len(res["gaps"])}건']
         L += [f"- {g['province']} {g['city']} {g['month']}: 세움터 {g['seumter']:,}㎡ / 목록 {g['listed']:,}㎡ → 차이 {g['gap']:,}㎡"
@@ -513,7 +576,7 @@ def main():
     if a.json:
         Path(a.json).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding='utf-8')
     print(text.split('\n')[0] + f' — 추가 {len(res["added"])}곳, 채움 {len(res.get("fills", []))}건, 누락 의심 {len(res.get("gaps", []))}건')
-    sys.exit(10 if res["added"] or res.get("fills") or res.get("gaps") or res.get("maybe") else 0)
+    sys.exit(10 if res["added"] or res.get("fills") or res.get("gaps") or res.get("maybe") or res.get("verified") else 0)
 
 
 def _rec_id(f):

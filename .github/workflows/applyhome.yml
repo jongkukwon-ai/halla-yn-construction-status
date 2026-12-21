@@ -3,6 +3,7 @@ name: 착공현장 자동 추가 (청약홈 분양공고)
 # 2026-12-14~: 알림만 하던 누락 점검을 「착공현장 자동 추가」 3순위(청약홈)로 바꿈 — construction/tools/site_sync.py
 #   목록에 없는 공급 100세대 이상·입주 전 단지는 목록에 바로 추가, 짝 있는 현장은 「미확인」 건설사·분양여부만 채움.
 #   (1순위 건축HUB·2순위 세움터는 startdates.yml 에서 매월 새 자료가 나올 때 실행)
+# 2026-12-21~: 자동 추가 현장의 「확인 완료」도 여기서 자동 기록 — 공고 공급위치(동·번지)가 현장 대지위치와 맞으면 data/review.json verify
 
 on:
   schedule:
@@ -53,7 +54,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add construction/index.html data/site_sync.json
+          git add construction/index.html data/site_sync.json data/review.json
           git commit -m "착공현장 자동 추가(청약홈) $(TZ=Asia/Seoul date '+%F')"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0

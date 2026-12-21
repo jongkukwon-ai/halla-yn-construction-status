@@ -142,7 +142,9 @@ def site_rows():
 
 
 def compare(notices, rows, alias):
-    site = [(r, _norm(r[1]), _norm(' '.join(str(x) for x in (r[1], r[3], r[4], r[12])))) for r in rows]
+    # 전체 문자열에는 현장명 괄호 안(분양명, 예: 「초량3구역 재개발 (호반써밋 초량)」)도 넣음 — 2026-12-21 중복 추가 방지
+    site = [(r, _norm(r[1]), _norm(' '.join(str(x) for x in (r[1], re.sub(r'[()\[\]]', ' ', str(r[1])), r[3], r[4], r[12]))))
+            for r in rows]
     nos = {r[0] for r in rows}
     groups = defaultdict(list)                                  # 같은 단지의 본공고·취소분·무순위 묶음
     for a in notices:

@@ -317,6 +317,56 @@ class Applyhome(unittest.TestCase):
         self.assertIn((7, 1, '해운대 테스트 (자동·건축HUB)'), fills)
         self.assertIn((7, 4, '가나건설(주)'), fills)
 
+    HUB_NOTE = '[자동 추가 2026-11-20 · 건축HUB 주택인허가] 대지위치 부산광역시 해운대구 중동 500번지, 사업승인 2024-01-01'
+
+    def test_verify_auto_row_by_address(self):
+        """2026-12-21 사용자 결정: 자동 추가 현장은 청약홈 공고의 공급위치(동·번지)가 맞으면 자동으로 「확인 완료」"""
+        hub = row(7, name='중동 공동주택 (자동·건축HUB)', builder='미확인', note=self.HUB_NOTE)
+        v = site_sync.applyhome_verify([item()], [hub], {}, '2026-12-14')
+        self.assertEqual(list(v), ['A7'])
+        self.assertTrue(v['A7'].startswith('청약홈 2026-12-14 · 해운대 테스트'))
+        self.assertIn('중동 500번지', v['A7'])
+
+    def test_verify_needs_same_address(self):
+        hub = row(7, name='중동 공동주택 (자동·건축HUB)', note=self.HUB_NOTE)
+        self.assertEqual(site_sync.applyhome_verify([item(addr='부산광역시 해운대구 중동 501번지 일원')], [hub], {}, '2026-12-14'), {})
+        self.assertEqual(site_sync.applyhome_verify([item(area='울산')], [hub], {}, '2026-12-14'), {})
+
+    def test_verify_skips_done_and_manual_rows(self):
+        hub = row(7, name='중동 공동주택 (자동·건축HUB)', note=self.HUB_NOTE)
+        self.assertEqual(site_sync.applyhome_verify([item()], [hub], {'A7': '호갱노노 2026-12-01'}, '2026-12-14'), {})
+        manual = row(8, note='해운대구 중동 500번지 일원')
+        self.assertEqual(site_sync.applyhome_verify([item()], [manual], {}, '2026-12-14'), {})
+        self.assertEqual(site_sync.applyhome_verify([item(note='제외')], [hub], {}, '2026-12-14'), {})
+
+    def test_block_address_matches_existing_row(self):
+        """2026-12-21 미리보기에서 발견: 공급위치가 블록뿐인 공고(「…S-4BL」)가 같은 블록의 기존 현장과 짝을 못 지어 중복 추가될 뻔함"""
+        hub = row(260, name='사천선인 공공주택지구 S-4BL 공동주택 신축공사 (자동·건축HUB)', builder='미확인', sgg='사천시',
+                  note='[자동 추가 2026-12-14 · 건축HUB 주택인허가] 대지위치 경상남도 사천시 사천읍 선인리 블록, 사업승인 2026-09-09')
+        hub[2] = '경남'
+        it = item(area='경남', name='사천선인지구 S4블록', addr='경상남도 사천시 사천선인 공공주택지구 S-4BL', builder='')
+        new, _ = site_sync.applyhome_plan([it], [hub], '2026-12-21')
+        self.assertEqual(new, [])
+        self.assertEqual(list(site_sync.applyhome_verify([it], [hub], {}, '2026-12-21')), ['A260'])
+
+    def test_block_number_must_match(self):
+        hub = row(246, name='B-10BL 공동주택 및 부대복리시설 (자동·건축HUB)', sgg='예천군', note='[자동 추가 2026-12-14 · 건축HUB 주택인허가] 대지위치 경상북도 예천군 호명읍 블록')
+        hub[2] = '경북'
+        other = item(area='경북', name='도청 신도시 B-1BL', addr='경상북도 예천군 호명읍 경북도청신도시 B-1BL')
+        new, _ = site_sync.applyhome_plan([other], [hub], '2026-12-21')
+        self.assertEqual(len(new), 1)
+        same = item(area='경북', name='경북도청 푸르지오 퍼스티온', addr='경상북도 예천군 호명읍 경북도청신도시 2단계 B-10BL')
+        new, _ = site_sync.applyhome_plan([same], [hub], '2026-12-21')
+        self.assertEqual(new, [])
+
+    def test_compare_matches_name_in_parentheses(self):
+        """2026-12-21 미리보기에서 발견: 「초량3구역 재개발 (호반써밋 초량)」처럼 괄호 안 분양명이 있는 현장을 못 찾아 중복 추가될 뻔함"""
+        import applyhome_check as ah
+        n = dict(pbno='1', hmno='1', name='호반써밋 초량', area='부산', kind='', builder='호반건설', notice='2026-11-13',
+                 addr='부산광역시 동구 초량3동 659번지 일원', units=236, movein='2029.08', union=False)
+        r = row(21, name='초량3구역 재개발 (호반써밋 초량)', note='초량동 659 일원', sgg='동구')
+        self.assertEqual(ah.compare([n], [r], {})[0]['site_no'], 21)
+
     def test_apply_fills(self):
         html = page(raw_line(3, '중동 공동주택 (자동·건축HUB)', '부산', '해운대구', 300, 40000, '비고', builder='미확인'))
         out = site_sync.apply_fills(html, [(3, 1, '해운대 테스트 (자동·건축HUB)'), (3, 4, '가나건설')])
@@ -340,11 +390,12 @@ class Steps(unittest.TestCase):
                 hrec('부산광역시 해운대구 중동 777번지', '중동 공동주택', '26350', 450, 60000, '20240101', '20260601', '20260610', '20300101', '20260401')]
         with zipfile.ZipFile(self.zip, 'w') as z:
             z.writestr('h.txt', '\n'.join('|'.join(f) for f in recs) + '\n')
-        self.saved = (site_sync.PAGE, site_sync.KEYS, site_sync.RESULT)
-        site_sync.PAGE, site_sync.KEYS, site_sync.RESULT = self.page, self.keys, self.result
+        self.review = self.tmp / 'review.json'
+        self.saved = (site_sync.PAGE, site_sync.KEYS, site_sync.RESULT, site_sync.REVIEW)
+        site_sync.PAGE, site_sync.KEYS, site_sync.RESULT, site_sync.REVIEW = self.page, self.keys, self.result, self.review
 
     def tearDown(self):
-        site_sync.PAGE, site_sync.KEYS, site_sync.RESULT = self.saved
+        site_sync.PAGE, site_sync.KEYS, site_sync.RESULT, site_sync.REVIEW = self.saved
 
     def test_dry_run_writes_nothing(self):
         before = self.page.read_text(encoding='utf-8')
@@ -402,6 +453,51 @@ class Steps(unittest.TestCase):
         self.assertEqual(len(res['added']), 1)
         self.assertEqual(json.loads(self.result.read_text(encoding='utf-8'))['applyhome']['added'][0]['no'], 2)
 
+    def run_applyhome(self, notices, dry=False):
+        import applyhome_check as ah
+        saved = (ah.fetch, ah.SITE)
+        ah.fetch = lambda: (notices, '202112', '202612')
+        ah.SITE = self.page
+        try:
+            return site_sync.applyhome_step(dry=dry, today='2026-12-14', min_rows=1)
+        finally:
+            ah.fetch, ah.SITE = saved
+
+    def notice(self, **kw):
+        n = dict(pbno='1', hmno='1', name='센텀 테스트', area='부산', kind='', builder='가나건설', notice='2026-11-20',
+                 addr='부산광역시 해운대구 재송동 10번지', units=200, movein='2029.01', union=False)
+        n.update(kw)
+        return n
+
+    def test_applyhome_step_verifies_hub_row(self):
+        self.page.write_text(page(raw_line(1, '해운대 테스트', '부산', '해운대구', 300, 40000, '해운대구 우동 100번지 일원'),
+                                  raw_line(2, '중동 공동주택 (자동·건축HUB)', '부산', '해운대구', 450, None,
+                                           Applyhome.HUB_NOTE, builder='미확인')), encoding='utf-8')
+        self.review.write_text(json.dumps({'dup': {}, 'ack': {}, 'verify': {'A9': '호갱노노 2026-12-01'}}), encoding='utf-8')
+        res = self.run_applyhome([self.notice(name='해운대 센텀뷰', addr='부산광역시 해운대구 중동 500번지 일원')])
+        vf = json.loads(self.review.read_text(encoding='utf-8'))['verify']
+        self.assertEqual(sorted(vf), ['A2', 'A9'])
+        self.assertTrue(vf['A2'].startswith('청약홈 2026-12-14 · 해운대 센텀뷰'))
+        self.assertEqual([v['no'] for v in res['verified']], [2])
+        self.assertEqual(rows_of(self.page.read_text(encoding='utf-8'))[2].group(6), '가나건설')   # 시공사 「미확인」도 채움
+        self.assertIn('청약홈 공고로 확인', site_sync.report_md(res, '청약홈'))
+
+    def test_applyhome_step_verifies_new_row(self):
+        """청약홈 공고로 새로 넣은 현장은 그 공고가 근거이므로 바로 확인 완료"""
+        res = self.run_applyhome([self.notice()])
+        vf = json.loads(self.review.read_text(encoding='utf-8'))['verify']
+        self.assertEqual(list(vf), ['A2'])
+        self.assertIn('센텀 테스트', vf['A2'])
+        self.assertEqual([v['no'] for v in res['verified']], [2])
+
+    def test_applyhome_dry_run_keeps_review(self):
+        self.page.write_text(page(raw_line(1, '해운대 테스트', '부산', '해운대구', 300, 40000, '해운대구 우동 100번지 일원'),
+                                  raw_line(2, '중동 공동주택 (자동·건축HUB)', '부산', '해운대구', 450, None, Applyhome.HUB_NOTE)),
+                             encoding='utf-8')
+        res = self.run_applyhome([self.notice(addr='부산광역시 해운대구 중동 500번지')], dry=True)
+        self.assertFalse(self.review.exists())
+        self.assertEqual([v['no'] for v in res['verified']], [2])
+
     def test_report_md(self):
         md = site_sync.report_md({'run': '2026-12-14', 'added': [{'no': 2, 'name': 'X (자동·건축HUB)', 'province': '부산', 'city': '해운대구',
                                                                  'units': 450, 'start': '2026.06'}],
@@ -410,6 +506,7 @@ class Steps(unittest.TestCase):
         self.assertIn('No.2', md)
         self.assertIn('20,000', md)
         self.assertIn('호갱노노', md)
+        self.assertNotIn('네이버', md)          # 2026-12-21 사용자 결정: 네이버부동산은 접근 불가 → 검증 출처에서 삭제
 
 
 if __name__ == '__main__':
