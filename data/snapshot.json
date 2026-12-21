@@ -1133,7 +1133,7 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "에쓰와이이앤씨"
   ],
   "construction_start_date": {
    "text": "2026 하반기",
@@ -1612,7 +1612,7 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "서한"
   ],
   "construction_start_date": {
    "text": "2026.11",
@@ -3745,7 +3745,7 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "LH"
+   "진흥기업"
   ],
   "construction_start_date": {
    "text": "2025.03",
@@ -3820,7 +3820,7 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "흥한주택종합건설주식회사"
   ],
   "construction_start_date": {
    "text": "2024.06",
@@ -4918,11 +4918,9 @@
   "province": "경남",
   "city": "진주시",
   "district": null,
-  "developer": [
-   "대경종합건설"
-  ],
+  "developer": null,
   "contractor": [
-   "미확인"
+   "케이알산업"
   ],
   "construction_start_date": {
    "text": "2026.12",
@@ -5941,13 +5939,13 @@
   "project_status": "착공임박"
  },
  "YN-APT-0239": {
-  "project_name": "형곡3주공 주택재건축 정비사업 (자동·건축HUB)",
+  "project_name": "형곡 센트럴 아테라 (자동·건축HUB)",
   "province": "경북",
   "city": "구미시",
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "금호건설 주식회사"
   ],
   "construction_start_date": {
    "text": "2026.02",
@@ -6116,13 +6114,13 @@
   "project_status": "착공임박"
  },
  "YN-APT-0246": {
-  "project_name": "B-10BL 공동주택 및 부대복리시설 (자동·건축HUB)",
+  "project_name": "경북도청 푸르지오 퍼스티온 (자동·건축HUB)",
   "province": "경북",
   "city": "예천군",
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "대우건설"
   ],
   "construction_start_date": {
    "text": "2026.11",
@@ -6466,13 +6464,13 @@
   "project_status": "착공임박"
  },
  "YN-APT-0260": {
-  "project_name": "사천선인 공공주택지구 S-4BL 공동주택 신축공사 (자동·건축HUB)",
+  "project_name": "사천선인지구 S4블록 (자동·건축HUB)",
   "province": "경남",
   "city": "사천시",
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "한림건설"
   ],
   "construction_start_date": {
    "text": "2026.11",
@@ -6641,13 +6639,13 @@
   "project_status": "착공임박"
  },
  "YN-APT-0270": {
-  "project_name": "영주시 가흥동 공동주택 (자동·건축HUB)",
+  "project_name": "트리븐 가흥 (자동·건축HUB)",
   "province": "경북",
   "city": "영주시",
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "두산에너빌리티"
   ],
   "construction_start_date": {
    "text": "2026.12",
@@ -8467,6 +8465,31 @@
    "area_m2": null
   },
   "project_status": "착공임박"
+ },
+ "YN-APT-0344": {
+  "project_name": "대신 해모로 클래시움 (자동·청약홈)",
+  "province": "부산",
+  "city": "서구",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "에이치제이중공업 건설부문"
+  ],
+  "construction_start_date": {
+   "text": "미확인",
+   "ym": null,
+   "precision": null
+  },
+  "expected_completion_date": {
+   "text": "2029.03",
+   "ym": "2029-03",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 258,
+   "area_m2": null
+  },
+  "project_status": "공사중"
  },
  "YN-SOC-0001": {
   "project_name": "대저대교",
