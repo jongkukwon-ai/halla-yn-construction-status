@@ -20,7 +20,7 @@ FILES = ['index.html', 'manifest.json', 'sw.js', 'news-data.js', 'news/index.htm
          '.github/workflows/news.yml', '.github/workflows/trend.yml', '.github/workflows/applyhome.yml',
          '.github/workflows/weather.yml', '.github/workflows/startdates.yml', '.github/workflows/quality.yml',
          'weather/index.html', 'weather/tools/build_regions.py',
-         'assets/brand.css', 'assets/halla_ci.png', 'assets/halla_logo.png', 'assets/icon-192.png',
+         'assets/brand.css', 'assets/ios.css', 'assets/halla_ci.png', 'assets/halla_logo.png', 'assets/icon-192.png',
          'assets/icon-512.png', 'assets/app-icon.ico']
 # 폴더째 복사(git에 올라간 파일 전부): 품질 점검 엔진, 전국 날씨 자료(공공 기상 자료 — 지사와 무관하게 같음)
 DIRS = ['quality', 'weather/data']

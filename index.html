@@ -7,7 +7,8 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="영남지사">
-  <meta name="theme-color" content="#1C1F22">
+  <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="./manifest.json">
   <link rel="apple-touch-icon" href="./assets/icon-192.png">
   <link rel="icon" href="./assets/icon-192.png">
@@ -84,9 +85,11 @@
     #wx-home{min-width:0;position:relative}
     /* 메뉴: 한 줄로 1 착공현황·2 뉴스·3 날씨 조회·4 통계·5 리포트(·리뷰) — 카드 크기 같게, 설명은 한 줄(가장 긴 설명에 너비를 맞춤) */
     .menu{display:grid;grid-template-columns:max-content;gap:14px}
-    .menu .nav-card{height:clamp(80px,10.5vh,104px);min-height:0;padding:14px 16px;display:grid;grid-template-columns:auto 1fr;
-      column-gap:13px;align-content:center;align-items:center}
-    .menu .nav-card-icon{grid-row:1/3;width:42px;height:42px;font-size:20px}
+    .menu .nav-card{height:clamp(80px,10.5vh,104px);min-height:0;padding:14px 16px;display:grid;grid-template-columns:auto 1fr auto;
+      column-gap:13px;align-content:center;align-items:center;background:var(--bg2);border:0;border-radius:16px;box-shadow:var(--shadow)}
+    .menu .nav-card:hover{background:var(--bg2);border:0;transform:translateY(-1px);box-shadow:var(--shadow),0 0 0 2px var(--accent-bg)}
+    .menu .nav-card::after{content:"›";grid-column:3;grid-row:1/3;font-size:22px;line-height:1;color:var(--text3);font-weight:400}   /* iOS 목록 화살표 */
+    .menu .nav-card-icon{grid-row:1/3;width:42px;height:42px;font-size:20px;border:0;border-radius:11px;background:var(--fill);filter:none}
     .menu .nav-card-title{margin-top:0;font-size:clamp(14.5px,1.05vw,15.5px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .menu .nav-card-desc{margin-top:3px;font-size:12.5px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     #review-card .nav-card-desc{width:0;min-width:100%}   /* 리뷰작성 설명(긴 글)은 너비 계산에서 빼고 넘치면 … */
@@ -95,25 +98,34 @@
 
     /* 날씨 지도: 통계청 시도 경계 지도 위 영업소 자리(점) 옆에 날씨 카드 — 카드를 누르면 10일 예보 */
     .wxmap{position:relative;width:min(100%,calc(95vh * 980 / 1330));aspect-ratio:980/1330;margin:0 auto;
-      background:radial-gradient(ellipse at 60% 55%,rgba(46,143,102,0.07),transparent 65%)}
+      background:none}
     .wxmap>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-    .wxmap .sd{fill:#262B30;stroke:#4A535B;stroke-width:1.6;stroke-linejoin:round}
-    .wxmap .sd.metro{fill:#2C3237}
-    .wxmap .sd-l{fill:#5E676F;font-size:30px;font-weight:600;letter-spacing:.08em;text-anchor:middle}
+    .wxmap{--land:#FFFFFF;--land2:#F7F7FA;--land-line:#C7C7CC;--land-label:#AEAEB2}
+    @media (prefers-color-scheme: dark){.wxmap{--land:#1C1C1E;--land2:#232326;--land-line:#3A3A3C;--land-label:#636366}}
+    .wxmap .sd{fill:var(--land);stroke:var(--land-line);stroke-width:1.6;stroke-linejoin:round;filter:drop-shadow(0 6px 18px rgba(0,0,0,.06))}
+    .wxmap .sd.metro{fill:var(--land2)}
+    .wxmap .sd-l{fill:var(--land-label);font-size:30px;font-weight:600;letter-spacing:.08em;text-anchor:middle}
     .wxmap .sd-l.metro{font-size:24px;letter-spacing:0}
     .wxmap .dot{fill:var(--accent);stroke:var(--bg);stroke-width:4}
-    .wxc{position:absolute;width:180px;transform:translate(-50%,-50%) scale(var(--s,1));padding:8px 8px 7px;border-radius:10px;cursor:pointer;
-      background:rgba(33,37,41,0.94);border:1px solid var(--border);box-shadow:var(--shadow);text-align:left;font-family:var(--font);color:var(--text)}
-    .wxc:hover,.wxc.on{border-color:rgba(46,143,102,0.8)}
+    .wxc{position:absolute;width:180px;transform:translate(-50%,-50%) scale(var(--s,1));padding:8px 8px 7px;border-radius:14px;cursor:pointer;
+      background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);
+      border:.5px solid var(--border);box-shadow:0 4px 18px rgba(0,0,0,.10);text-align:left;font-family:var(--font);color:var(--text)}
+    .wxc:hover,.wxc.on{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-bg),0 4px 18px rgba(0,0,0,.10)}
+    .wx-p{color:var(--rain)!important}
+    .wx-p.dry{color:var(--text3)!important}
+    .wx{background:var(--bg2);border-color:var(--border)}
+    .top-actions .user-chip{color:var(--text2)}
+    .top-link{border-color:transparent!important;background:var(--fill);color:var(--text)!important;border-radius:999px!important}
+    #install-btn{border-radius:999px;border:0}
     .wxc-h{display:flex;align-items:baseline;justify-content:space-between;gap:6px;padding:0 2px 5px;margin-bottom:5px;border-bottom:1px solid var(--border)}
     .wxc-h b{font-size:13.5px;font-weight:650;white-space:nowrap}
     .wxc-h span{font-size:11px;color:var(--text3);white-space:nowrap}
     .wxc .wx{background:none;border:0;padding:0;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px}
     .wx-10{grid-template-columns:repeat(10,minmax(0,1fr))!important;padding:10px 6px!important}
-    .wxd{padding:12px 14px 10px;border-radius:12px;background:var(--bg2);border:1px solid var(--border)}
+    .wxd{padding:12px 14px 10px;border-radius:16px;background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border:.5px solid var(--border)}
     .wxd[hidden]{display:none}
     .wxd-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;font-size:14px;font-weight:650}
-    .wxd-h button{background:none;border:1px solid var(--border);color:var(--text2);border-radius:6px;padding:2px 9px;font-size:12px;cursor:pointer;font-family:var(--font)}
+    .wxd-h button{background:var(--fill);border:0;color:var(--accent);font-weight:600;border-radius:999px;padding:2px 9px;font-size:12px;cursor:pointer;font-family:var(--font)}
     .home .weather-note{margin-top:2px;text-align:center}
 
     @media(max-width:1100px){

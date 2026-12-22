@@ -121,6 +121,7 @@
     .day { padding:8px 2px; } .day-i { font-size:22px; }
   }
 </style>
+<link rel="stylesheet" href="../assets/ios.css">   <!-- iOS 느낌 공통 다듬기(색·모양만, 기기 밝기 설정 따름) -->
 </head>
 <body>
 <header class="site-header">
@@ -342,14 +343,14 @@ async function renderHourly() {
   rows.forEach((r, i) => { if (r[1] != null) path += `${path ? 'L' : 'M'}${x(i)},${y(r[1]).toFixed(1)}`; });
   let svg = '';
   for (let v = Math.ceil(lo / 5) * 5; v <= hi; v += 5)
-    svg += svgEl('line', { x1: 0, x2: W, y1: y(v).toFixed(1), y2: y(v).toFixed(1), stroke: v === 0 ? '#9AA9BF' : '#EEF2F7', 'stroke-width': v === 0 ? 1.2 : 1, 'stroke-dasharray': v === 0 ? '4 3' : '' });
-  rows.forEach((r, i) => { if (i && r[0].slice(0, 8) !== rows[i - 1][0].slice(0, 8)) svg += svgEl('line', { x1: i * COLW, x2: i * COLW, y1: 0, y2: CH, stroke: '#B8C4D6', 'stroke-width': 2 }); });
+    svg += svgEl('line', { x1: 0, x2: W, y1: y(v).toFixed(1), y2: y(v).toFixed(1), stroke: v === 0 ? 'var(--ink-faint)' : 'var(--grid)', 'stroke-width': v === 0 ? 1.2 : 1, 'stroke-dasharray': v === 0 ? '4 3' : '' });
+  rows.forEach((r, i) => { if (i && r[0].slice(0, 8) !== rows[i - 1][0].slice(0, 8)) svg += svgEl('line', { x1: i * COLW, x2: i * COLW, y1: 0, y2: CH, stroke: 'var(--border-strong)', 'stroke-width': 2 }); });
   svg += svgEl('path', { d: path, fill: 'none', stroke: 'var(--s-max)', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' });
   labelIdx.forEach(i => { const v = rows[i][1];
-    svg += svgEl('circle', { cx: x(i), cy: y(v).toFixed(1), r: 3.5, fill: 'var(--s-max)', stroke: '#fff', 'stroke-width': 2 });
-    svg += svgEl('text', { x: x(i), y: (y(v) - 9).toFixed(1), 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: '#0F1B2D' }, fmt(v, '°')); });
-  svg += svgEl('line', { id: 'h-cross', x1: 0, x2: 0, y1: 0, y2: CH, stroke: '#4A5568', 'stroke-width': 1, opacity: 0 });
-  svg += svgEl('circle', { id: 'h-dot', cx: 0, cy: 0, r: 5, fill: 'var(--s-max)', stroke: '#fff', 'stroke-width': 2, opacity: 0 });
+    svg += svgEl('circle', { cx: x(i), cy: y(v).toFixed(1), r: 3.5, fill: 'var(--s-max)', stroke: 'var(--card)', 'stroke-width': 2 });
+    svg += svgEl('text', { x: x(i), y: (y(v) - 9).toFixed(1), 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: 'var(--ink)' }, fmt(v, '°')); });
+  svg += svgEl('line', { id: 'h-cross', x1: 0, x2: 0, y1: 0, y2: CH, stroke: 'var(--ink-muted)', 'stroke-width': 1, opacity: 0 });
+  svg += svgEl('circle', { id: 'h-dot', cx: 0, cy: 0, r: 5, fill: 'var(--s-max)', stroke: 'var(--card)', 'stroke-width': 2, opacity: 0 });
   svg += svgEl('rect', { id: 'h-hit', x: 0, y: 0, width: W, height: CH, fill: 'transparent' });
 
   const cols = rows.map((r, i) => {
@@ -538,22 +539,22 @@ async function renderMonth(o, box) {
   const all = [...mx, ...mn]; const lo = Math.floor(Math.min(...all) / 5) * 5 - (Math.min(...all) % 5 === 0 ? 5 : 0), hi = Math.ceil(Math.max(...all) / 5) * 5 + (Math.max(...all) % 5 === 0 ? 5 : 0);
   const y = v => T + (hi - v) / (hi - lo || 1) * (H1 - T - B);
   let g = '';
-  for (let v = lo; v <= hi; v += 5) g += svgEl('line', { x1: L, x2: Wv - RM, y1: y(v), y2: y(v), stroke: v === 0 ? '#9AA9BF' : '#EEF2F7', 'stroke-dasharray': v === 0 ? '4 3' : '' })
-    + svgEl('text', { x: L - 6, y: y(v) + 4, 'text-anchor': 'end', 'font-size': 11, fill: '#8898AA' }, v + '°');
-  days.forEach(d => { if (d.i === 1 || d.i % 5 === 0) g += svgEl('text', { x: cx(d.i), y: H1 - 6, 'text-anchor': 'middle', 'font-size': 11, fill: '#8898AA' }, d.i + '일'); });
+  for (let v = lo; v <= hi; v += 5) g += svgEl('line', { x1: L, x2: Wv - RM, y1: y(v), y2: y(v), stroke: v === 0 ? 'var(--ink-faint)' : 'var(--grid)', 'stroke-dasharray': v === 0 ? '4 3' : '' })
+    + svgEl('text', { x: L - 6, y: y(v) + 4, 'text-anchor': 'end', 'font-size': 11, fill: 'var(--ink-faint)' }, v + '°');
+  days.forEach(d => { if (d.i === 1 || d.i % 5 === 0) g += svgEl('text', { x: cx(d.i), y: H1 - 6, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--ink-faint)' }, d.i + '일'); });
   const line = (k, col) => { let p = '', pen = false; days.forEach(d => { const v = d.s && d.s[k]; if (v == null) { pen = false; return; } p += `${pen ? 'L' : 'M'}${cx(d.i).toFixed(1)},${y(v).toFixed(1)}`; pen = true; });
     return svgEl('path', { d: p, fill: 'none', stroke: col, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }); };
   g += line('max', 'var(--s-max)') + line('min', 'var(--s-min)');
   const lastD = [...have].reverse()[0];       // 마지막 날에 이름표(직접 표시)
-  if (lastD.s.max != null) g += svgEl('text', { x: Math.min(cx(lastD.i) + 6, Wv - RM - 24), y: y(lastD.s.max) - 6, 'font-size': 11, fill: '#4A5568' }, '최고');
-  if (lastD.s.min != null) g += svgEl('text', { x: Math.min(cx(lastD.i) + 6, Wv - RM - 24), y: y(lastD.s.min) + 14, 'font-size': 11, fill: '#4A5568' }, '최저');
-  g += svgEl('line', { id: 'm-cross', x1: 0, x2: 0, y1: T, y2: H1 - B, stroke: '#4A5568', opacity: 0 });
+  if (lastD.s.max != null) g += svgEl('text', { x: Math.min(cx(lastD.i) + 6, Wv - RM - 24), y: y(lastD.s.max) - 6, 'font-size': 11, fill: 'var(--ink-muted)' }, '최고');
+  if (lastD.s.min != null) g += svgEl('text', { x: Math.min(cx(lastD.i) + 6, Wv - RM - 24), y: y(lastD.s.min) + 14, 'font-size': 11, fill: 'var(--ink-muted)' }, '최저');
+  g += svgEl('line', { id: 'm-cross', x1: 0, x2: 0, y1: T, y2: H1 - B, stroke: 'var(--ink-muted)', opacity: 0 });
   g += svgEl('rect', { id: 'm-hit', x: L, y: 0, width: Wv - L - RM, height: H1, fill: 'transparent' });
   const rmax = Math.max(10, ...rn), yr = v => 16 + (1 - v / rmax) * (H2 - 32);   // 위 16px: 막대 위 숫자 자리
-  let g2 = svgEl('line', { x1: L, x2: Wv - RM, y1: yr(0), y2: yr(0), stroke: '#DDE3EC' }) + svgEl('text', { x: L - 6, y: yr(rmax) + 8, 'text-anchor': 'end', 'font-size': 11, fill: '#8898AA' }, Math.round(rmax) + 'mm');
+  let g2 = svgEl('line', { x1: L, x2: Wv - RM, y1: yr(0), y2: yr(0), stroke: 'var(--border)' }) + svgEl('text', { x: L - 6, y: yr(rmax) + 8, 'text-anchor': 'end', 'font-size': 11, fill: 'var(--ink-faint)' }, Math.round(rmax) + 'mm');
   days.forEach(d => { const v = d.s && d.s.rain; if (!v) return; const bw = Math.max(3, cw - 4);
     g2 += svgEl('rect', { x: (cx(d.i) - bw / 2).toFixed(1), y: yr(v).toFixed(1), width: bw.toFixed(1), height: Math.max(1, yr(0) - yr(v)).toFixed(1), rx: Math.min(3, bw / 2), fill: 'var(--s-rain)' });
-    if (v >= 5) g2 += svgEl('text', { x: cx(d.i), y: yr(v) - 3, 'text-anchor': 'middle', 'font-size': 10, fill: '#4A5568' }, Math.round(v)); });
+    if (v >= 5) g2 += svgEl('text', { x: cx(d.i), y: yr(v) - 3, 'text-anchor': 'middle', 'font-size': 10, fill: 'var(--ink-muted)' }, Math.round(v)); });
   const rowsHtml = days.map(d => { const s = d.s, st = d.est ? '<span class="src">*</span>' : '', dt = new Date(yy, mm - 1, d.i);
     if (!s) return `<tr><td>${mm}/${d.i}(${DOW[dt.getDay()]})</td><td colspan="7" style="text-align:left;color:#8898AA">자료 없음</td></tr>`;
     return `<tr class="click" data-date="${d.date}"><td>${mm}/${d.i}(${DOW[dt.getDay()]})${st}${tags(s)}</td><td>${fmt(s.max, '°')}</td><td>${fmt(s.min, '°')}</td><td>${fmt(s.avg, '°')}</td>
@@ -619,27 +620,27 @@ async function renderRange(o, box) {   // 월 단위 기간 조회(공식 일자
   const lo = Math.floor(Math.min(...all) / 5) * 5 - 5, hi = Math.ceil(Math.max(...all) / 5) * 5 + 5;
   const y = v => T + (hi - v) / (hi - lo || 1) * (H1 - T - B);
   let g = '';
-  for (let v = lo; v <= hi; v += 5) g += svgEl('line', { x1: L, x2: Wv - RM, y1: y(v), y2: y(v), stroke: v === 0 ? '#9AA9BF' : '#EEF2F7', 'stroke-dasharray': v === 0 ? '4 3' : '' })
-    + svgEl('text', { x: L - 6, y: y(v) + 4, 'text-anchor': 'end', 'font-size': 11, fill: '#8898AA' }, v + '°');
+  for (let v = lo; v <= hi; v += 5) g += svgEl('line', { x1: L, x2: Wv - RM, y1: y(v), y2: y(v), stroke: v === 0 ? 'var(--ink-faint)' : 'var(--grid)', 'stroke-dasharray': v === 0 ? '4 3' : '' })
+    + svgEl('text', { x: L - 6, y: y(v) + 4, 'text-anchor': 'end', 'font-size': 11, fill: 'var(--ink-faint)' }, v + '°');
   const every = Math.max(1, Math.ceil(n / 12));
-  months.forEach((m, i) => { if (i % every === 0 || m.mm === 1) g += svgEl('text', { x: cx(i), y: H1 - 6, 'text-anchor': 'middle', 'font-size': 11, fill: m.mm === 1 ? '#4A5568' : '#8898AA' }, m.mm === 1 || i === 0 ? label(m) : m.mm + '월'); });
+  months.forEach((m, i) => { if (i % every === 0 || m.mm === 1) g += svgEl('text', { x: cx(i), y: H1 - 6, 'text-anchor': 'middle', 'font-size': 11, fill: m.mm === 1 ? 'var(--ink-muted)' : 'var(--ink-faint)' }, m.mm === 1 || i === 0 ? label(m) : m.mm + '월'); });
   const line = (k, col) => { let p = '', pen = false; months.forEach((m, i) => { const v = m[k]; if (v == null) { pen = false; return; } p += `${pen ? 'L' : 'M'}${cx(i).toFixed(1)},${y(v).toFixed(1)}`; pen = true; });
     return svgEl('path', { d: p, fill: 'none', stroke: col, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }); };
   g += line('avgMax', 'var(--s-max)') + line('avgMin', 'var(--s-min)');
   if (n <= 36) months.forEach((m, i) => { if (m.avgMax == null) return;
-    g += svgEl('circle', { cx: cx(i).toFixed(1), cy: y(m.avgMax).toFixed(1), r: 3, fill: 'var(--s-max)', stroke: '#fff', 'stroke-width': 1.5 })
-       + svgEl('circle', { cx: cx(i).toFixed(1), cy: y(m.avgMin).toFixed(1), r: 3, fill: 'var(--s-min)', stroke: '#fff', 'stroke-width': 1.5 }); });
+    g += svgEl('circle', { cx: cx(i).toFixed(1), cy: y(m.avgMax).toFixed(1), r: 3, fill: 'var(--s-max)', stroke: 'var(--card)', 'stroke-width': 1.5 })
+       + svgEl('circle', { cx: cx(i).toFixed(1), cy: y(m.avgMin).toFixed(1), r: 3, fill: 'var(--s-min)', stroke: 'var(--card)', 'stroke-width': 1.5 }); });
   const li = months.map((m, i) => [m, i]).filter(([m]) => m.n).pop()[1];
-  g += svgEl('text', { x: cx(li) - 6, y: y(months[li].avgMax) - 8, 'text-anchor': 'end', 'font-size': 11, fill: '#4A5568' }, '평균 최고')
-     + svgEl('text', { x: cx(li) - 6, y: y(months[li].avgMin) + 16, 'text-anchor': 'end', 'font-size': 11, fill: '#4A5568' }, '평균 최저');
-  g += svgEl('line', { id: 'r-cross', x1: 0, x2: 0, y1: T, y2: H1 - B, stroke: '#4A5568', opacity: 0 });
+  g += svgEl('text', { x: cx(li) - 6, y: y(months[li].avgMax) - 8, 'text-anchor': 'end', 'font-size': 11, fill: 'var(--ink-muted)' }, '평균 최고')
+     + svgEl('text', { x: cx(li) - 6, y: y(months[li].avgMin) + 16, 'text-anchor': 'end', 'font-size': 11, fill: 'var(--ink-muted)' }, '평균 최저');
+  g += svgEl('line', { id: 'r-cross', x1: 0, x2: 0, y1: T, y2: H1 - B, stroke: 'var(--ink-muted)', opacity: 0 });
   g += svgEl('rect', { id: 'r-hit', x: L, y: 0, width: Wv - L - RM, height: H1, fill: 'transparent' });
   const rmax = Math.max(50, ...have.map(m => m.rain || 0)), yr = v => 16 + (1 - v / rmax) * (H2 - 32);
-  let g2 = svgEl('line', { x1: L, x2: Wv - RM, y1: yr(0), y2: yr(0), stroke: '#DDE3EC' }) + svgEl('text', { x: L - 6, y: yr(rmax) + 8, 'text-anchor': 'end', 'font-size': 11, fill: '#8898AA' }, Math.round(rmax) + 'mm');
+  let g2 = svgEl('line', { x1: L, x2: Wv - RM, y1: yr(0), y2: yr(0), stroke: 'var(--border)' }) + svgEl('text', { x: L - 6, y: yr(rmax) + 8, 'text-anchor': 'end', 'font-size': 11, fill: 'var(--ink-faint)' }, Math.round(rmax) + 'mm');
   const top = new Set([...have].sort((a, b) => (b.rain || 0) - (a.rain || 0)).slice(0, 3).map(m => m.ym));   // 많이 온 3달만 숫자
   months.forEach((m, i) => { if (!m.rain) return; const bw = Math.max(2, cw - Math.min(6, cw * .3));
     g2 += svgEl('rect', { x: (cx(i) - bw / 2).toFixed(1), y: yr(m.rain).toFixed(1), width: bw.toFixed(1), height: Math.max(1, yr(0) - yr(m.rain)).toFixed(1), rx: Math.min(3, bw / 2), fill: 'var(--s-rain)' });
-    if (top.has(m.ym)) g2 += svgEl('text', { x: cx(i), y: yr(m.rain) - 3, 'text-anchor': 'middle', 'font-size': 10, fill: '#4A5568' }, Math.round(m.rain)); });
+    if (top.has(m.ym)) g2 += svgEl('text', { x: cx(i), y: yr(m.rain) - 3, 'text-anchor': 'middle', 'font-size': 10, fill: 'var(--ink-muted)' }, Math.round(m.rain)); });
   const rowsHtml = months.map(m => !m.n
     ? `<tr><td>${m.yy}년 ${m.mm}월</td><td colspan="9" style="text-align:left;color:#8898AA">자료 없음</td></tr>`
     : `<tr class="click" data-ym="${m.ym}"><td>${m.yy}년 ${m.mm}월${m.n < m.total && m.ym !== MAX_M ? ` <span class="src">(${m.n}/${m.total}일)</span>` : m.ym === MAX_M ? ` <span class="src">(${m.n}일까지)</span>` : ''}</td>
