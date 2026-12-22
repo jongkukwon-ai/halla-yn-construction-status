@@ -46,6 +46,12 @@ REGIONS = [('부산', '부산', 98, 76), ('울산', '울산', 102, 84), ('경남
 BASE_TIMES = ['0200', '0500', '0800', '1100', '1400', '1700', '2000', '2300']   # 발표 시각(약 10분 뒤 제공)
 DAYS = '월화수목금토일'
 STALE_HOURS = 9     # 못 받았을 때 화면 예보가 발표된 지 이보다 오래면 실패로 알림(그 전엔 경고만)
+# 실행 시간 제한: GitHub 작업 제한(weather.yml 25분) 전에 받은 것까지 저장하고 끝내도록, 이 시간이 지나면 새 요청을 하지 않음
+DEADLINE = time.monotonic() + float(os.environ.get('WEATHER_BUDGET_MIN', '17')) * 60
+
+
+class OutOfTime(RuntimeError):
+    """실행 시간 제한(DEADLINE)이 지나 요청하지 않음 — 받은 것까지만 저장"""
 
 
 def service_key():
@@ -75,7 +81,9 @@ def call(api, params, tries=4):
     """기상청 공공데이터 API 호출 → item 목록"""
     q = urllib.parse.urlencode(params)
     last = None
-    for k in range(tries):                      # GitHub 서버(해외)에서 기상청 응답이 가끔 끊겨 넉넉히 재시도
+    for k in range(tries):
+        if time.monotonic() > DEADLINE:
+            raise OutOfTime('실행 시간 제한으로 건너뜀(다음 회차에 이어서)')                      # GitHub 서버(해외)에서 기상청 응답이 가끔 끊겨 넉넉히 재시도
         try:
             raw = urllib.request.urlopen(f'{api}?{q}', timeout=20).read()
             d = json.loads(raw)
@@ -101,7 +109,7 @@ def call(api, params, tries=4):
             if isinstance(e, ValueError):
                 last = '응답이 JSON이 아님(인증키 미등록·활용신청 전일 수 있음)'
             if k + 1 < tries:
-                time.sleep(4 * (k + 1))
+                time.sleep(min(4 * (k + 1), max(0, DEADLINE - time.monotonic())))
     raise RuntimeError(f'기상청 자료를 받지 못함: {last}')
 
 
@@ -254,6 +262,8 @@ DAY_FIELDS = ['날짜', '최저기온', '최고기온', '강수확률', '날씨'
 OBS_FIELDS = ['기온', '1시간강수량', '습도', '풍속', '강수형태', '풍향']
 DAILY_FIELDS = ['평균기온', '최저기온', '최고기온', '강수량', '평균습도', '평균풍속', '최심적설']
 WORKERS = 6             # 기상청 동시 요청 수(너무 많으면 끊김)
+OBS_MAX_CALLS = 1200    # 관측 빈 칸 채우기 한 회차 최대 요청 수(최근 시각부터) — 몇 회차 빠진 뒤 한꺼번에 수천 건을 받다 시간 초과로
+                        # 아무것도 저장 못 하고 다시 빠지는 악순환(2026-12-21~22)을 막음. 남은 칸은 다음 회차가 이어서 채움
 
 
 def num(v):
@@ -448,6 +458,10 @@ def update_obs(key, now):
         # 처음 쌓는 격자는 최근 몇 시간만(첫날 호출 수가 하루 한도를 넘지 않게), 이미 쌓던 격자는 지난 22시간 빈 칸 모두
         want = keys if known else keys[-OBS_EVERY_HOURS:]
         todo += [(g, k) for k in want if k not in have[g]]
+    todo.sort(key=lambda t: t[1], reverse=True)          # 최근 시각부터
+    if len(todo) > OBS_MAX_CALLS:
+        print(f'관측: 빈 칸 {len(todo)}건 중 최근 {OBS_MAX_CALLS}건만 이번에 받음(나머지는 다음 회차)')
+        todo = todo[:OBS_MAX_CALLS]
 
     def job(t):
         g, k = t
