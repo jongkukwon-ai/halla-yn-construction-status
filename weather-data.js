@@ -1,6 +1,6 @@
 // 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보·중기예보)
 const WEATHER = {
- "updated": "2026-12-22 18:20",
+ "updated": "2026-12-22 19:21",
  "base": "12/22 17:00",
  "source": "기상청 단기예보",
  "regions": [
@@ -47,72 +47,6 @@ const WEATHER = {
      "pop": 30,
      "wx": "흐림",
      "icon": "☁️"
-    },
-    {
-     "date": "2026-12-26",
-     "label": "26(토)",
-     "dow": "토",
-     "tmin": -4,
-     "tmax": 1,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-27",
-     "label": "27(일)",
-     "dow": "일",
-     "tmin": -6,
-     "tmax": 3,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-28",
-     "label": "28(월)",
-     "dow": "월",
-     "tmin": -3,
-     "tmax": 6,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-29",
-     "label": "29(화)",
-     "dow": "화",
-     "tmin": -1,
-     "tmax": 7,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-30",
-     "label": "30(수)",
-     "dow": "수",
-     "tmin": 0,
-     "tmax": 7,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-31",
-     "label": "31(목)",
-     "dow": "목",
-     "tmin": -1,
-     "tmax": 6,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
     }
    ]
   },
@@ -159,72 +93,6 @@ const WEATHER = {
      "pop": 30,
      "wx": "흐림",
      "icon": "☁️"
-    },
-    {
-     "date": "2026-12-26",
-     "label": "26(토)",
-     "dow": "토",
-     "tmin": -5,
-     "tmax": 0,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-27",
-     "label": "27(일)",
-     "dow": "일",
-     "tmin": -7,
-     "tmax": 3,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-28",
-     "label": "28(월)",
-     "dow": "월",
-     "tmin": -4,
-     "tmax": 6,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-29",
-     "label": "29(화)",
-     "dow": "화",
-     "tmin": -3,
-     "tmax": 7,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-30",
-     "label": "30(수)",
-     "dow": "수",
-     "tmin": -1,
-     "tmax": 6,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-31",
-     "label": "31(목)",
-     "dow": "목",
-     "tmin": -2,
-     "tmax": 6,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
     }
    ]
   },
@@ -271,72 +139,6 @@ const WEATHER = {
      "pop": 30,
      "wx": "흐림",
      "icon": "☁️"
-    },
-    {
-     "date": "2026-12-26",
-     "label": "26(토)",
-     "dow": "토",
-     "tmin": -4,
-     "tmax": 1,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-27",
-     "label": "27(일)",
-     "dow": "일",
-     "tmin": -6,
-     "tmax": 3,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-28",
-     "label": "28(월)",
-     "dow": "월",
-     "tmin": -4,
-     "tmax": 6,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-29",
-     "label": "29(화)",
-     "dow": "화",
-     "tmin": -2,
-     "tmax": 7,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-30",
-     "label": "30(수)",
-     "dow": "수",
-     "tmin": -1,
-     "tmax": 7,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-31",
-     "label": "31(목)",
-     "dow": "목",
-     "tmin": -2,
-     "tmax": 6,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
     }
    ]
   },
@@ -383,72 +185,6 @@ const WEATHER = {
      "pop": 30,
      "wx": "흐림",
      "icon": "☁️"
-    },
-    {
-     "date": "2026-12-26",
-     "label": "26(토)",
-     "dow": "토",
-     "tmin": -4,
-     "tmax": 1,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-27",
-     "label": "27(일)",
-     "dow": "일",
-     "tmin": -8,
-     "tmax": 3,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-28",
-     "label": "28(월)",
-     "dow": "월",
-     "tmin": -5,
-     "tmax": 6,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-29",
-     "label": "29(화)",
-     "dow": "화",
-     "tmin": -4,
-     "tmax": 7,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-30",
-     "label": "30(수)",
-     "dow": "수",
-     "tmin": -3,
-     "tmax": 7,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-31",
-     "label": "31(목)",
-     "dow": "목",
-     "tmin": -3,
-     "tmax": 7,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
     }
    ]
   },
@@ -495,72 +231,6 @@ const WEATHER = {
      "pop": 30,
      "wx": "흐림",
      "icon": "☁️"
-    },
-    {
-     "date": "2026-12-26",
-     "label": "26(토)",
-     "dow": "토",
-     "tmin": -6,
-     "tmax": 0,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-27",
-     "label": "27(일)",
-     "dow": "일",
-     "tmin": -7,
-     "tmax": 2,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-28",
-     "label": "28(월)",
-     "dow": "월",
-     "tmin": -4,
-     "tmax": 5,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-29",
-     "label": "29(화)",
-     "dow": "화",
-     "tmin": -3,
-     "tmax": 7,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-30",
-     "label": "30(수)",
-     "dow": "수",
-     "tmin": -2,
-     "tmax": 6,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-31",
-     "label": "31(목)",
-     "dow": "목",
-     "tmin": -3,
-     "tmax": 6,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
     }
    ]
   },
@@ -607,75 +277,8 @@ const WEATHER = {
      "pop": 30,
      "wx": "흐림",
      "icon": "☁️"
-    },
-    {
-     "date": "2026-12-26",
-     "label": "26(토)",
-     "dow": "토",
-     "tmin": -8,
-     "tmax": -2,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-27",
-     "label": "27(일)",
-     "dow": "일",
-     "tmin": -9,
-     "tmax": 1,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-28",
-     "label": "28(월)",
-     "dow": "월",
-     "tmin": -5,
-     "tmax": 4,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-29",
-     "label": "29(화)",
-     "dow": "화",
-     "tmin": -4,
-     "tmax": 6,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-30",
-     "label": "30(수)",
-     "dow": "수",
-     "tmin": -3,
-     "tmax": 5,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
-    },
-    {
-     "date": "2026-12-31",
-     "label": "31(목)",
-     "dow": "목",
-     "tmin": -4,
-     "tmax": 4,
-     "pop": 10,
-     "wx": "맑음",
-     "icon": "☀️",
-     "mid": true
     }
    ]
   }
- ],
- "mid_base": "12/21 18:00"
+ ]
 };
