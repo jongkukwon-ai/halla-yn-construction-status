@@ -147,9 +147,19 @@
       .wxd{margin-top:8px}
       .wx-10{grid-template-columns:repeat(5,minmax(0,1fr))!important;row-gap:8px!important}
       .home .weather-note{text-align:left;font-size:10.5px}
-      .menu{grid-template-columns:1fr;gap:10px}
-      .menu .nav-card{height:auto;padding:13px 14px}
-      .menu .nav-card-desc{white-space:normal}
+      /* iOS 설정 앱처럼: 메뉴를 하나의 둥근 묶음 목록으로(칸 사이 얇은 선), 누르면 살짝 어두워짐 */
+      .menu{grid-template-columns:1fr;gap:0;background:var(--bg2);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+      .menu .nav-card{height:auto;min-height:64px;padding:11px 14px;border-radius:0;box-shadow:none;background:transparent;
+        -webkit-tap-highlight-color:transparent;transition:background .15s}
+      .menu .nav-card:hover{transform:none;box-shadow:none;background:transparent}
+      .menu .nav-card:active{background:var(--hover)}
+      .menu .nav-card ~ .nav-card{box-shadow:inset 58px 0 0 var(--bg2),inset 0 .5px 0 var(--border)}   /* 아이콘 오른쪽부터 시작하는 구분선 */
+      .menu .nav-card-icon{width:32px;height:32px;font-size:17px;border-radius:8px}
+      .menu .nav-card-title{font-size:16px}
+      .menu .nav-card-desc{white-space:normal;font-size:12.5px}
+      .wxc.mini{border-radius:11px}
+      .wxd{border-radius:14px}
+      .page-wrap>.biz-info{padding-bottom:calc(24px + env(safe-area-inset-bottom))!important}
     }
     /* 넓은 화면(1101px 이상): 한 화면에 — 지도는 왼쪽(제목이 지도 왼쪽 위 빈 곳에 겹침), 메뉴는 오른쪽 */
     @media(min-width:1101px){
