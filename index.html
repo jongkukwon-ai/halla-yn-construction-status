@@ -102,7 +102,6 @@
     .wxmap .sd-l{fill:#5E676F;font-size:30px;font-weight:600;letter-spacing:.08em;text-anchor:middle}
     .wxmap .sd-l.metro{font-size:24px;letter-spacing:0}
     .wxmap .dot{fill:var(--accent);stroke:var(--bg);stroke-width:4}
-    .wxmap .city{fill:var(--text2);font-size:24px;font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:6px}
     .wxc{position:absolute;width:180px;transform:translate(-50%,-50%) scale(var(--s,1));padding:8px 8px 7px;border-radius:10px;cursor:pointer;
       background:rgba(33,37,41,0.94);border:1px solid var(--border);box-shadow:var(--shadow);text-align:left;font-family:var(--font);color:var(--text)}
     .wxc:hover,.wxc.on{border-color:rgba(46,143,102,0.8)}
@@ -121,15 +120,24 @@
       .home{grid-template-columns:1fr}
       .menu{grid-template-columns:repeat(2,minmax(0,1fr))}
     }
-    /* 좁은 화면: 지도엔 점·도시 이름만, 영업소 날씨 카드는 지도 아래 2칸씩 */
+    /* 휴대폰(760px 이하): 지도를 화면 폭 가득, 영업소 자리에 작은 칸(영업소·오늘 날씨) — 누르면 지도 아래 10일. 메뉴는 아래 한 줄씩 */
     @media(max-width:760px){
-      .wxmap{width:min(100%,62vh);aspect-ratio:1000/1520}
-      .wxcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:-4px}
-      .wxcards .wxc{position:static;width:auto;transform:none}
-      .wxcards:empty{display:none}
+      .hero{padding-top:20px}
+      .hero-ci{width:120px}
+      .hero-title{font-size:24px;margin-top:12px}
+      .home{margin-top:6px;gap:18px}
+      .wxmap{width:100%}
+      .wxc.mini{width:auto;min-width:74px;transform:translate(-50%,-50%);padding:5px 8px 4px;border-radius:9px;text-align:center;line-height:1.25}
+      .wxc.mini b{display:block;font-size:11.5px;font-weight:650;white-space:nowrap}
+      .wxc.mini span{display:block;font-size:12px;font-weight:600;white-space:nowrap}
+      .wxc.mini i{font-style:normal;font-weight:400;color:var(--text3);font-size:11px}
+      .wxcards{display:none}
+      .wxd{margin-top:8px}
       .wx-10{grid-template-columns:repeat(5,minmax(0,1fr))!important;row-gap:8px!important}
-      .menu{grid-template-columns:1fr}
-      .menu .nav-card{height:auto}
+      .home .weather-note{text-align:left;font-size:10.5px}
+      .menu{grid-template-columns:1fr;gap:10px}
+      .menu .nav-card{height:auto;padding:13px 14px}
+      .menu .nav-card-desc{white-space:normal}
     }
     /* 넓은 화면(1101px 이상): 한 화면에 — 지도는 왼쪽(제목이 지도 왼쪽 위 빈 곳에 겹침), 메뉴는 오른쪽 */
     @media(min-width:1101px){
@@ -251,7 +259,11 @@
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'wxc'; b.dataset.office = r.office;
     b.title = `${r.city} 기준 — 누르면 10일 예보`;
-    b.innerHTML = `<div class="wxc-h"><b>${r.office} 영업소</b><span>${r.city}</span></div><div class="wx">${r.days.slice(0, 3).map(day).join('')}</div>`;
+    const d0 = r.days[0] || {};
+    b.innerHTML = narrow.matches       // 휴대폰: 지도 위에 작은 칸(영업소·오늘 날씨), 누르면 지도 아래 10일
+      ? `<b>${r.office}</b><span>${d0.icon || ''} ${t(d0.tmax)}<i>/${t(d0.tmin)}</i></span>`
+      : `<div class="wxc-h"><b>${r.office} 영업소</b><span>${r.city}</span></div><div class="wx">${r.days.slice(0, 3).map(day).join('')}</div>`;
+    if (narrow.matches) b.classList.add('mini');
     b.onclick = () => show(open === r.office ? null : r.office);
     return b;
   }
@@ -266,7 +278,7 @@
     det.querySelector('button').onclick = () => show(null);
   }
   function draw() {
-    const wide = !narrow.matches, [x0, y0, w, h] = wide ? CROP : [0, 0, M.w, M.h];
+    const [x0, y0, w, h] = CROP;
     const svg = [`<svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="영남 영업소 날씨 지도">`];
     M.paths.forEach(p => svg.push(`<path class="sd${metro(p.name) ? ' metro' : ''}" d="${p.d}"><title>${SD_L[p.name] ? SD_L[p.name][2] : p.name}</title></path>`));
     Object.entries(SD_L).forEach(([n, [lo, la, label]]) => {
@@ -274,19 +286,15 @@
     });
     regs.forEach(r => {
       const [x, y] = P(...OFF[r.office].ll);
-      const left = ['경남서부'].includes(r.office) || (!wide && r.office === '경북서부');
-      svg.push(`<circle class="dot" cx="${x}" cy="${y}" r="11"/>`
-        + (wide ? '' : `<text class="city" x="${x + (left ? -18 : 18)}" y="${y + 8}" text-anchor="${left ? 'end' : 'start'}">${r.city}</text>`));
+      svg.push(`<circle class="dot" cx="${x}" cy="${y}" r="11"/>`);
     });
     box.innerHTML = svg.join('') + '</svg>';
     cards.innerHTML = '';
     regs.forEach(r => {
       const c = card(r);
-      if (wide) {
-        c.style.left = ((OFF[r.office].card[0] - x0) / w * 100) + '%';
-        c.style.top = ((OFF[r.office].card[1] - y0) / h * 100) + '%';
-        box.appendChild(c);
-      } else cards.appendChild(c);
+      c.style.left = ((OFF[r.office].card[0] - x0) / w * 100) + '%';
+      c.style.top = ((OFF[r.office].card[1] - y0) / h * 100) + '%';
+      box.appendChild(c);
     });
     show(open);
   }
