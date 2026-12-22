@@ -79,19 +79,19 @@
       .hero-head{min-height:0}
       .nav-card{min-height:0;padding:26px 20px}
     }
-    /* ── 첫 화면 2026-12 개편: 왼쪽 영남 날씨 지도(+날씨 조회·착공현황 큰 카드), 오른쪽 나머지 메뉴 ── */
-    .home{display:grid;grid-template-columns:minmax(0,1fr) clamp(260px,22vw,340px);gap:clamp(20px,2.6vw,40px);
-      align-items:start;margin-top:clamp(18px,3vh,32px)}
-    .home-main{min-width:0;display:grid;grid-template-columns:minmax(0,auto) clamp(220px,17vw,300px);gap:clamp(14px,2vw,26px);align-items:center}
-    .home-main .nav-cards{display:grid;grid-template-columns:1fr;gap:clamp(14px,2vw,22px)}
-    .home-main .nav-card{min-height:clamp(170px,24vh,220px)}
-    .home-side{display:grid;grid-auto-rows:1fr;gap:12px}   /* 오른쪽 메뉴: 모두 같은 크기 */
-    .home-side .nav-card{min-height:0;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center}
-    .home-side .nav-card-icon{grid-row:1/3;width:42px;height:42px;font-size:20px}
-    .home-side .nav-card-title{margin-top:0;font-size:16px}
-    .home-side .nav-card-desc{margin-top:3px;font-size:12.5px;line-height:1.5}
-    .home-side .nav-card-badge{display:none}
-    .home-side .nav-card[hidden]{display:none}
+    /* ── 첫 화면 2026-12 개편: 왼쪽 영남 날씨 지도, 오른쪽 메뉴 두 줄(같은 크기) ── */
+    .home{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,2.6vw,40px);align-items:center;margin-top:clamp(18px,3vh,32px)}
+    #wx-home{min-width:0;position:relative}
+    /* 메뉴: 왼쪽 줄 1 착공현황·2 뉴스(·리뷰), 오른쪽 줄 3 날씨 조회·4 통계·5 리포트 — 카드 크기 같게, 두 줄의 위·아래 끝을 맞춤 */
+    .menu{display:grid;grid-template-columns:repeat(2,clamp(270px,17vw,300px));gap:14px;align-items:stretch}
+    .menu-col{display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+    .menu .nav-card{height:clamp(92px,12.5vh,112px);min-height:0;padding:14px 16px;display:grid;grid-template-columns:auto 1fr;
+      column-gap:13px;align-content:center;align-items:center}
+    .menu .nav-card-icon{grid-row:1/3;width:42px;height:42px;font-size:20px}
+    .menu .nav-card-title{margin-top:0;font-size:clamp(14.5px,1.05vw,15.5px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .menu .nav-card-desc{margin-top:3px;font-size:12px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .menu .nav-card-badge{display:none}
+    .menu .nav-card[hidden]{display:none}
 
     /* 날씨 지도: 통계청 시도 경계 지도 위 영업소 자리(점) 옆에 날씨 카드 — 카드를 누르면 10일 예보 */
     .wxmap{position:relative;width:min(100%,calc(95vh * 980 / 1330));aspect-ratio:980/1330;margin:0 auto;
@@ -115,16 +115,11 @@
     .wxd[hidden]{display:none}
     .wxd-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;font-size:14px;font-weight:650}
     .wxd-h button{background:none;border:1px solid var(--border);color:var(--text2);border-radius:6px;padding:2px 9px;font-size:12px;cursor:pointer;font-family:var(--font)}
-    .home .weather-note{margin-top:-6px}
+    .home .weather-note{margin-top:2px;text-align:center}
 
-    @media(max-width:1500px){
-      .home-main{grid-template-columns:1fr}
-      .home-main .nav-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
-      .home-main .nav-card{min-height:0}
-    }
     @media(max-width:1100px){
       .home{grid-template-columns:1fr}
-      .home-side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+      .menu{grid-template-columns:repeat(2,minmax(0,1fr))}
     }
     /* 좁은 화면: 지도엔 점·도시 이름만, 영업소 날씨 카드는 지도 아래 2칸씩 */
     @media(max-width:760px){
@@ -133,27 +128,24 @@
       .wxcards .wxc{position:static;width:auto;transform:none}
       .wxcards:empty{display:none}
       .wx-10{grid-template-columns:repeat(5,minmax(0,1fr))!important;row-gap:8px!important}
-      .home-main .nav-cards,.home-side{grid-template-columns:1fr}
+      .menu{grid-template-columns:1fr}
+      .menu .nav-card{height:auto}
     }
-    /* 넓은 화면(1101px 이상): 한 화면에 모두 — 왼쪽 제목·큰 카드 2개, 가운데 지도(화면 높이에 맞춤), 오른쪽 메뉴 */
+    /* 넓은 화면(1101px 이상): 한 화면에 — 지도는 왼쪽(제목이 지도 왼쪽 위 빈 곳에 겹침), 메뉴는 오른쪽 */
     @media(min-width:1101px){
-      .page-wrap{display:grid;grid-template-columns:clamp(250px,19vw,330px) minmax(0,1fr) clamp(250px,19vw,330px);
-        grid-template-rows:auto 1fr auto;grid-template-areas:"hero map side" "main map side" "biz map side";
-        column-gap:clamp(20px,2.4vw,40px);height:100vh;height:100dvh;min-height:0;padding-bottom:14px}
-      .hero{grid-area:hero}
+      .page-wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto 1fr auto;
+        grid-template-areas:"hero menu" "map menu" "map biz";column-gap:clamp(24px,3vw,48px);
+        height:100vh;height:100dvh;min-height:0;padding-bottom:14px}
+      .hero{grid-area:hero;position:relative;z-index:2;pointer-events:none}
       .hero-title{font-size:clamp(24px,1.9vw,32px)}
-      .home,.home-main{display:contents}
-      #wx-home{grid-area:map;align-self:center;position:relative;min-width:0}
-      .wxmap{width:min(100%,calc((100dvh - 64px) * 980 / 1330))}
-      .home .weather-note{text-align:center;font-size:10.5px}
+      .home{display:contents}
+      #wx-home{grid-area:1/1/4/2;align-self:center;justify-self:start;width:100%;
+        padding-left:clamp(0px,calc((100vw - 1100px) * 0.12),150px)}   /* 지도 = 왼쪽 칸에 붙여(가운데보다 약 30% 왼쪽) */
+      .wxmap{margin:0;width:min(100%,calc((100dvh - 64px) * 980 / 1330))}
+      .home .weather-note{text-align:left;font-size:10.5px;max-width:calc((100dvh - 64px) * 980 / 1330)}
       .wxd{position:absolute;left:0;right:0;bottom:30px;z-index:5;box-shadow:0 10px 30px rgba(0,0,0,0.55)}   /* 10일 예보는 지도 아래쪽 위에 겹쳐 띄움 */
-      .home-main .nav-cards{grid-area:main;grid-template-columns:1fr;align-content:start;margin-top:clamp(18px,3vh,30px);gap:14px}
-      .home-main .nav-card{min-height:0;padding:clamp(14px,2.2vh,20px) 20px}
-      .home-main .nav-card-icon{width:40px;height:40px;font-size:20px}
-      .home-main .nav-card-title{margin-top:clamp(8px,1.4vh,12px)}
-      .home-main .nav-card-badge{margin-top:clamp(8px,1.4vh,14px)}
-      .home-side{grid-area:side;align-self:start;margin-top:clamp(64px,10vh,96px)}
-      .page-wrap>.biz-info{grid-area:biz;align-self:end;margin:12px 0 0!important;padding:0!important;max-width:none!important;text-align:left!important;font-size:10.5px!important}
+      .menu{grid-area:menu;align-self:center}
+      .page-wrap>.biz-info{grid-area:biz;align-self:end;margin:12px 0 0!important;padding:0!important;max-width:none!important;text-align:right!important;font-size:10.5px!important}
     }
   </style>
 </head>
@@ -175,47 +167,47 @@
   </div>
 
   <div class="home">
-    <div class="home-main">
-      <div id="wx-home" hidden>
-        <div class="wxmap" id="wxmap"></div>
-        <div class="wxcards" id="wxcards"></div>
-        <div class="wxd" id="wxd" hidden></div>
-        <div class="weather-note" id="weather-note"></div>
-      </div>
-      <div class="nav-cards">
-        <a class="nav-card" id="weather-card" href="./weather/index.html" hidden>
-          <div class="nav-card-icon">🌤️</div>
-          <div class="nav-card-title">날씨 조회</div>
-          <div class="nav-card-desc">전국 시·군·구 현재 날씨, 10일 예보(3일은 시간대별), 2021년 이후 일별 기록</div>
-          <span class="nav-card-badge">매시간 갱신</span>
-        </a>
+    <div id="wx-home" hidden>
+      <div class="wxmap" id="wxmap"></div>
+      <div class="wxcards" id="wxcards"></div>
+      <div class="wxd" id="wxd" hidden></div>
+      <div class="weather-note" id="weather-note"></div>
+    </div>
+    <div class="menu">
+      <div class="menu-col">
         <a class="nav-card" href="./construction/index.html">
           <div class="nav-card-icon">🏗️</div>
           <div class="nav-card-title">영남지역 착공현황</div>
           <div class="nav-card-desc">영남 5개 시도 아파트·SOC 착공 현장 — 지역·상태·건설사별 현황</div>
           <span class="nav-card-badge">수시 조회</span>
         </a>
+        <a class="nav-card" href="./news/index.html">
+          <div class="nav-card-icon">🏭</div>
+          <div class="nav-card-title">업종 관련 뉴스</div>
+          <div class="nav-card-desc">영남 건설·레미콘·시멘트 업계 기사 최신순 정리, 키워드 검색</div>
+          <span class="nav-card-badge">매일 갱신</span>
+        </a>
       </div>
-    </div>
-    <div class="home-side">
-      <a class="nav-card" href="./news/index.html">
-        <div class="nav-card-icon">🏭</div>
-        <div class="nav-card-title">업종 관련 뉴스</div>
-        <div class="nav-card-desc">영남 건설·레미콘·시멘트 업계 기사 최신순 정리, 키워드 검색</div>
-        <span class="nav-card-badge">매일 갱신</span>
-      </a>
-      <a class="nav-card" href="./construction/trend.html">
-        <div class="nav-card-icon">📊</div>
-        <div class="nav-card-title">영남권 착공·인허가 통계</div>
-        <div class="nav-card-desc">국토교통부 통계 기준 영남 5개 시도 건축 착공·인허가 연면적·동수 추이</div>
-        <span class="nav-card-badge">국토부 통계</span>
-      </a>
-      <a class="nav-card" href="./report/index.html">
-        <div class="nav-card-icon">📑</div>
-        <div class="nav-card-title">영남권 건설 동향 리포트</div>
-        <div class="nav-card-desc">착공·인허가 통계 요약과 업종 동향 월간 보고서, 지난 호 열람</div>
-        <span class="nav-card-badge">월간 리포트</span>
-      </a>
+      <div class="menu-col">
+        <a class="nav-card" id="weather-card" href="./weather/index.html" hidden>
+          <div class="nav-card-icon">🌤️</div>
+          <div class="nav-card-title">날씨 조회</div>
+          <div class="nav-card-desc">전국 시·군·구 현재 날씨, 10일 예보(3일은 시간대별), 2021년 이후 일별 기록</div>
+          <span class="nav-card-badge">매시간 갱신</span>
+        </a>
+        <a class="nav-card" href="./construction/trend.html">
+          <div class="nav-card-icon">📊</div>
+          <div class="nav-card-title">영남권 착공·인허가 통계</div>
+          <div class="nav-card-desc">국토교통부 통계 기준 영남 5개 시도 건축 착공·인허가 연면적·동수 추이</div>
+          <span class="nav-card-badge">국토부 통계</span>
+        </a>
+        <a class="nav-card" href="./report/index.html">
+          <div class="nav-card-icon">📑</div>
+          <div class="nav-card-title">영남권 건설 동향 리포트</div>
+          <div class="nav-card-desc">착공·인허가 통계 요약과 업종 동향 월간 보고서, 지난 호 열람</div>
+          <span class="nav-card-badge">월간 리포트</span>
+        </a>
+      </div>
     </div>
   </div>
 
