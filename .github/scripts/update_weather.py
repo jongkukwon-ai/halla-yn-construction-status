@@ -50,6 +50,10 @@ STALE_HOURS = 9     # 못 받았을 때 화면 예보가 발표된 지 이보다
 DEADLINE = time.monotonic() + float(os.environ.get('WEATHER_BUDGET_MIN', '17')) * 60
 
 
+class ApiError(RuntimeError):
+    """기상청이 오류 코드로 응답(예: 22 하루 호출 한도 초과) — 재시도하지 않음"""
+
+
 class OutOfTime(RuntimeError):
     """실행 시간 제한(DEADLINE)이 지나 요청하지 않음 — 받은 것까지만 저장"""
 
@@ -91,10 +95,10 @@ def call(api, params, tries=4):
             if hdr.get('resultCode') == '03':
                 raise NoData('해당 발표 자료 없음')
             if hdr.get('resultCode') != '00':
-                raise RuntimeError(f"기상청 응답 {hdr.get('resultCode')} {hdr.get('resultMsg')}")
+                raise ApiError(f"기상청 응답 {hdr.get('resultCode')} {hdr.get('resultMsg')}")
             items = d['response']['body'].get('items') or {}
             return items.get('item', []) if isinstance(items, dict) else []
-        except NoData:
+        except (NoData, ApiError):               # 기상청이 오류 코드로 답함(호출 한도 초과 등) — 다시 해도 같아서 바로 넘김
             raise
         except (urllib.error.URLError, OSError, ValueError, KeyError, RuntimeError) as e:
             # 오류 문구에 인증키가 섞이지 않게 원인만 남김(실행 기록이 공개됨)
@@ -369,10 +373,11 @@ def update_forecast(key, now):
         days = [[d['date'], d['tmin'], d['tmax'], d['pop'], d['wx'], d['icon']] for d in summarize(items, today)]
         return {'b': tag(b), 'h': hourly_rows(items, now), 'd': days}
 
-    res, fails = {}, 0
+    res, fails, errs = {}, 0, Counter()
     for g, r in parallel(job, todo):
         if isinstance(r, Exception):
             fails += 1
+            errs[str(r)[:80]] += 1
         elif r:
             res[g] = r
     cut = now.strftime('%Y%m%d%H')
@@ -390,7 +395,7 @@ def update_forecast(key, now):
     msg = f'전국 예보: {len(res)}/{len(todo)}개 격자 갱신({base[0]} {base[1]} 발표)'
     print(msg + (f' — {fails}곳 실패(직전 예보 유지, 다음 회차 재시도)' if fails else ''))
     if fails > len(todo) // 3:
-        print(f'::warning::전국 예보 {fails}/{len(todo)}곳을 받지 못함')
+        print(f'::warning::전국 예보 {fails}/{len(todo)}곳을 받지 못함 — ' + ', '.join(f'{m} {n}건' for m, n in errs.most_common(2)))
 
 
 def migrate_old(by_sido):
@@ -476,10 +481,11 @@ def update_obs(key, now):
         pty = num(v.get('PTY'))
         return [num(v.get('T1H')), num(v.get('RN1')), num(v.get('REH')), num(v.get('WSD')), 0 if pty is None else int(pty), num(v.get('VEC'))]
 
-    got, fails = {}, 0
+    got, fails, errs = {}, 0, Counter()
     for t, r in parallel(job, todo):
         if isinstance(r, Exception):
             fails += 1
+            errs[str(r)[:80]] += 1
         elif r:
             got[t] = r
     if got:
@@ -493,7 +499,8 @@ def update_obs(key, now):
                 write_json(DATA_DIR / 'obs' / ym / f'{sd}.json', {'source': '기상청 초단기실황(매시 정시, 격자)', 'fields': OBS_FIELDS}, 'grids', gs)
     print(f'관측: {len(got)}/{len(todo)}건 추가' + (f' ({fails}건 실패 — 다음 회차 재시도)' if fails else ''))
     if fails > max(30, len(todo) // 3):
-        print(f'::warning::관측 {fails}/{len(todo)}건을 받지 못함')
+        why = ', '.join(f'{m} {n}건' for m, n in errs.most_common(2))
+        print(f'::warning::관측 {fails}/{len(todo)}건을 받지 못함 — {why}')
 
 
 def update_daily(key, now):
