@@ -51,6 +51,8 @@ for f in FILES:
     p = T / f
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_bytes(head(f))
+# 첫 화면: 영남지사는 2026-12-22부터 영남 지도 날씨 화면 — 다른 지사용은 지도 대신 영업소 칸+날씨 줄 화면(개편 전 판)을 씀
+(T / 'index.html').write_bytes(head('tools/branch_kit/src/index_home.html'))
 
 read = lambda f: (T / f).read_text(encoding='utf-8').replace('\r\n', '\n')
 write = lambda f, s: (T / f).write_text(s, encoding='utf-8', newline='\n')
