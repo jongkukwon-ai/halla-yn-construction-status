@@ -15,10 +15,13 @@
 """
 import argparse
 import io
+import http.client
 import json
 import re
 import sys
 import urllib.parse
+import time
+import urllib.error
 import urllib.request
 import zipfile
 from collections import Counter, defaultdict
@@ -48,6 +51,22 @@ def month_range(end, n=60):
 
 
 # ── 1. 시도 공식 통계 ──
+def read_retry(open_fn, site, tries=4):
+    """응답이 끊기면(시간 초과·연결 끊김·서버 5xx) 잠시 쉬었다 다시 받음 — 한 번 끊겼다고 작업 전체가 실패하지 않게(2026-12-23)"""
+    for k in range(tries):
+        try:
+            with open_fn() as r:
+                return r.read()
+        except (OSError, http.client.HTTPException) as e:      # URLError·HTTPError·TimeoutError는 OSError
+            if isinstance(e, urllib.error.HTTPError) and e.code < 500:
+                raise
+            print(f'{site} 응답 없음({type(e).__name__}: {e}) — {k + 1}/{tries}회')
+            if k + 1 == tries:
+                print(f'::error::{site} 접속 실패 — {tries}번 시도했지만 응답 없음({type(e).__name__}: {e}). 다음 예약 때 다시 시도함')
+                raise
+            time.sleep(20 * (k + 1))
+
+
 def fetch_molit(months, national=False):
     """시도별 착공·허가 연면적·동수. national=True면 전국 16개 시도(현재 행정구역 — 광주+전남은 '전남광주'로 합산)"""
     if national:
@@ -59,7 +78,7 @@ def fetch_molit(months, national=False):
     vals = defaultdict(float)
     for kind, (form, style) in MOLIT_FORMS.items():
         req = urllib.request.Request(MOLIT.format(form=form, style=style, s=s, e=e), headers=UA)
-        rows = json.load(urllib.request.urlopen(req, timeout=300))['data']
+        rows = json.loads(read_retry(lambda: urllib.request.urlopen(req, timeout=120), '통계누리'))['data']
         for r in rows:
             # '계/계' = 모든 용도·구조 합계, 열 '9' = 합계
             if r['2'] != '계' or r['3'] != '계' or r['1'] not in names:

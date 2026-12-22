@@ -20,6 +20,7 @@ import io
 import json
 import re
 import sys
+import urllib.error
 import urllib.request
 import zipfile
 from collections import defaultdict
@@ -50,12 +51,17 @@ def _open(req, timeout=120):
     raise RuntimeError(f'세움터 응답 오류: {req.full_url}')
 
 
+def _read(req, timeout=45):
+    """세움터 응답 본문(끊기면 다시 시도)"""
+    return ut.read_retry(lambda: _open(req, timeout=timeout), '세움터')
+
+
 def eais_list():
     body = json.dumps({'pageNum': 0, 'pageSize': 500, 'archStatSeqno': 0, 'condition': None,
                        'statYearStart': '', 'statYearEnd': '', 'statGbCd': '01', 'statGbNm': '인허가'}).encode()
     req = urllib.request.Request(EAIS + '/awp/AWPAEC01R01', data=body, method='POST',
                                  headers={'Content-Type': 'application/json;charset=UTF-8', 'UntClsfCd': '1000'})
-    items = json.loads(_open(req).read())['pageDataList']['content']
+    items = json.loads(_read(req))['pageDataList']['content']
     monthly, final = {}, {}
     for x in items:
         if not x.get('fileGrpId'):
@@ -70,12 +76,12 @@ def eais_list():
 
 def eais_files(grp):
     req = urllib.request.Request(EAIS + '/cba/CBAAZD01R01?grpId=' + grp, headers={'UntClsfCd': '1000'})
-    return json.loads(_open(req).read())['ds_Comtnfile']
+    return json.loads(_read(req))['ds_Comtnfile']
 
 
 def eais_download(file_id):
     req = urllib.request.Request(EAIS + '/cba/CBAAZD01E01?fileId=' + file_id, headers={'UntClsfCd': '1000'})
-    return _open(req, timeout=600).read()
+    return _read(req, timeout=300)
 
 
 def molit_has(month):
@@ -186,7 +192,7 @@ def molit_provisional(months):
     """통계누리 응답에서 'p)'(잠정) 표시된 달"""
     s, e = months[0].replace('-', ''), months[-1].replace('-', '')
     req = urllib.request.Request(ut.MOLIT.format(form=2202, style=838, s=s, e=e), headers=ut.UA)
-    rows = json.load(urllib.request.urlopen(req, timeout=300))['data']
+    rows = json.loads(ut.read_retry(lambda: urllib.request.urlopen(req, timeout=120), '통계누리'))['data']
     return sorted({r['0'][:7] for r in rows if 'p' in r['0']})
 
 
