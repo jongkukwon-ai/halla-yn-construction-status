@@ -135,6 +135,26 @@
       .wx-10{grid-template-columns:repeat(5,minmax(0,1fr))!important;row-gap:8px!important}
       .home-main .nav-cards,.home-side{grid-template-columns:1fr}
     }
+    /* 넓은 화면(1101px 이상): 한 화면에 모두 — 왼쪽 제목·큰 카드 2개, 가운데 지도(화면 높이에 맞춤), 오른쪽 메뉴 */
+    @media(min-width:1101px){
+      .page-wrap{display:grid;grid-template-columns:clamp(250px,19vw,330px) minmax(0,1fr) clamp(250px,19vw,330px);
+        grid-template-rows:auto 1fr auto;grid-template-areas:"hero map side" "main map side" "biz map side";
+        column-gap:clamp(20px,2.4vw,40px);height:100vh;height:100dvh;min-height:0;padding-bottom:14px}
+      .hero{grid-area:hero}
+      .hero-title{font-size:clamp(24px,1.9vw,32px)}
+      .home,.home-main{display:contents}
+      #wx-home{grid-area:map;align-self:center;position:relative;min-width:0}
+      .wxmap{width:min(100%,calc((100dvh - 64px) * 980 / 1330))}
+      .home .weather-note{text-align:center;font-size:10.5px}
+      .wxd{position:absolute;left:0;right:0;bottom:30px;z-index:5;box-shadow:0 10px 30px rgba(0,0,0,0.55)}   /* 10일 예보는 지도 아래쪽 위에 겹쳐 띄움 */
+      .home-main .nav-cards{grid-area:main;grid-template-columns:1fr;align-content:start;margin-top:clamp(18px,3vh,30px);gap:14px}
+      .home-main .nav-card{min-height:0;padding:clamp(14px,2.2vh,20px) 20px}
+      .home-main .nav-card-icon{width:40px;height:40px;font-size:20px}
+      .home-main .nav-card-title{margin-top:clamp(8px,1.4vh,12px)}
+      .home-main .nav-card-badge{margin-top:clamp(8px,1.4vh,14px)}
+      .home-side{grid-area:side;align-self:start;margin-top:clamp(64px,10vh,96px)}
+      .page-wrap>.biz-info{grid-area:biz;align-self:end;margin:12px 0 0!important;padding:0!important;max-width:none!important;text-align:left!important;font-size:10.5px!important}
+    }
   </style>
 </head>
 <body>
