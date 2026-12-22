@@ -100,6 +100,12 @@ def call(api, params, tries=4):
             return items.get('item', []) if isinstance(items, dict) else []
         except (NoData, ApiError):               # 기상청이 오류 코드로 답함(호출 한도 초과 등) — 다시 해도 같아서 바로 넘김
             raise
+        except urllib.error.HTTPError as e:
+            if e.code == 429:                   # 공공데이터포털 호출 한도 초과 — 재시도 대기가 실행 시간만 잡아먹음(2026-12-22)
+                raise ApiError('HTTP 429 호출 한도 초과(공공데이터포털)') from None
+            last = f'HTTP {e.code}'
+            if k + 1 < tries:
+                time.sleep(min(4 * (k + 1), max(0, DEADLINE - time.monotonic())))
         except (urllib.error.URLError, OSError, ValueError, KeyError, RuntimeError) as e:
             # 오류 문구에 인증키가 섞이지 않게 원인만 남김(실행 기록이 공개됨)
             if isinstance(e, urllib.error.HTTPError):
