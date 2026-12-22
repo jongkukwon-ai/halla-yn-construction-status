@@ -25,6 +25,8 @@ jobs:
     timeout-minutes: 25              # 전국 격자 약 230곳(예보·관측·지난 날씨) — 보통 2~5분
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main            # 앞 작업을 기다렸다 시작해도 최신 자료 위에서 실행(시작 예약 시점의 옛 자료면 저장 때 충돌 — 2026-12-23)
 
       - uses: actions/setup-python@v5
         with:
@@ -52,6 +54,7 @@ jobs:
           git commit -m "영업소 권역 날씨 갱신 $(TZ=Asia/Seoul date '+%F %H:%M')"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true   # 충돌로 멈춘 상태를 풀고 다시 시도
             sleep 5
           done
           exit 1
@@ -77,3 +80,24 @@ jobs:
           if [ "$n" -gt 0 ]; then echo "오늘 이미 발송함"; exit 0; fi
           gh workflow run kakao.yml -R "$GITHUB_REPOSITORY" --ref main
           echo "카카오 뉴스 발송 작업 시작 — 07:30 전이면 07:30까지 기다렸다가 발송"
+
+  # 새벽 뉴스 갱신 시작 — news.yml 자체 예약(03:17·05:17)이 GitHub에서 몇 시간씩 늦거나 빠져(2026-12-23 새벽 0회), 정각에 도는 이 작업이 대신 시작
+  # 오늘 03시 이후 이미 성공했거나 돌고 있으면 시작하지 않음. 07시부터는 kakao.yml이 뉴스를 갱신함
+  news-dawn:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    steps:
+      - name: 03:00~06:59 실행이면 뉴스 갱신 시작
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          hm=$((10#$(TZ=Asia/Seoul date +%H%M)))
+          if [ "$hm" -lt 300 ] || [ "$hm" -ge 700 ]; then echo "새벽 뉴스 시간대 아님"; exit 0; fi
+          since=$(date -u -d "$(TZ=Asia/Seoul date +%F) 03:00 +0900" +%FT%TZ)
+          n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/news.yml/runs?created=%3E%3D$since&per_page=20" --jq '[.workflow_runs[] | select(.status != "completed" or .conclusion == "success")] | length')
+          if [ "$n" -gt 0 ]; then echo "오늘 새벽 뉴스 이미 갱신함(또는 진행 중)"; exit 0; fi
+          gh workflow run news.yml -R "$GITHUB_REPOSITORY" --ref main
+          echo "뉴스 갱신 시작"

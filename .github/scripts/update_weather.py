@@ -272,7 +272,7 @@ DAY_FIELDS = ['날짜', '최저기온', '최고기온', '강수확률', '날씨'
 OBS_FIELDS = ['기온', '1시간강수량', '습도', '풍속', '강수형태', '풍향']
 DAILY_FIELDS = ['평균기온', '최저기온', '최고기온', '강수량', '평균습도', '평균풍속', '최심적설']
 WORKERS = 6             # 기상청 동시 요청 수(너무 많으면 끊김)
-OBS_MAX_CALLS = 1200    # 관측 빈 칸 채우기 한 회차 최대 요청 수(최근 시각부터) — 몇 회차 빠진 뒤 한꺼번에 수천 건을 받다 시간 초과로
+OBS_MAX_CALLS = 1500    # 관측 빈 칸 채우기 한 회차 최대 요청 수(최근 시각부터) — 몇 회차 빠진 뒤 한꺼번에 수천 건을 받다 시간 초과로
                         # 아무것도 저장 못 하고 다시 빠지는 악순환(2026-12-21~22)을 막음. 남은 칸은 다음 회차가 이어서 채움
 
 
@@ -459,7 +459,9 @@ def update_obs(key, now):
         for g, rows in gs.items():
             have[g].update(rows)
     recent = {(latest - timedelta(hours=h)).strftime('%Y%m%d%H') for h in range(OBS_EVERY_HOURS)}
-    if all(have[g] & recent for g in grids):
+    old_gap = sum(1 for g in grids if have[g] for h in window[:-OBS_EVERY_HOURS] if h.strftime('%Y%m%d%H') not in have[g])
+    # 지난 시간 빈 칸이 많으면(기상청 장애·한도 초과 뒤) 3시간을 기다리지 않고 이어서 채움 — 24시간이 지나면 다시 받을 수 없음(2026-12-23)
+    if all(have[g] & recent for g in grids) and old_gap < 50:
         print(f'관측: 최근 {OBS_EVERY_HOURS}시간 안 자료가 이미 있어 이번엔 건너뜀')
         return
     keys = [h.strftime('%Y%m%d%H') for h in window]

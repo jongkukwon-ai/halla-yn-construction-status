@@ -28,6 +28,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main            # 앞 작업을 기다렸다 시작해도 최신 자료 위에서 실행(시작 예약 시점의 옛 자료면 저장 때 충돌 — 2026-12-23)
 
       - uses: actions/setup-python@v5
         with:
@@ -54,6 +56,7 @@ jobs:
           git commit -m "착공·인허가 통계 자동 갱신 ($(grep -o '조회기간 [0-9.]*~[0-9.]*' construction/trend.html | head -1))"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true   # 충돌로 멈춘 상태를 풀고 다시 시도
             sleep 5
           done
           exit 1
