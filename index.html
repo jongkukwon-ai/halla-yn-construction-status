@@ -84,7 +84,7 @@
     #wx-home{min-width:0;position:relative}
     /* 메뉴: 한 줄로 1 착공현황·2 뉴스·3 날씨 조회·4 통계·5 리포트(·리뷰) — 카드 크기 같게, 설명은 한 줄(가장 긴 설명에 너비를 맞춤) */
     .menu{display:grid;grid-template-columns:max-content;gap:14px}
-    .menu .nav-card{height:clamp(92px,12.5vh,112px);min-height:0;padding:14px 16px;display:grid;grid-template-columns:auto 1fr;
+    .menu .nav-card{height:clamp(80px,10.5vh,104px);min-height:0;padding:14px 16px;display:grid;grid-template-columns:auto 1fr;
       column-gap:13px;align-content:center;align-items:center}
     .menu .nav-card-icon{grid-row:1/3;width:42px;height:42px;font-size:20px}
     .menu .nav-card-title{margin-top:0;font-size:clamp(14.5px,1.05vw,15.5px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -143,7 +143,7 @@
       .wxmap{margin:0;width:min(calc(100vw - 720px),calc((100dvh - 64px) * 980 / 1330))}
       .home .weather-note{text-align:left;font-size:10.5px;max-width:min(calc(100vw - 720px),calc((100dvh - 64px) * 980 / 1330))}
       .wxd{position:absolute;left:0;right:0;bottom:30px;z-index:5;box-shadow:0 10px 30px rgba(0,0,0,0.55)}   /* 10일 예보는 지도 아래쪽 위에 겹쳐 띄움 */
-      .menu{grid-area:menu;align-self:center}
+      .menu{grid-area:menu;align-self:end}   /* 아래쪽에 붙여 오른쪽 위 배경 한라 마크가 보이게 */
       .page-wrap>.biz-info{grid-area:biz;align-self:end;margin:12px 0 0!important;padding:0!important;max-width:none!important;text-align:right!important;font-size:10.5px!important}
     }
   </style>
@@ -222,8 +222,8 @@
   const P = (lon, lat) => [(lon - M.lon0) * M.c * M.k, (M.lat0 - lat) * M.k];
   // 영업소 대표 도시(시청) 위치, 그 옆 지도 위 카드 가운데 자리(지도 단위 — 카드끼리 안 겹치게 정함)
   const OFF = {
-    '부산': { ll: [129.0756, 35.1796], card: [760, 1200] },
-    '울산': { ll: [129.3114, 35.5384], card: [860, 950] },
+    '부산': { ll: [129.0756, 35.1796], card: [748, 1150] },
+    '울산': { ll: [129.3114, 35.5384], card: [860, 900] },
     '경남동부': { ll: [128.6811, 35.2281], card: [493, 1067] },    // 경남서부와 같은 높이(창원 점 위에 겹침)
     '경남서부': { ll: [128.1076, 35.1800], card: [165, 1067] },    // 진주 왼쪽 위(진주 점을 덮음)
     '경북동부': { ll: [129.3435, 36.0190], card: [745, 635] },     // 포항 위
