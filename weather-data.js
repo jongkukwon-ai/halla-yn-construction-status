@@ -1,7 +1,7 @@
 // 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보·중기예보)
 const WEATHER = {
- "updated": "2026-12-28 14:20",
- "base": "12/28 14:00",
+ "updated": "2026-12-28 17:20",
+ "base": "12/28 17:00",
  "source": "기상청 단기예보",
  "regions": [
   {
@@ -23,7 +23,7 @@ const WEATHER = {
      "label": "내일",
      "dow": "화",
      "tmin": -1,
-     "tmax": 6,
+     "tmax": 7,
      "pop": 0,
      "wx": "맑음",
      "icon": "☀️"
@@ -42,8 +42,8 @@ const WEATHER = {
      "date": "2026-12-31",
      "label": "31(목)",
      "dow": "목",
-     "tmin": 4,
-     "tmax": 10,
+     "tmin": 3,
+     "tmax": 9,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -134,9 +134,9 @@ const WEATHER = {
      "date": "2026-12-29",
      "label": "내일",
      "dow": "화",
-     "tmin": -2,
+     "tmin": -1,
      "tmax": 7,
-     "pop": 0,
+     "pop": 20,
      "wx": "맑음",
      "icon": "☀️"
     },
@@ -147,15 +147,15 @@ const WEATHER = {
      "tmin": -3,
      "tmax": 9,
      "pop": 30,
-     "wx": "맑음",
-     "icon": "☀️"
+     "wx": "구름많음",
+     "icon": "⛅"
     },
     {
      "date": "2026-12-31",
      "label": "31(목)",
      "dow": "목",
      "tmin": 2,
-     "tmax": 10,
+     "tmax": 9,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -248,7 +248,7 @@ const WEATHER = {
      "dow": "화",
      "tmin": -2,
      "tmax": 6,
-     "pop": 0,
+     "pop": 20,
      "wx": "맑음",
      "icon": "☀️"
     },
@@ -259,15 +259,15 @@ const WEATHER = {
      "tmin": -4,
      "tmax": 7,
      "pop": 30,
-     "wx": "맑음",
-     "icon": "☀️"
+     "wx": "구름많음",
+     "icon": "⛅"
     },
     {
      "date": "2026-12-31",
      "label": "31(목)",
      "dow": "목",
      "tmin": 1,
-     "tmax": 9,
+     "tmax": 8,
      "pop": 60,
      "wx": "비/눈",
      "icon": "🌨️"
@@ -371,15 +371,15 @@ const WEATHER = {
      "tmin": -5,
      "tmax": 7,
      "pop": 30,
-     "wx": "맑음",
-     "icon": "☀️"
+     "wx": "구름많음",
+     "icon": "⛅"
     },
     {
      "date": "2026-12-31",
      "label": "31(목)",
      "dow": "목",
      "tmin": 0,
-     "tmax": 8,
+     "tmax": 7,
      "pop": 60,
      "wx": "비/눈",
      "icon": "🌨️"
@@ -491,7 +491,7 @@ const WEATHER = {
      "label": "31(목)",
      "dow": "목",
      "tmin": -1,
-     "tmax": 8,
+     "tmax": 7,
      "pop": 60,
      "wx": "비",
      "icon": "🌧️"
@@ -583,8 +583,8 @@ const WEATHER = {
      "label": "내일",
      "dow": "화",
      "tmin": -3,
-     "tmax": 4,
-     "pop": 0,
+     "tmax": 5,
+     "pop": 30,
      "wx": "맑음",
      "icon": "☀️"
     },
@@ -595,15 +595,15 @@ const WEATHER = {
      "tmin": -5,
      "tmax": 6,
      "pop": 30,
-     "wx": "맑음",
-     "icon": "☀️"
+     "wx": "구름많음",
+     "icon": "⛅"
     },
     {
      "date": "2026-12-31",
      "label": "31(목)",
      "dow": "목",
      "tmin": 0,
-     "tmax": 6,
+     "tmax": 5,
      "pop": 60,
      "wx": "비/눈",
      "icon": "🌨️"
