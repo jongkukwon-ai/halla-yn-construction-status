@@ -1,7 +1,7 @@
 // 영업소 권역 날씨 — .github/scripts/update_weather.py가 매시간 자동 갱신 (기상청 단기예보·중기예보)
 const WEATHER = {
- "updated": "2026-12-31 11:20",
- "base": "12/31 11:00",
+ "updated": "2026-12-31 14:20",
+ "base": "12/31 14:00",
  "source": "기상청 단기예보",
  "regions": [
   {
@@ -14,9 +14,9 @@ const WEATHER = {
      "dow": "목",
      "tmin": 0,
      "tmax": 9,
-     "pop": 30,
-     "wx": "흐림",
-     "icon": "☁️"
+     "pop": 60,
+     "wx": "비",
+     "icon": "🌧️"
     },
     {
      "date": "2027-01-01",
@@ -59,7 +59,7 @@ const WEATHER = {
      "label": "오늘",
      "dow": "목",
      "tmin": -2,
-     "tmax": 10,
+     "tmax": 11,
      "pop": 30,
      "wx": "흐림",
      "icon": "☁️"
@@ -171,7 +171,7 @@ const WEATHER = {
      "label": "오늘",
      "dow": "목",
      "tmin": -2,
-     "tmax": 7,
+     "tmax": 8,
      "pop": 30,
      "wx": "흐림",
      "icon": "☁️"
@@ -283,7 +283,7 @@ const WEATHER = {
      "label": "오늘",
      "dow": "목",
      "tmin": -1,
-     "tmax": 7,
+     "tmax": 8,
      "pop": 30,
      "wx": "흐림",
      "icon": "☁️"
@@ -507,7 +507,7 @@ const WEATHER = {
      "label": "오늘",
      "dow": "목",
      "tmin": -1,
-     "tmax": 7,
+     "tmax": 8,
      "pop": 30,
      "wx": "흐림",
      "icon": "☁️"
