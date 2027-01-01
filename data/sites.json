@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 18:19",
+ "generated": "2027-01-01 09:29",
  "sites": [
   {
    "project_id": "YN-APT-0001",
@@ -982,8 +982,14 @@
    "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-11-18",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B5_done_passed",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공(예정)월이 지났는데 공사중 — 사용승인 확인 필요 — 준공 2026-12"
+    },
     {
      "code": "B8_planned_start_passed",
      "level": "info",
@@ -1140,7 +1146,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -3015,7 +3021,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-11-19",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -3316,7 +3322,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-11-18",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -3381,7 +3387,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-11-18",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -3440,7 +3446,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-18",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -4181,7 +4187,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-11-18",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -4458,7 +4464,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-11-10",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -5320,6 +5326,12 @@
      "msg": "날짜 형식이 표준(YYYY.MM)이 아님 — 2025 이전"
     },
     {
+     "code": "B5_done_passed",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공(예정)월이 지났는데 공사중 — 사용승인 확인 필요 — 준공 2026-12"
+    },
+    {
      "code": "S1_no_official_source",
      "level": "warn",
      "field": "start",
@@ -5805,7 +5817,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -6503,7 +6515,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -6733,7 +6745,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -7240,6 +7252,12 @@
      "msg": "날짜 형식이 표준(YYYY.MM)이 아님 — 「2023」 월 단위 아님"
     },
     {
+     "code": "B5_done_passed",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공(예정)월이 지났는데 공사중 — 사용승인 확인 필요 — 준공 2026-12"
+    },
+    {
      "code": "S1_no_official_source",
      "level": "warn",
      "field": "start",
@@ -7459,7 +7477,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -7558,7 +7576,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -7735,7 +7753,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-11-18",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -7788,7 +7806,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-11-18",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": [
@@ -10646,7 +10664,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-17",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -10711,7 +10729,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11233,8 +11251,14 @@
    "last_collected_at": "2026-12-20",
    "last_changed_at": "2026-12-21",
    "verified_at": null,
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
+    },
     {
      "code": "B8_planned_start_passed",
      "level": "info",
@@ -11284,7 +11308,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11349,7 +11373,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11402,7 +11426,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11467,7 +11491,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11532,7 +11556,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11603,7 +11627,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11674,7 +11698,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11745,7 +11769,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11816,7 +11840,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11859,7 +11883,8 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "롯데건설(리치고 기준",
+    "뉴스 교차검증 안 됨)"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -11887,7 +11912,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -11902,18 +11927,6 @@
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-06-30 · 연면적 284,945㎡"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 청약홈 공고·호갱노노 확인 전"
     }
    ]
   },
@@ -11958,7 +11971,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 용호2구역주택재개발 1,041세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -12023,7 +12036,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 용호동973번지공동주택 288세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -12088,7 +12101,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -12147,7 +12160,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 다대동구한진중공업부지주택건설사업 3,095세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -12212,7 +12225,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 구서동소규모재건축사업 285세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -12265,7 +12278,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -12324,7 +12337,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -12383,7 +12396,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -12442,10 +12455,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2027-01-20 · 연면적 42,787㎡"
+    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -12501,10 +12520,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2027-01-11 · 연면적 188,120㎡"
+    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -12560,7 +12585,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -12631,7 +12656,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -12702,7 +12727,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -12733,13 +12758,13 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "HL"
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2025.12",
-    "ym": "2025-12",
-    "precision": "month"
+    "text": "미확인",
+    "ym": null,
+    "precision": null
    },
    "expected_completion_date": {
     "text": "2028.12",
@@ -12761,27 +12786,15 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 평리4구역한라비발디 1,151세대",
    "verification_status": "확인 필요",
    "issues": [
     {
-     "code": "B4_imminent_past_start",
+     "code": "B6_start_unknown",
      "level": "warn",
-     "field": "status",
-     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2025-12"
-    },
-    {
-     "code": "B8_planned_start_passed",
-     "level": "info",
      "field": "start",
-     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2025-12-31 · 연면적 167,117㎡"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
+     "msg": "착공 미확인"
     }
    ]
   },
@@ -12826,7 +12839,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 서봉덕재개발 538세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -12891,10 +12904,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
+    },
     {
      "code": "B8_planned_start_passed",
      "level": "info",
@@ -12956,7 +12975,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -13015,7 +13034,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -13086,10 +13105,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
+    },
     {
      "code": "B8_planned_start_passed",
      "level": "info",
@@ -13151,7 +13176,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 황금동파크드림 140세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -13204,7 +13229,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 수성지구2차우방타운재건축 705세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -13269,10 +13294,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
+    },
     {
      "code": "B8_planned_start_passed",
      "level": "info",
@@ -13334,7 +13365,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -13393,7 +13424,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 명지파크가로주택정비사업 270세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -13458,7 +13489,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -13529,7 +13560,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -13600,7 +13631,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 포항신도시지구도시개발사업B1블록 1,809세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -13665,7 +13696,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -13736,7 +13767,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 구미괴평송림지구공동주택 1,171세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -13789,7 +13820,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -13860,7 +13891,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 형곡센트럴아테라 770세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -13919,7 +13950,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -13990,7 +14021,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -14061,7 +14092,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -14132,7 +14163,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 경산상방공원호반써밋2단지 1,101세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -14197,7 +14228,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -14268,7 +14299,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 칠곡북삼도시개발사업구역A-2BL 1,313세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -14333,7 +14364,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 경북도청푸르지오퍼스티온 1,165세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -14392,7 +14423,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -14463,7 +14494,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -14534,7 +14565,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -14605,10 +14636,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 상남푸르지오퍼스티엘 728세대",
    "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2027-01-02 · 연면적 119,570㎡"
+    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -14658,7 +14695,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -14689,7 +14726,7 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "한신공영"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -14717,7 +14754,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -14732,18 +14769,6 @@
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-02-27 · 연면적 303,111㎡"
-    },
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "V1_portal_unverified",
-     "level": "warn",
-     "field": "name",
-     "msg": "자동 추가 현장 — 청약홈 공고·호갱노노 확인 전"
     }
    ]
   },
@@ -14788,10 +14813,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2027-01-01 · 연면적 84,315㎡"
+    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -14847,10 +14878,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2027-01-01 · 연면적 244,879㎡"
+    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -14906,10 +14943,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2027-01-01 · 연면적 53,036㎡"
+    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -14965,10 +15008,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2027-01-01 · 연면적 204,832㎡"
+    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -15024,7 +15073,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -15067,7 +15116,8 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인"
+    "SGC이테크건설",
+    "이수건설"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -15095,17 +15145,10 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 경화구역재개발 1,415세대",
-   "verification_status": "확인 필요",
-   "issues": [
-    {
-     "code": "D1_builder_unknown",
-     "level": "warn",
-     "field": "builder",
-     "msg": "시공사 미확인 — 미확인"
-    }
-   ]
+   "verification_status": "검증 완료",
+   "issues": []
   },
   {
    "project_id": "YN-APT-0259",
@@ -15148,7 +15191,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -15213,7 +15256,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "청약홈 2026-12-21 · 사천선인지구 S4블록 (공급위치 경상남도 사천시 사천선인 공공주택지구 S-4BL, 입주자모집공고 2026-11-26)",
    "verification_status": "확인 필요",
    "issues": [
@@ -15272,7 +15315,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -15331,7 +15374,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-17 · 주촌힐스테이트 878세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -15396,7 +15439,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -15405,6 +15448,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2027-01-27 · 연면적 85,286㎡"
     },
     {
      "code": "D1_builder_unknown",
@@ -15461,7 +15510,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -15532,7 +15581,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -15603,7 +15652,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-14",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -15674,10 +15723,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "청약홈 2026-12-21 · 트리븐 가흥 (공급위치 경상북도 영주시 가흥동 1059-10 일원, 입주자모집공고 2026-11-27)",
-   "verification_status": "검증 완료",
+   "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
+    },
     {
      "code": "B8_planned_start_passed",
      "level": "info",
@@ -15727,10 +15782,16 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
+    {
+     "code": "B8_planned_start_passed",
+     "level": "info",
+     "field": "start",
+     "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2027-01-31 · 연면적 84,436㎡"
+    },
     {
      "code": "D1_builder_unknown",
      "level": "warn",
@@ -15786,7 +15847,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 범일3-1구역재개발(범일동 830-100)",
    "verification_status": "확인 필요",
    "issues": [
@@ -15795,6 +15856,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -15858,7 +15925,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 가야1구역재개발정비사업(가야동 410, 1840세대)",
    "verification_status": "확인 필요",
    "issues": [
@@ -15867,6 +15934,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -15924,7 +15997,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 가야1구역재개발정비사업(가야동 410, 1840세대)",
    "verification_status": "확인 필요",
    "issues": [
@@ -15933,6 +16006,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -15989,7 +16068,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 범천동1090-61일원공동주택 518세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -16060,7 +16139,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 시민공원비스타동원2차(부암동 314-1)",
    "verification_status": "확인 필요",
    "issues": [
@@ -16069,6 +16148,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -16125,7 +16210,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -16134,6 +16219,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -16196,7 +16287,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -16273,7 +16364,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 수안동반도보라맨션재건축(수안동 106-1)",
    "verification_status": "확인 필요",
    "issues": [
@@ -16344,7 +16435,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 부산온천2차가로주택정비사업(온천동 1376-5, 쌍용건설)",
    "verification_status": "확인 필요",
    "issues": [
@@ -16415,7 +16506,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 부산대연2가로주택정비사업(대연동 1492-11)",
    "verification_status": "확인 필요",
    "issues": [
@@ -16480,7 +16571,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 문현5차공동주택(문현동 1019-21) 557세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -16489,6 +16580,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -16545,7 +16642,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 문현3구역재개발(문현동 557, 두산건설) 2,466세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -16610,7 +16707,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 문현3구역재개발(문현동 557, 두산건설) 2,466세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -16675,7 +16772,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 문현3구역재개발(문현동 557, 두산건설) 2,466세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -16740,7 +16837,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 문현3구역재개발(문현동 557, 두산건설) 2,466세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -16805,7 +16902,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 문현3구역재개발(문현동 557, 두산건설) 2,466세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -16870,7 +16967,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 문현3구역재개발(문현동 557, 두산건설) 2,466세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -16935,7 +17032,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 문현3구역재개발(문현동 557, 두산건설) 2,466세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -17000,7 +17097,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -17083,7 +17180,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 부산외대부지공동주택(우암동 51-3) 2,454세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -17160,7 +17257,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 구포강변뷰지역주택조합주상복합 350세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -17237,7 +17334,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 재송동산74-3일원공동주택 110세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -17314,7 +17411,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 좌동1360번지 534세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -17391,7 +17488,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -17400,6 +17497,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -17468,7 +17571,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -17539,7 +17642,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -17616,7 +17719,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 부곡동812-1번지소규모재건축 181세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -17687,7 +17790,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -17764,7 +17867,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -17841,7 +17944,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 명지지구B-14(명지동 987-2) 1,134세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -17918,7 +18021,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18001,7 +18104,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18072,7 +18175,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18149,7 +18252,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 화목타운소규모재건축(남천동 47-1)",
    "verification_status": "확인 필요",
    "issues": [
@@ -18214,7 +18317,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18291,7 +18394,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18368,7 +18471,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18445,7 +18548,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18454,6 +18557,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -18516,7 +18625,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18599,7 +18708,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 대구칠성동주상복합2차힐스테이트(칠성동2가 378-21) 630세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -18670,7 +18779,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18747,7 +18856,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18824,7 +18933,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18901,7 +19010,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -18972,7 +19081,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -19049,7 +19158,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -19058,6 +19167,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -19120,7 +19235,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -19197,7 +19312,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -19274,7 +19389,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -19357,7 +19472,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 야음동공동주택(야음동 368-6) 244세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -19434,7 +19549,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -19443,6 +19558,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -19505,7 +19626,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 울산광역시북구신천동158-12신축공사 1,238세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -19576,7 +19697,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -19585,6 +19706,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -19647,7 +19774,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -19730,7 +19857,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 힐스테이트울산역리버포레 436세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -19801,7 +19928,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · KTX울산역복합특화단지A3블록 1,320세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -19810,6 +19937,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -19866,7 +19999,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 청량읍덕하리공동주택(덕하리 465-3) 631세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -19937,7 +20070,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 대잠동행복2단지재건축(대잠동 780-150)",
    "verification_status": "확인 필요",
    "issues": [
@@ -20008,7 +20141,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -20091,7 +20224,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 송현1주공아파트재건축(송현동 271)",
    "verification_status": "확인 필요",
    "issues": [
@@ -20162,7 +20295,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -20245,7 +20378,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -20254,6 +20387,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -20322,7 +20461,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -20406,7 +20545,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 창원행정타운푸르지오데시앙(회성동 396, 시행 창원디앤티)",
    "verification_status": "확인 필요",
    "issues": [
@@ -20415,6 +20554,12 @@
      "level": "warn",
      "field": "done",
      "msg": "준공 미확인"
+    },
+    {
+     "code": "B4_imminent_past_start",
+     "level": "warn",
+     "field": "status",
+     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-12"
     },
     {
      "code": "S1_no_official_source",
@@ -20471,7 +20616,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 김해시삼계동공동주택(삼계동 1518) 673세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -20542,7 +20687,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -20619,7 +20764,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 밀양내이3지구1BL-2LT 705세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -20696,7 +20841,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -20779,7 +20924,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -20856,7 +21001,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -20939,7 +21084,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "호갱노노 2026-12-21 · 해운대구중동공동주택(중동 1752) 642세대",
    "verification_status": "확인 필요",
    "issues": [
@@ -21016,7 +21161,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-21",
+   "last_changed_at": "2027-01-01",
    "verified_at": "청약홈 2026-12-21 · 대신 해모로 클래시움 (공급위치 부산광역시 서구 서대신동3가 662번지 일원, 입주자모집공고 2026-12-11)",
    "verification_status": "확인 필요",
    "issues": [
@@ -21072,7 +21217,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": []
@@ -21118,7 +21263,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": []
@@ -21160,7 +21305,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21221,7 +21366,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21236,54 +21381,6 @@
   {
    "project_id": "YN-SOC-0005",
    "no": 5,
-   "project_name": "양산선(부산 도시철도 노포~양산)",
-   "project_type": "철도",
-   "province": "부산",
-   "city": "금정구·양산시",
-   "district": null,
-   "address": null,
-   "latitude": null,
-   "longitude": null,
-   "developer": null,
-   "contractor": [
-    "1",
-    "2공구(노포역~사송지구~양산시청",
-    "7.842km) 대우건설",
-    "3공구(양산시청~양산종합운동장",
-    "1.793km) DL건설",
-    "4공구(양산종합운동장~북정동",
-    "1.796km) 태영건설"
-   ],
-   "approval_number": null,
-   "construction_start_date": {
-    "text": "2018.03",
-    "ym": "2018-03",
-    "precision": "month"
-   },
-   "expected_completion_date": {
-    "text": "2026.12",
-    "ym": "2026-12",
-    "precision": "month"
-   },
-   "project_scale": {
-    "value": 11.43,
-    "unit": "km",
-    "text": "경전철 4개 공구, 노포역(1호선)~양산 북정역"
-   },
-   "project_status": "공사중",
-   "source_information": {
-    "all": "manual"
-   },
-   "first_collected_at": null,
-   "last_collected_at": null,
-   "last_changed_at": "2026-11-01",
-   "verified_at": null,
-   "verification_status": "검증 완료",
-   "issues": []
-  },
-  {
-   "project_id": "YN-SOC-0006",
-   "no": 6,
    "project_name": "대구 북부경찰서 신청사",
    "project_type": "관공서",
    "province": "대구",
@@ -21318,7 +21415,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21327,18 +21424,12 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인(설계 진행 중으로 시공사 선정 전)"
-    },
-    {
-     "code": "G1_stale",
-     "level": "warn",
-     "field": "status",
-     "msg": "갱신 주기를 넘김 — 최신 확인 필요 — 마지막 수정 2026-10-12, 「착공임박」 갱신 주기 45일"
     }
    ]
   },
   {
-   "project_id": "YN-SOC-0007",
-   "no": 7,
+   "project_id": "YN-SOC-0006",
+   "no": 6,
    "project_name": "부산대병원 글로벌 허브 메디컬센터",
    "project_type": "공공시설",
    "province": "부산",
@@ -21373,7 +21464,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21386,8 +21477,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0008",
-   "no": 8,
+   "project_id": "YN-SOC-0007",
+   "no": 7,
    "project_name": "로얄러셀스쿨 부산캠퍼스",
    "project_type": "공공시설",
    "province": "부산",
@@ -21422,7 +21513,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21435,8 +21526,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0009",
-   "no": 9,
+   "project_id": "YN-SOC-0008",
+   "no": 8,
    "project_name": "대구~경북 광역철도",
    "project_type": "철도",
    "province": "경북",
@@ -21471,7 +21562,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21490,8 +21581,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0010",
-   "no": 10,
+   "project_id": "YN-SOC-0009",
+   "no": 9,
    "project_name": "경북 제6차 국도·국지도 건설계획 5개 사업",
    "project_type": "도로",
    "province": "경북",
@@ -21526,7 +21617,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21551,8 +21642,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0011",
-   "no": 11,
+   "project_id": "YN-SOC-0010",
+   "no": 10,
    "project_name": "울산 신현교차로~(구)강동중학교 도로 확장공사",
    "project_type": "도로",
    "province": "울산",
@@ -21574,9 +21665,9 @@
     "precision": "year"
    },
    "expected_completion_date": {
-    "text": "2026.12",
-    "ym": "2026-12",
-    "precision": "month"
+    "text": "미확인",
+    "ym": null,
+    "precision": null
    },
    "project_scale": {
     "value": null,
@@ -21589,14 +21680,21 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
-   "verification_status": "검증 완료",
-   "issues": []
+   "verification_status": "확인 필요",
+   "issues": [
+    {
+     "code": "B7_done_unknown",
+     "level": "warn",
+     "field": "done",
+     "msg": "준공 미확인"
+    }
+   ]
   },
   {
-   "project_id": "YN-SOC-0012",
-   "no": 12,
+   "project_id": "YN-SOC-0011",
+   "no": 11,
    "project_name": "울산 제2명촌교",
    "project_type": "교량",
    "province": "울산",
@@ -21631,7 +21729,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21644,8 +21742,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0013",
-   "no": 13,
+   "project_id": "YN-SOC-0012",
+   "no": 12,
    "project_name": "거제~마산 국도5호선",
    "project_type": "도로",
    "province": "경남",
@@ -21680,7 +21778,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21699,8 +21797,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0014",
-   "no": 14,
+   "project_id": "YN-SOC-0013",
+   "no": 13,
    "project_name": "경북 공공도서관 건립사업(영천·칠곡 등 9곳)",
    "project_type": "공공시설",
    "province": "경북",
@@ -21735,7 +21833,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21748,8 +21846,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0015",
-   "no": 15,
+   "project_id": "YN-SOC-0014",
+   "no": 14,
    "project_name": "대구시 신청사",
    "project_type": "관공서",
    "province": "대구",
@@ -21763,7 +21861,7 @@
     "미확인(시공사는 연내 별도 발주 예정",
     "설계는 나우동인건축",
     "에이앤유디자인그룹",
-    "기단건축사사무소 컨소시엄 'FORETscape' 당선작 선정)"
+    "기단건축사사무소 컨소시엄 「FORETscape」 당선작 선정)"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -21787,7 +21885,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21800,8 +21898,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0016",
-   "no": 16,
+   "project_id": "YN-SOC-0015",
+   "no": 15,
    "project_name": "대구산업선철도",
    "project_type": "철도",
    "province": "대구",
@@ -21840,14 +21938,14 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": []
   },
   {
-   "project_id": "YN-SOC-0017",
-   "no": 17,
+   "project_id": "YN-SOC-0016",
+   "no": 16,
    "project_name": "김해~밀양 고속도로",
    "project_type": "도로",
    "province": "경남",
@@ -21882,7 +21980,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21901,8 +21999,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0018",
-   "no": 18,
+   "project_id": "YN-SOC-0017",
+   "no": 17,
    "project_name": "사천~진주 정촌~축동 도로(국도33호선)",
    "project_type": "도로",
    "province": "경남",
@@ -21937,7 +22035,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -21962,8 +22060,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0019",
-   "no": 19,
+   "project_id": "YN-SOC-0018",
+   "no": 18,
    "project_name": "통영 한산대첩교(국도5호선 도남~한산)",
    "project_type": "교량",
    "province": "경남",
@@ -21998,7 +22096,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22023,8 +22121,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0020",
-   "no": 20,
+   "project_id": "YN-SOC-0019",
+   "no": 19,
    "project_name": "경남 국도·국지도 개량·신설 4개 사업(통영·고성·하동·함안 등)",
    "project_type": "도로",
    "province": "경남",
@@ -22059,7 +22157,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22084,8 +22182,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0021",
-   "no": 21,
+   "project_id": "YN-SOC-0020",
+   "no": 20,
    "project_name": "부산 반송터널(부산외곽순환도로 미연결 구간)",
    "project_type": "도로",
    "province": "부산",
@@ -22121,7 +22219,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22134,8 +22232,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0022",
-   "no": 22,
+   "project_id": "YN-SOC-0021",
+   "no": 21,
    "project_name": "부산 정관선(도시철도)",
    "project_type": "철도",
    "province": "부산",
@@ -22170,7 +22268,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-10-12",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22183,8 +22281,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0023",
-   "no": 23,
+   "project_id": "YN-SOC-0022",
+   "no": 22,
    "project_name": "경남권 공공어린이재활병원(넥슨어린이재활병원)",
    "project_type": "공공시설",
    "province": "경남",
@@ -22219,7 +22317,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22232,8 +22330,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0024",
-   "no": 24,
+   "project_id": "YN-SOC-0023",
+   "no": 23,
    "project_name": "서부경남 공공병원(서부의료원)",
    "project_type": "공공시설",
    "province": "경남",
@@ -22248,14 +22346,14 @@
    ],
    "approval_number": null,
    "construction_start_date": {
-    "text": "2026.11(목표)",
-    "ym": "2026-11",
-    "precision": "month"
+    "text": "2027 상반기(연기)",
+    "ym": "2027-06",
+    "precision": "half"
    },
    "expected_completion_date": {
-    "text": "2029 하반기(개원 전망)",
-    "ym": "2029-12",
-    "precision": "half"
+    "text": "2030(개원 전망, 순연)",
+    "ym": "2030-12",
+    "precision": "year"
    },
    "project_scale": {
     "value": null,
@@ -22268,7 +22366,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-11-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22277,18 +22375,12 @@
      "level": "warn",
      "field": "builder",
      "msg": "시공사 미확인 — 미확인"
-    },
-    {
-     "code": "G1_stale",
-     "level": "warn",
-     "field": "status",
-     "msg": "갱신 주기를 넘김 — 최신 확인 필요 — 마지막 수정 2026-11-01, 「착공임박」 갱신 주기 45일"
     }
    ]
   },
   {
-   "project_id": "YN-SOC-0025",
-   "no": 25,
+   "project_id": "YN-SOC-0024",
+   "no": 24,
    "project_name": "창원 북면~창녕 부곡 국도79호선(온천대교)",
    "project_type": "도로",
    "province": "경남",
@@ -22315,7 +22407,7 @@
    "project_scale": {
     "value": 6.4,
     "unit": "km",
-    "text": "2차로 신설, 가칭 '온천대교' 포함, 단절된 국도79호선 연결"
+    "text": "2차로 신설, 가칭 「온천대교」 포함, 단절된 국도79호선 연결"
    },
    "project_status": "중기예정",
    "source_information": {
@@ -22323,7 +22415,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22348,8 +22440,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0026",
-   "no": 26,
+   "project_id": "YN-SOC-0025",
+   "no": 25,
    "project_name": "함양 백전~서하 국지도37호선 개량",
    "project_type": "도로",
    "province": "경남",
@@ -22384,7 +22476,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22409,8 +22501,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0027",
-   "no": 27,
+   "project_id": "YN-SOC-0026",
+   "no": 26,
    "project_name": "조야~동명 광역도로(조야대교)",
    "project_type": "도로",
    "province": "대구",
@@ -22446,7 +22538,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22459,8 +22551,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0028",
-   "no": 28,
+   "project_id": "YN-SOC-0027",
+   "no": 27,
    "project_name": "남부내륙철도(김천~거제)",
    "project_type": "철도",
    "province": "경남",
@@ -22480,10 +22572,10 @@
     "8-2공구 쌍용건설",
     "6-1공구 금광기업",
     "6-2공구 HL디앤아이한라",
-    "8-1공구 두산건설 등",
-    "1",
-    "7",
-    "9공구는 2026년 추가 발주 진행 중)"
+    "8-1공구 두산건설",
+    "1공구 계룡건설",
+    "7공구 태영건설",
+    "9공구 쌍용건설)"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -22507,14 +22599,14 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "검증 완료",
    "issues": []
   },
   {
-   "project_id": "YN-SOC-0029",
-   "no": 29,
+   "project_id": "YN-SOC-0028",
+   "no": 28,
    "project_name": "구미~군위 고속도로",
    "project_type": "도로",
    "province": "경북",
@@ -22549,7 +22641,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22574,8 +22666,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0030",
-   "no": 30,
+   "project_id": "YN-SOC-0029",
+   "no": 29,
    "project_name": "부산 해운대경찰서 신청사",
    "project_type": "관공서",
    "province": "부산",
@@ -22610,7 +22702,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22623,8 +22715,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0031",
-   "no": 31,
+   "project_id": "YN-SOC-0030",
+   "no": 30,
    "project_name": "포항북부소방서 신청사",
    "project_type": "관공서",
    "province": "경북",
@@ -22659,7 +22751,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22678,8 +22770,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0032",
-   "no": 32,
+   "project_id": "YN-SOC-0031",
+   "no": 31,
    "project_name": "해양수산부 신청사",
    "project_type": "관공서",
    "province": "부산",
@@ -22704,9 +22796,9 @@
     "precision": "year"
    },
    "project_scale": {
-    "value": null,
-    "unit": null,
-    "text": "북항 1단계 재개발 부지(약 72,000㎡) 내 신축"
+    "value": 72456,
+    "unit": "㎡",
+    "text": "북항 1단계 재개발구역 해양클러스터 E-1-1 부지 내 신축"
    },
    "project_status": "인허가진행",
    "source_information": {
@@ -22714,7 +22806,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22733,8 +22825,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0033",
-   "no": 33,
+   "project_id": "YN-SOC-0032",
+   "no": 32,
    "project_name": "울산외곽순환고속도로",
    "project_type": "도로",
    "province": "울산",
@@ -22745,8 +22837,8 @@
    "longitude": null,
    "developer": null,
    "contractor": [
-    "미확인(구간별 공구 분할",
-    "업체명 확인 안 됨)"
+    "미확인(3개 공구 분할발주",
+    "공구별 업체명 확인 안 됨)"
    ],
    "approval_number": null,
    "construction_start_date": {
@@ -22770,7 +22862,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22778,13 +22870,13 @@
      "code": "D1_builder_unknown",
      "level": "warn",
      "field": "builder",
-     "msg": "시공사 미확인 — 미확인(구간별 공구 분할, 업체명 확인 안 됨)"
+     "msg": "시공사 미확인 — 미확인(3개 공구 분할발주, 공구별 업체명 확인 안 됨)"
     }
    ]
   },
   {
-   "project_id": "YN-SOC-0034",
-   "no": 34,
+   "project_id": "YN-SOC-0033",
+   "no": 33,
    "project_name": "울산 도시철도 1호선(수소전기트램)",
    "project_type": "철도",
    "province": "울산",
@@ -22821,7 +22913,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [
@@ -22834,8 +22926,8 @@
    ]
   },
   {
-   "project_id": "YN-SOC-0035",
-   "no": 35,
+   "project_id": "YN-SOC-0034",
+   "no": 34,
    "project_name": "서부산의료원",
    "project_type": "공공시설",
    "province": "부산",
@@ -22870,7 +22962,7 @@
    },
    "first_collected_at": null,
    "last_collected_at": null,
-   "last_changed_at": "2026-12-01",
+   "last_changed_at": "2027-01-01",
    "verified_at": null,
    "verification_status": "확인 필요",
    "issues": [

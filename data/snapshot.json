@@ -5170,7 +5170,8 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "롯데건설(리치고 기준",
+   "뉴스 교차검증 안 됨)"
   ],
   "construction_start_date": {
    "text": "2026.06",
@@ -5520,12 +5521,12 @@
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인"
+   "HL"
   ],
   "construction_start_date": {
-   "text": "2025.12",
-   "ym": "2025-12",
-   "precision": "month"
+   "text": "미확인",
+   "ym": null,
+   "precision": null
   },
   "expected_completion_date": {
    "text": "2028.12",
@@ -6270,7 +6271,7 @@
   "district": "마산합포구",
   "developer": null,
   "contractor": [
-   "미확인"
+   "한신공영"
   ],
   "construction_start_date": {
    "text": "2026.02",
@@ -6420,7 +6421,8 @@
   "district": "진해구",
   "developer": null,
   "contractor": [
-   "미확인"
+   "SGC이테크건설",
+   "이수건설"
   ],
   "construction_start_date": {
    "text": "2027.03(예정)",
@@ -8601,38 +8603,6 @@
   "project_status": "착공예정"
  },
  "YN-SOC-0005": {
-  "project_name": "양산선(부산 도시철도 노포~양산)",
-  "province": "부산",
-  "city": "금정구·양산시",
-  "district": null,
-  "developer": null,
-  "contractor": [
-   "1",
-   "2공구(노포역~사송지구~양산시청",
-   "7.842km) 대우건설",
-   "3공구(양산시청~양산종합운동장",
-   "1.793km) DL건설",
-   "4공구(양산종합운동장~북정동",
-   "1.796km) 태영건설"
-  ],
-  "construction_start_date": {
-   "text": "2018.03",
-   "ym": "2018-03",
-   "precision": "month"
-  },
-  "expected_completion_date": {
-   "text": "2026.12",
-   "ym": "2026-12",
-   "precision": "month"
-  },
-  "project_scale": {
-   "value": 11.43,
-   "unit": "km",
-   "text": "경전철 4개 공구, 노포역(1호선)~양산 북정역"
-  },
-  "project_status": "공사중"
- },
- "YN-SOC-0006": {
   "project_name": "대구 북부경찰서 신청사",
   "province": "대구",
   "city": "북구",
@@ -8658,7 +8628,7 @@
   },
   "project_status": "착공임박"
  },
- "YN-SOC-0007": {
+ "YN-SOC-0006": {
   "project_name": "부산대병원 글로벌 허브 메디컬센터",
   "province": "부산",
   "city": "서구",
@@ -8684,7 +8654,7 @@
   },
   "project_status": "중기예정"
  },
- "YN-SOC-0008": {
+ "YN-SOC-0007": {
   "project_name": "로얄러셀스쿨 부산캠퍼스",
   "province": "부산",
   "city": "강서구",
@@ -8710,7 +8680,7 @@
   },
   "project_status": "공사중"
  },
- "YN-SOC-0009": {
+ "YN-SOC-0008": {
   "project_name": "대구~경북 광역철도",
   "province": "경북",
   "city": "군위군·의성군(대구~구미",
@@ -8736,7 +8706,7 @@
   },
   "project_status": "중기예정"
  },
- "YN-SOC-0010": {
+ "YN-SOC-0009": {
   "project_name": "경북 제6차 국도·국지도 건설계획 5개 사업",
   "province": "경북",
   "city": "울릉군·포항시·안동시·상주시",
@@ -8762,7 +8732,7 @@
   },
   "project_status": "중기예정"
  },
- "YN-SOC-0011": {
+ "YN-SOC-0010": {
   "project_name": "울산 신현교차로~(구)강동중학교 도로 확장공사",
   "province": "울산",
   "city": "북구",
@@ -8779,9 +8749,9 @@
    "precision": "year"
   },
   "expected_completion_date": {
-   "text": "2026.12",
-   "ym": "2026-12",
-   "precision": "month"
+   "text": "미확인",
+   "ym": null,
+   "precision": null
   },
   "project_scale": {
    "value": null,
@@ -8790,7 +8760,7 @@
   },
   "project_status": "공사중"
  },
- "YN-SOC-0012": {
+ "YN-SOC-0011": {
   "project_name": "울산 제2명촌교",
   "province": "울산",
   "city": "중구·남구",
@@ -8816,7 +8786,7 @@
   },
   "project_status": "착공예정"
  },
- "YN-SOC-0013": {
+ "YN-SOC-0012": {
   "project_name": "거제~마산 국도5호선",
   "province": "경남",
   "city": "창원",
@@ -8842,7 +8812,7 @@
   },
   "project_status": "착공예정"
  },
- "YN-SOC-0014": {
+ "YN-SOC-0013": {
   "project_name": "경북 공공도서관 건립사업(영천·칠곡 등 9곳)",
   "province": "경북",
   "city": "영천시·칠곡군",
@@ -8868,7 +8838,7 @@
   },
   "project_status": "공사중"
  },
- "YN-SOC-0015": {
+ "YN-SOC-0014": {
   "project_name": "대구시 신청사",
   "province": "대구",
   "city": "달서구(두류정수장",
@@ -8878,7 +8848,7 @@
    "미확인(시공사는 연내 별도 발주 예정",
    "설계는 나우동인건축",
    "에이앤유디자인그룹",
-   "기단건축사사무소 컨소시엄 'FORETscape' 당선작 선정)"
+   "기단건축사사무소 컨소시엄 「FORETscape」 당선작 선정)"
   ],
   "construction_start_date": {
    "text": "2027년 말 이후(설계 지연)",
@@ -8897,7 +8867,7 @@
   },
   "project_status": "착공예정"
  },
- "YN-SOC-0016": {
+ "YN-SOC-0015": {
   "project_name": "대구산업선철도",
   "province": "대구",
   "city": "서구·달서구",
@@ -8927,7 +8897,7 @@
   },
   "project_status": "공사중"
  },
- "YN-SOC-0017": {
+ "YN-SOC-0016": {
   "project_name": "김해~밀양 고속도로",
   "province": "경남",
   "city": "김해시",
@@ -8953,7 +8923,7 @@
   },
   "project_status": "중기예정"
  },
- "YN-SOC-0018": {
+ "YN-SOC-0017": {
   "project_name": "사천~진주 정촌~축동 도로(국도33호선)",
   "province": "경남",
   "city": "사천시",
@@ -8979,7 +8949,7 @@
   },
   "project_status": "중기예정"
  },
- "YN-SOC-0019": {
+ "YN-SOC-0018": {
   "project_name": "통영 한산대첩교(국도5호선 도남~한산)",
   "province": "경남",
   "city": "통영시",
@@ -9005,7 +8975,7 @@
   },
   "project_status": "중기예정"
  },
- "YN-SOC-0020": {
+ "YN-SOC-0019": {
   "project_name": "경남 국도·국지도 개량·신설 4개 사업(통영·고성·하동·함안 등)",
   "province": "경남",
   "city": "통영시·고성군·하동군·함안군·의령군·밀양시·창녕군",
@@ -9031,7 +9001,7 @@
   },
   "project_status": "중기예정"
  },
- "YN-SOC-0021": {
+ "YN-SOC-0020": {
   "project_name": "부산 반송터널(부산외곽순환도로 미연결 구간)",
   "province": "부산",
   "city": "해운대구",
@@ -9058,7 +9028,7 @@
   },
   "project_status": "중기예정"
  },
- "YN-SOC-0022": {
+ "YN-SOC-0021": {
   "project_name": "부산 정관선(도시철도)",
   "province": "부산",
   "city": "기장군",
@@ -9084,7 +9054,7 @@
   },
   "project_status": "인허가진행"
  },
- "YN-SOC-0023": {
+ "YN-SOC-0022": {
   "project_name": "경남권 공공어린이재활병원(넥슨어린이재활병원)",
   "province": "경남",
   "city": "창원시",
@@ -9110,7 +9080,7 @@
   },
   "project_status": "공사중"
  },
- "YN-SOC-0024": {
+ "YN-SOC-0023": {
   "project_name": "서부경남 공공병원(서부의료원)",
   "province": "경남",
   "city": "진주시",
@@ -9120,14 +9090,14 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2026.11(목표)",
-   "ym": "2026-11",
-   "precision": "month"
+   "text": "2027 상반기(연기)",
+   "ym": "2027-06",
+   "precision": "half"
   },
   "expected_completion_date": {
-   "text": "2029 하반기(개원 전망)",
-   "ym": "2029-12",
-   "precision": "half"
+   "text": "2030(개원 전망, 순연)",
+   "ym": "2030-12",
+   "precision": "year"
   },
   "project_scale": {
    "value": null,
@@ -9136,7 +9106,7 @@
   },
   "project_status": "착공임박"
  },
- "YN-SOC-0025": {
+ "YN-SOC-0024": {
   "project_name": "창원 북면~창녕 부곡 국도79호선(온천대교)",
   "province": "경남",
   "city": "창원시",
@@ -9158,11 +9128,11 @@
   "project_scale": {
    "value": 6.4,
    "unit": "km",
-   "text": "2차로 신설, 가칭 '온천대교' 포함, 단절된 국도79호선 연결"
+   "text": "2차로 신설, 가칭 「온천대교」 포함, 단절된 국도79호선 연결"
   },
   "project_status": "중기예정"
  },
- "YN-SOC-0026": {
+ "YN-SOC-0025": {
   "project_name": "함양 백전~서하 국지도37호선 개량",
   "province": "경남",
   "city": "함양군",
@@ -9188,7 +9158,7 @@
   },
   "project_status": "중기예정"
  },
- "YN-SOC-0027": {
+ "YN-SOC-0026": {
   "project_name": "조야~동명 광역도로(조야대교)",
   "province": "대구",
   "city": "북구",
@@ -9215,7 +9185,7 @@
   },
   "project_status": "공사중"
  },
- "YN-SOC-0028": {
+ "YN-SOC-0027": {
   "project_name": "남부내륙철도(김천~거제)",
   "province": "경남",
   "city": "김천시~성주군·합천군·의령군·진주시·고성군·통영시·거제시",
@@ -9231,10 +9201,10 @@
    "8-2공구 쌍용건설",
    "6-1공구 금광기업",
    "6-2공구 HL디앤아이한라",
-   "8-1공구 두산건설 등",
-   "1",
-   "7",
-   "9공구는 2026년 추가 발주 진행 중)"
+   "8-1공구 두산건설",
+   "1공구 계룡건설",
+   "7공구 태영건설",
+   "9공구 쌍용건설)"
   ],
   "construction_start_date": {
    "text": "2026.02.06",
@@ -9253,7 +9223,7 @@
   },
   "project_status": "공사중"
  },
- "YN-SOC-0029": {
+ "YN-SOC-0028": {
   "project_name": "구미~군위 고속도로",
   "province": "경북",
   "city": "구미시~군위군",
@@ -9279,7 +9249,7 @@
   },
   "project_status": "중기예정"
  },
- "YN-SOC-0030": {
+ "YN-SOC-0029": {
   "project_name": "부산 해운대경찰서 신청사",
   "province": "부산",
   "city": "해운대구",
@@ -9305,7 +9275,7 @@
   },
   "project_status": "착공임박"
  },
- "YN-SOC-0031": {
+ "YN-SOC-0030": {
   "project_name": "포항북부소방서 신청사",
   "province": "경북",
   "city": "포항시",
@@ -9331,7 +9301,7 @@
   },
   "project_status": "인허가진행"
  },
- "YN-SOC-0032": {
+ "YN-SOC-0031": {
   "project_name": "해양수산부 신청사",
   "province": "부산",
   "city": "동구",
@@ -9351,21 +9321,21 @@
    "precision": "year"
   },
   "project_scale": {
-   "value": null,
-   "unit": null,
-   "text": "북항 1단계 재개발 부지(약 72,000㎡) 내 신축"
+   "value": 72456,
+   "unit": "㎡",
+   "text": "북항 1단계 재개발구역 해양클러스터 E-1-1 부지 내 신축"
   },
   "project_status": "인허가진행"
  },
- "YN-SOC-0033": {
+ "YN-SOC-0032": {
   "project_name": "울산외곽순환고속도로",
   "province": "울산",
   "city": "울주군~북구",
   "district": null,
   "developer": null,
   "contractor": [
-   "미확인(구간별 공구 분할",
-   "업체명 확인 안 됨)"
+   "미확인(3개 공구 분할발주",
+   "공구별 업체명 확인 안 됨)"
   ],
   "construction_start_date": {
    "text": "2026.11.13",
@@ -9384,7 +9354,7 @@
   },
   "project_status": "공사중"
  },
- "YN-SOC-0034": {
+ "YN-SOC-0033": {
   "project_name": "울산 도시철도 1호선(수소전기트램)",
   "province": "울산",
   "city": "중구~남구(신복교차로~태화강역)",
@@ -9412,7 +9382,7 @@
   },
   "project_status": "인허가진행"
  },
- "YN-SOC-0035": {
+ "YN-SOC-0034": {
   "project_name": "서부산의료원",
   "province": "부산",
   "city": "사하구",
