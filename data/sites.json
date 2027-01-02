@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 18:41",
+ "generated": "2027-01-02 11:43",
  "sites": [
   {
    "project_id": "YN-APT-0001",
@@ -9759,7 +9759,7 @@
   {
    "project_id": "YN-APT-0171",
    "no": 171,
-   "project_name": "구미 그랑포레 데시앙 (도량동)",
+   "project_name": "구미 파크원 데시앙 (도량동)",
    "project_type": "아파트",
    "province": "경북",
    "city": "구미시",
@@ -9778,12 +9778,12 @@
     "precision": "month"
    },
    "expected_completion_date": {
-    "text": "2027.03",
-    "ym": "2027-03",
+    "text": "2030.03",
+    "ym": "2030-03",
     "precision": "month"
    },
    "project_scale": {
-    "units": 1350,
+    "units": 1355,
     "area_m2": 276476
    },
    "project_status": "공사중",
@@ -9797,27 +9797,15 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2026-12-20",
+   "last_changed_at": "2027-01-02",
    "verified_at": null,
-   "verification_status": "확인 필요",
+   "verification_status": "검증 완료",
    "issues": [
-    {
-     "code": "B9_long_duration",
-     "level": "warn",
-     "field": "done",
-     "msg": "착공~준공 기간이 비정상(6개월 미만 또는 10년 초과) — 4개월"
-    },
     {
      "code": "B8_planned_start_passed",
      "level": "info",
      "field": "start",
      "msg": "착공일이 공식 자료의 「착공예정일」 — 실제 착공일 기록은 아직 없음 — 건축HUB 주택인허가 착공(예정)일 2026-11-13 · 연면적 276,476㎡"
-    },
-    {
-     "code": "F1_conflict",
-     "level": "warn",
-     "field": "done",
-     "msg": "출처 간 값이 다름 — 준공: 건축HUB 2030-03 / 현재 입력값 2027-03"
     }
    ]
   },
@@ -15218,7 +15206,7 @@
   {
    "project_id": "YN-APT-0260",
    "no": 260,
-   "project_name": "사천선인지구 S4블록 (자동·건축HUB)",
+   "project_name": "사천선인 한림풀에버 (사천선인지구 S4블록) (자동·건축HUB)",
    "project_type": "아파트",
    "province": "경남",
    "city": "사천시",
@@ -15245,7 +15233,7 @@
     "units": 562,
     "area_m2": 107494
    },
-   "project_status": "착공임박",
+   "project_status": "공사중",
    "source_information": {
     "start": "hub_planned",
     "done": "hub_planned",
@@ -15256,16 +15244,10 @@
    },
    "first_collected_at": null,
    "last_collected_at": "2026-12-20",
-   "last_changed_at": "2027-01-01",
+   "last_changed_at": "2027-01-02",
    "verified_at": "청약홈 2026-12-21 · 사천선인지구 S4블록 (공급위치 경상남도 사천시 사천선인 공공주택지구 S-4BL, 입주자모집공고 2026-11-26)",
-   "verification_status": "확인 필요",
+   "verification_status": "검증 완료",
    "issues": [
-    {
-     "code": "B4_imminent_past_start",
-     "level": "warn",
-     "field": "status",
-     "msg": "상태는 착공임박인데 확정 착공월이 이미 지남 — 착공 2026-11"
-    },
     {
      "code": "B8_planned_start_passed",
      "level": "info",

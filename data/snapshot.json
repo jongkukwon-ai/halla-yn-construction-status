@@ -4239,7 +4239,7 @@
   "project_status": "공사중"
  },
  "YN-APT-0171": {
-  "project_name": "구미 그랑포레 데시앙 (도량동)",
+  "project_name": "구미 파크원 데시앙 (도량동)",
   "province": "경북",
   "city": "구미시",
   "district": null,
@@ -4253,12 +4253,12 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "2027.03",
-   "ym": "2027-03",
+   "text": "2030.03",
+   "ym": "2030-03",
    "precision": "month"
   },
   "project_scale": {
-   "units": 1350,
+   "units": 1355,
    "area_m2": 276476
   },
   "project_status": "공사중"
@@ -6466,7 +6466,7 @@
   "project_status": "착공임박"
  },
  "YN-APT-0260": {
-  "project_name": "사천선인지구 S4블록 (자동·건축HUB)",
+  "project_name": "사천선인 한림풀에버 (사천선인지구 S4블록) (자동·건축HUB)",
   "province": "경남",
   "city": "사천시",
   "district": null,
@@ -6488,7 +6488,7 @@
    "units": 562,
    "area_m2": 107494
   },
-  "project_status": "착공임박"
+  "project_status": "공사중"
  },
  "YN-APT-0261": {
   "project_name": "경남 사천대곡지구 A-1블럭 아파트 (자동·건축HUB)",
