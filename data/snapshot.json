@@ -1389,7 +1389,7 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2026.12(예정)",
+   "text": "2026.12",
    "ym": "2026-12",
    "precision": "month"
   },
@@ -2671,9 +2671,9 @@
    "포스코이앤씨"
   ],
   "construction_start_date": {
-   "text": "2024",
-   "ym": "2024-12",
-   "precision": "year"
+   "text": "2023.08",
+   "ym": "2023-08",
+   "precision": "month"
   },
   "expected_completion_date": {
    "text": "2027.09",
@@ -2682,7 +2682,7 @@
   },
   "project_scale": {
    "units": 1668,
-   "area_m2": null
+   "area_m2": 318391
   },
   "project_status": "공사중"
  },
@@ -2697,18 +2697,18 @@
    "포스코이앤씨"
   ],
   "construction_start_date": {
-   "text": "2025",
-   "ym": "2025-12",
-   "precision": "year"
+   "text": "2023.08",
+   "ym": "2023-08",
+   "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2027.09",
+   "ym": "2027-09",
+   "precision": "month"
   },
   "project_scale": {
    "units": 999,
-   "area_m2": null
+   "area_m2": 207171
   },
   "project_status": "공사중"
  },
@@ -4998,18 +4998,18 @@
    "동원개발"
   ],
   "construction_start_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2026.03",
+   "ym": "2026-03",
+   "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.06",
+   "ym": "2030-06",
+   "precision": "month"
   },
   "project_scale": {
    "units": 516,
-   "area_m2": null
+   "area_m2": 130819
   },
   "project_status": "착공임박"
  },
@@ -5524,9 +5524,9 @@
    "HL"
   ],
   "construction_start_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2025.12",
+   "ym": "2025-12",
+   "precision": "month"
   },
   "expected_completion_date": {
    "text": "2028.12",
@@ -6224,7 +6224,7 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.01(예정)",
+   "text": "2027.01",
    "ym": "2027-01",
    "precision": "month"
   },
@@ -6299,7 +6299,7 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.01(예정)",
+   "text": "2027.01",
    "ym": "2027-01",
    "precision": "month"
   },
@@ -6324,7 +6324,7 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.01(예정)",
+   "text": "2027.01",
    "ym": "2027-01",
    "precision": "month"
   },
@@ -6349,7 +6349,7 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.01(예정)",
+   "text": "2027.01",
    "ym": "2027-01",
    "precision": "month"
   },
@@ -6374,7 +6374,7 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.01(예정)",
+   "text": "2027.01",
    "ym": "2027-01",
    "precision": "month"
   },
@@ -6450,7 +6450,7 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2026.12(예정)",
+   "text": "2026.12",
    "ym": "2026-12",
    "precision": "month"
   },
@@ -6705,13 +6705,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.04",
+   "ym": "2029-04",
+   "precision": "month"
   },
   "project_scale": {
    "units": 368,
-   "area_m2": null
+   "area_m2": 64677
   },
   "project_status": "착공임박"
  },
@@ -6731,13 +6731,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.12",
+   "ym": "2030-12",
+   "precision": "month"
   },
   "project_scale": {
    "units": 935,
-   "area_m2": null
+   "area_m2": 184478
   },
   "project_status": "착공임박"
  },
@@ -6757,13 +6757,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.12",
+   "ym": "2030-12",
+   "precision": "month"
   },
   "project_scale": {
    "units": 933,
-   "area_m2": null
+   "area_m2": 187931
   },
   "project_status": "착공임박"
  },
@@ -6782,13 +6782,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.05",
+   "ym": "2030-05",
+   "precision": "month"
   },
   "project_scale": {
    "units": 518,
-   "area_m2": null
+   "area_m2": 96772
   },
   "project_status": "착공임박"
  },
@@ -6807,13 +6807,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.06",
+   "ym": "2030-06",
+   "precision": "month"
   },
   "project_scale": {
    "units": 376,
-   "area_m2": null
+   "area_m2": 56244
   },
   "project_status": "착공임박"
  },
@@ -6832,13 +6832,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.12",
+   "ym": "2029-12",
+   "precision": "month"
   },
   "project_scale": {
    "units": 286,
-   "area_m2": null
+   "area_m2": 49783
   },
   "project_status": "착공임박"
  },
@@ -6852,18 +6852,18 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.02",
+   "text": "2027.02(예정)",
    "ym": "2027-02",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.04",
+   "ym": "2030-04",
+   "precision": "month"
   },
   "project_scale": {
    "units": 747,
-   "area_m2": null
+   "area_m2": 120171
   },
   "project_status": "착공임박"
  },
@@ -6882,13 +6882,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.08",
+   "ym": "2029-08",
+   "precision": "month"
   },
   "project_scale": {
    "units": 284,
-   "area_m2": null
+   "area_m2": 47453
   },
   "project_status": "착공임박"
  },
@@ -6907,13 +6907,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.09",
+   "ym": "2029-09",
+   "precision": "month"
   },
   "project_scale": {
    "units": 166,
-   "area_m2": null
+   "area_m2": 26479
   },
   "project_status": "착공임박"
  },
@@ -6927,18 +6927,18 @@
    "코오롱글로벌"
   ],
   "construction_start_date": {
-   "text": "2027.06",
+   "text": "2027.06(예정)",
    "ym": "2027-06",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.06",
+   "ym": "2029-06",
+   "precision": "month"
   },
   "project_scale": {
    "units": 225,
-   "area_m2": null
+   "area_m2": 39906
   },
   "project_status": "착공임박"
  },
@@ -6957,13 +6957,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.05",
+   "ym": "2029-05",
+   "precision": "month"
   },
   "project_scale": {
    "units": 557,
-   "area_m2": null
+   "area_m2": 91189
   },
   "project_status": "착공임박"
  },
@@ -6977,18 +6977,18 @@
    "두산건설"
   ],
   "construction_start_date": {
-   "text": "2027.01",
+   "text": "2027.01(예정)",
    "ym": "2027-01",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.07",
+   "ym": "2030-07",
+   "precision": "month"
   },
   "project_scale": {
    "units": 262,
-   "area_m2": null
+   "area_m2": 38041
   },
   "project_status": "착공임박"
  },
@@ -7002,18 +7002,18 @@
    "두산건설"
   ],
   "construction_start_date": {
-   "text": "2027.01",
+   "text": "2027.01(예정)",
    "ym": "2027-01",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.07",
+   "ym": "2030-07",
+   "precision": "month"
   },
   "project_scale": {
    "units": 205,
-   "area_m2": null
+   "area_m2": 38896
   },
   "project_status": "착공임박"
  },
@@ -7027,18 +7027,18 @@
    "두산건설"
   ],
   "construction_start_date": {
-   "text": "2027.01",
+   "text": "2027.01(예정)",
    "ym": "2027-01",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.07",
+   "ym": "2030-07",
+   "precision": "month"
   },
   "project_scale": {
    "units": 124,
-   "area_m2": null
+   "area_m2": 11829
   },
   "project_status": "착공임박"
  },
@@ -7052,18 +7052,18 @@
    "두산건설"
   ],
   "construction_start_date": {
-   "text": "2027.01",
+   "text": "2027.01(예정)",
    "ym": "2027-01",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.07",
+   "ym": "2030-07",
+   "precision": "month"
   },
   "project_scale": {
    "units": 353,
-   "area_m2": null
+   "area_m2": 65903
   },
   "project_status": "착공임박"
  },
@@ -7077,18 +7077,18 @@
    "두산건설"
   ],
   "construction_start_date": {
-   "text": "2027.01",
+   "text": "2027.01(예정)",
    "ym": "2027-01",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.07",
+   "ym": "2030-07",
+   "precision": "month"
   },
   "project_scale": {
    "units": 401,
-   "area_m2": null
+   "area_m2": 73497
   },
   "project_status": "착공임박"
  },
@@ -7102,18 +7102,18 @@
    "두산건설"
   ],
   "construction_start_date": {
-   "text": "2027.01",
+   "text": "2027.01(예정)",
    "ym": "2027-01",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.07",
+   "ym": "2030-07",
+   "precision": "month"
   },
   "project_scale": {
    "units": 438,
-   "area_m2": null
+   "area_m2": 88048
   },
   "project_status": "착공임박"
  },
@@ -7127,18 +7127,18 @@
    "두산건설"
   ],
   "construction_start_date": {
-   "text": "2027.01",
+   "text": "2027.01(예정)",
    "ym": "2027-01",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.07",
+   "ym": "2030-07",
+   "precision": "month"
   },
   "project_scale": {
    "units": 683,
-   "area_m2": null
+   "area_m2": 114485
   },
   "project_status": "착공임박"
  },
@@ -7157,13 +7157,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.11",
+   "ym": "2030-11",
+   "precision": "month"
   },
   "project_scale": {
    "units": 992,
-   "area_m2": null
+   "area_m2": 258930
   },
   "project_status": "착공임박"
  },
@@ -7182,13 +7182,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2032.07",
+   "ym": "2032-07",
+   "precision": "month"
   },
   "project_scale": {
    "units": 2454,
-   "area_m2": null
+   "area_m2": 436624
   },
   "project_status": "착공임박"
  },
@@ -7207,13 +7207,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.11",
+   "ym": "2030-11",
+   "precision": "month"
   },
   "project_scale": {
    "units": 350,
-   "area_m2": null
+   "area_m2": 70603
   },
   "project_status": "착공임박"
  },
@@ -7232,13 +7232,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.09",
+   "ym": "2029-09",
+   "precision": "month"
   },
   "project_scale": {
    "units": 110,
-   "area_m2": null
+   "area_m2": 21028
   },
   "project_status": "착공임박"
  },
@@ -7257,13 +7257,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.08",
+   "ym": "2029-08",
+   "precision": "month"
   },
   "project_scale": {
    "units": 534,
-   "area_m2": null
+   "area_m2": 102647
   },
   "project_status": "착공임박"
  },
@@ -7282,13 +7282,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.12",
+   "ym": "2030-12",
+   "precision": "month"
   },
   "project_scale": {
    "units": 546,
-   "area_m2": null
+   "area_m2": 125360
   },
   "project_status": "착공임박"
  },
@@ -7302,18 +7302,18 @@
    "한신공영"
   ],
   "construction_start_date": {
-   "text": "2027.02",
+   "text": "2027.02(예정)",
    "ym": "2027-02",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.02",
+   "ym": "2030-02",
+   "precision": "month"
   },
   "project_scale": {
    "units": 217,
-   "area_m2": null
+   "area_m2": 34087
   },
   "project_status": "착공임박"
  },
@@ -7332,13 +7332,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.11",
+   "ym": "2030-11",
+   "precision": "month"
   },
   "project_scale": {
    "units": 370,
-   "area_m2": null
+   "area_m2": 86884
   },
   "project_status": "착공임박"
  },
@@ -7357,13 +7357,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.09",
+   "ym": "2029-09",
+   "precision": "month"
   },
   "project_scale": {
    "units": 181,
-   "area_m2": null
+   "area_m2": 29259
   },
   "project_status": "착공임박"
  },
@@ -7382,13 +7382,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.01",
+   "ym": "2029-01",
+   "precision": "month"
   },
   "project_scale": {
    "units": 315,
-   "area_m2": null
+   "area_m2": 44150
   },
   "project_status": "착공임박"
  },
@@ -7407,13 +7407,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.06",
+   "ym": "2029-06",
+   "precision": "month"
   },
   "project_scale": {
    "units": 993,
-   "area_m2": null
+   "area_m2": 98695
   },
   "project_status": "착공임박"
  },
@@ -7432,13 +7432,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.10",
+   "ym": "2029-10",
+   "precision": "month"
   },
   "project_scale": {
    "units": 1140,
-   "area_m2": null
+   "area_m2": 182577
   },
   "project_status": "착공임박"
  },
@@ -7457,13 +7457,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.12",
+   "ym": "2030-12",
+   "precision": "month"
   },
   "project_scale": {
    "units": 771,
-   "area_m2": null
+   "area_m2": 160841
   },
   "project_status": "착공임박"
  },
@@ -7482,13 +7482,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2028.02",
+   "ym": "2028-02",
+   "precision": "month"
   },
   "project_scale": {
    "units": 131,
-   "area_m2": null
+   "area_m2": 30119
   },
   "project_status": "착공임박"
  },
@@ -7507,13 +7507,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2031.01",
+   "ym": "2031-01",
+   "precision": "month"
   },
   "project_scale": {
    "units": 447,
-   "area_m2": null
+   "area_m2": 94533
   },
   "project_status": "착공임박"
  },
@@ -7527,18 +7527,18 @@
    "코오롱글로벌"
   ],
   "construction_start_date": {
-   "text": "2027.03",
+   "text": "2027.03(예정)",
    "ym": "2027-03",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.02",
+   "ym": "2030-02",
+   "precision": "month"
   },
   "project_scale": {
    "units": 275,
-   "area_m2": null
+   "area_m2": 49938
   },
   "project_status": "착공임박"
  },
@@ -7552,18 +7552,18 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.06",
+   "text": "2027.06(예정)",
    "ym": "2027-06",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.12",
+   "ym": "2030-12",
+   "precision": "month"
   },
   "project_scale": {
    "units": 420,
-   "area_m2": null
+   "area_m2": 105938
   },
   "project_status": "착공임박"
  },
@@ -7577,18 +7577,18 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.05",
+   "text": "2027.05(예정)",
    "ym": "2027-05",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2031.01",
+   "ym": "2031-01",
+   "precision": "month"
   },
   "project_scale": {
    "units": 364,
-   "area_m2": null
+   "area_m2": 76323
   },
   "project_status": "착공임박"
  },
@@ -7602,18 +7602,18 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.02",
+   "text": "2027.02(예정)",
    "ym": "2027-02",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.10",
+   "ym": "2030-10",
+   "precision": "month"
   },
   "project_scale": {
    "units": 760,
-   "area_m2": null
+   "area_m2": 152075
   },
   "project_status": "착공임박"
  },
@@ -7632,13 +7632,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.10",
+   "ym": "2029-10",
+   "precision": "month"
   },
   "project_scale": {
    "units": 1077,
-   "area_m2": null
+   "area_m2": 192930
   },
   "project_status": "착공임박"
  },
@@ -7657,13 +7657,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.12",
+   "ym": "2029-12",
+   "precision": "month"
   },
   "project_scale": {
    "units": 689,
-   "area_m2": null
+   "area_m2": 126645
   },
   "project_status": "착공임박"
  },
@@ -7682,13 +7682,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.03",
+   "ym": "2030-03",
+   "precision": "month"
   },
   "project_scale": {
    "units": 627,
-   "area_m2": null
+   "area_m2": 122015
   },
   "project_status": "착공임박"
  },
@@ -7707,13 +7707,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2028.11",
+   "ym": "2028-11",
+   "precision": "month"
   },
   "project_scale": {
    "units": 163,
-   "area_m2": null
+   "area_m2": 29098
   },
   "project_status": "착공임박"
  },
@@ -7732,13 +7732,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2028.12",
+   "ym": "2028-12",
+   "precision": "month"
   },
   "project_scale": {
    "units": 234,
-   "area_m2": null
+   "area_m2": 62043
   },
   "project_status": "착공임박"
  },
@@ -7757,13 +7757,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.03",
+   "ym": "2029-03",
+   "precision": "month"
   },
   "project_scale": {
    "units": 279,
-   "area_m2": null
+   "area_m2": 67923
   },
   "project_status": "착공임박"
  },
@@ -7777,18 +7777,18 @@
    "동화주택"
   ],
   "construction_start_date": {
-   "text": "2027.05",
+   "text": "2027.05(예정)",
    "ym": "2027-05",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2031.04",
+   "ym": "2031-04",
+   "precision": "month"
   },
   "project_scale": {
    "units": 302,
-   "area_m2": null
+   "area_m2": 93653
   },
   "project_status": "착공임박"
  },
@@ -7807,13 +7807,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.12",
+   "ym": "2029-12",
+   "precision": "month"
   },
   "project_scale": {
    "units": 448,
-   "area_m2": null
+   "area_m2": 66032
   },
   "project_status": "착공임박"
  },
@@ -7832,13 +7832,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.12",
+   "ym": "2029-12",
+   "precision": "month"
   },
   "project_scale": {
    "units": 534,
-   "area_m2": null
+   "area_m2": 87173
   },
   "project_status": "착공임박"
  },
@@ -7852,18 +7852,18 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.03",
+   "text": "2027.03(예정)",
    "ym": "2027-03",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2031.05",
+   "ym": "2031-05",
+   "precision": "month"
   },
   "project_scale": {
    "units": 627,
-   "area_m2": null
+   "area_m2": 162293
   },
   "project_status": "착공임박"
  },
@@ -7882,13 +7882,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.05",
+   "ym": "2030-05",
+   "precision": "month"
   },
   "project_scale": {
    "units": 301,
-   "area_m2": null
+   "area_m2": 60964
   },
   "project_status": "착공임박"
  },
@@ -7907,13 +7907,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.11",
+   "ym": "2030-11",
+   "precision": "month"
   },
   "project_scale": {
    "units": 475,
-   "area_m2": null
+   "area_m2": 99449
   },
   "project_status": "착공임박"
  },
@@ -7932,13 +7932,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.07",
+   "ym": "2029-07",
+   "precision": "month"
   },
   "project_scale": {
    "units": 244,
-   "area_m2": null
+   "area_m2": 42872
   },
   "project_status": "착공임박"
  },
@@ -7957,13 +7957,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.02",
+   "ym": "2030-02",
+   "precision": "month"
   },
   "project_scale": {
    "units": 681,
-   "area_m2": null
+   "area_m2": 118961
   },
   "project_status": "착공임박"
  },
@@ -7977,18 +7977,18 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.02",
+   "text": "2027.02(예정)",
    "ym": "2027-02",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.02",
+   "ym": "2030-02",
+   "precision": "month"
   },
   "project_scale": {
    "units": 1238,
-   "area_m2": null
+   "area_m2": 217990
   },
   "project_status": "착공임박"
  },
@@ -8007,13 +8007,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.05",
+   "ym": "2029-05",
+   "precision": "month"
   },
   "project_scale": {
    "units": 524,
-   "area_m2": null
+   "area_m2": 82179
   },
   "project_status": "착공임박"
  },
@@ -8032,13 +8032,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.07",
+   "ym": "2029-07",
+   "precision": "month"
   },
   "project_scale": {
    "units": 230,
-   "area_m2": null
+   "area_m2": 40159
   },
   "project_status": "착공임박"
  },
@@ -8057,13 +8057,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.04",
+   "ym": "2030-04",
+   "precision": "month"
   },
   "project_scale": {
    "units": 436,
-   "area_m2": null
+   "area_m2": 141942
   },
   "project_status": "착공임박"
  },
@@ -8082,13 +8082,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.09",
+   "ym": "2030-09",
+   "precision": "month"
   },
   "project_scale": {
    "units": 1320,
-   "area_m2": null
+   "area_m2": 222775
   },
   "project_status": "착공임박"
  },
@@ -8107,13 +8107,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.04",
+   "ym": "2030-04",
+   "precision": "month"
   },
   "project_scale": {
    "units": 631,
-   "area_m2": null
+   "area_m2": 102868
   },
   "project_status": "착공임박"
  },
@@ -8132,13 +8132,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.08",
+   "ym": "2029-08",
+   "precision": "month"
   },
   "project_scale": {
    "units": 204,
-   "area_m2": null
+   "area_m2": 36140
   },
   "project_status": "착공임박"
  },
@@ -8157,13 +8157,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.02",
+   "ym": "2030-02",
+   "precision": "month"
   },
   "project_scale": {
    "units": 421,
-   "area_m2": null
+   "area_m2": 82650
   },
   "project_status": "착공임박"
  },
@@ -8182,13 +8182,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.06",
+   "ym": "2029-06",
+   "precision": "month"
   },
   "project_scale": {
    "units": 681,
-   "area_m2": null
+   "area_m2": 114933
   },
   "project_status": "착공임박"
  },
@@ -8207,13 +8207,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2028.08",
+   "ym": "2028-08",
+   "precision": "month"
   },
   "project_scale": {
    "units": 100,
-   "area_m2": null
+   "area_m2": 10409
   },
   "project_status": "착공임박"
  },
@@ -8232,13 +8232,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.12",
+   "ym": "2029-12",
+   "precision": "month"
   },
   "project_scale": {
    "units": 409,
-   "area_m2": null
+   "area_m2": 72164
   },
   "project_status": "착공임박"
  },
@@ -8257,13 +8257,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.09",
+   "ym": "2029-09",
+   "precision": "month"
   },
   "project_scale": {
    "units": 965,
-   "area_m2": null
+   "area_m2": 172832
   },
   "project_status": "착공임박"
  },
@@ -8283,13 +8283,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.05",
+   "ym": "2030-05",
+   "precision": "month"
   },
   "project_scale": {
    "units": 2036,
-   "area_m2": null
+   "area_m2": 405151
   },
   "project_status": "착공임박"
  },
@@ -8303,18 +8303,18 @@
    "미확인"
   ],
   "construction_start_date": {
-   "text": "2027.04",
+   "text": "2027.04(예정)",
    "ym": "2027-04",
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.05",
+   "ym": "2030-05",
+   "precision": "month"
   },
   "project_scale": {
    "units": 673,
-   "area_m2": null
+   "area_m2": 125157
   },
   "project_status": "착공임박"
  },
@@ -8333,13 +8333,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.03",
+   "ym": "2029-03",
+   "precision": "month"
   },
   "project_scale": {
    "units": 448,
-   "area_m2": null
+   "area_m2": 99095
   },
   "project_status": "착공임박"
  },
@@ -8358,13 +8358,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.04",
+   "ym": "2029-04",
+   "precision": "month"
   },
   "project_scale": {
    "units": 705,
-   "area_m2": null
+   "area_m2": 124373
   },
   "project_status": "착공임박"
  },
@@ -8383,13 +8383,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.02",
+   "ym": "2029-02",
+   "precision": "month"
   },
   "project_scale": {
    "units": 411,
-   "area_m2": null
+   "area_m2": 66617
   },
   "project_status": "착공임박"
  },
@@ -8408,13 +8408,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.06",
+   "ym": "2029-06",
+   "precision": "month"
   },
   "project_scale": {
    "units": 783,
-   "area_m2": null
+   "area_m2": 166072
   },
   "project_status": "착공임박"
  },
@@ -8433,13 +8433,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2029.05",
+   "ym": "2029-05",
+   "precision": "month"
   },
   "project_scale": {
    "units": 602,
-   "area_m2": null
+   "area_m2": 95579
   },
   "project_status": "착공임박"
  },
@@ -8458,13 +8458,13 @@
    "precision": "month"
   },
   "expected_completion_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2030.07",
+   "ym": "2030-07",
+   "precision": "month"
   },
   "project_scale": {
    "units": 642,
-   "area_m2": null
+   "area_m2": 226787
   },
   "project_status": "착공임박"
  },
@@ -8478,9 +8478,9 @@
    "에이치제이중공업 건설부문"
   ],
   "construction_start_date": {
-   "text": "미확인",
-   "ym": null,
-   "precision": null
+   "text": "2025.11",
+   "ym": "2025-11",
+   "precision": "month"
   },
   "expected_completion_date": {
    "text": "2029.03",
@@ -8489,9 +8489,34 @@
   },
   "project_scale": {
    "units": 258,
-   "area_m2": null
+   "area_m2": 84446
   },
   "project_status": "공사중"
+ },
+ "YN-APT-0345": {
+  "project_name": "신경주역세권 지역개발사업 B3-1BL 공동주택 (자동·건축HUB)",
+  "province": "경북",
+  "city": "경주시",
+  "district": null,
+  "developer": null,
+  "contractor": [
+   "미확인"
+  ],
+  "construction_start_date": {
+   "text": "2027.06(예정)",
+   "ym": "2027-06",
+   "precision": "month"
+  },
+  "expected_completion_date": {
+   "text": "2031.06",
+   "ym": "2031-06",
+   "precision": "month"
+  },
+  "project_scale": {
+   "units": 702,
+   "area_m2": 126490
+  },
+  "project_status": "착공임박"
  },
  "YN-SOC-0001": {
   "project_name": "대저대교",
